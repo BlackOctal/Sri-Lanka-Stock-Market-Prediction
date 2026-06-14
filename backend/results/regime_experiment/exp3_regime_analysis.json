@@ -1,0 +1,137 @@
+{
+  "regime_results": {
+    "Stable": {
+      "metrics": {
+        "accuracy": 0.5764314077110285,
+        "precision": 0.4476276242471999,
+        "recall": 0.5420159476589654,
+        "f1_score": 0.49032059186189886,
+        "auc_roc": 0.6042707181625243,
+        "confusion_matrix": [
+          [
+            14548,
+            9814
+          ],
+          [
+            6720,
+            7953
+          ]
+        ],
+        "true_negatives": 14548,
+        "false_positives": 9814,
+        "false_negatives": 6720,
+        "true_positives": 7953,
+        "specificity": 0.5971595107134061
+      },
+      "num_samples": 39035,
+      "date_range": "2023-06-15 to 2024-12-30",
+      "description": "Volatility-based 'Stable' regime (thresh_stable<0.02815, thresh_crisis>0.04894)",
+      "avg_volatility": 0.018187257982323003
+    },
+    "Recovery": {
+      "metrics": {
+        "accuracy": 0.6098050458715596,
+        "precision": 0.47008063375300607,
+        "recall": 0.5206831714196177,
+        "f1_score": 0.49408965876143046,
+        "auc_roc": 0.634662401415085,
+        "confusion_matrix": [
+          [
+            7312,
+            3746
+          ],
+          [
+            3059,
+            3323
+          ]
+        ],
+        "true_negatives": 7312,
+        "false_positives": 3746,
+        "false_negatives": 3059,
+        "true_positives": 3323,
+        "specificity": 0.6612407306927112
+      },
+      "num_samples": 17440,
+      "date_range": "2023-06-08 to 2024-12-30",
+      "description": "Volatility-based 'Recovery' regime (thresh_stable<0.02815, thresh_crisis>0.04894)",
+      "avg_volatility": 0.03577994069797833
+    },
+    "Crisis": {
+      "metrics": {
+        "accuracy": 0.6816074188562596,
+        "precision": 0.5604967948717948,
+        "recall": 0.59229466553768,
+        "f1_score": 0.5759571840263483,
+        "auc_roc": 0.7452713030974856,
+        "confusion_matrix": [
+          [
+            3011,
+            1097
+          ],
+          [
+            963,
+            1399
+          ]
+        ],
+        "true_negatives": 3011,
+        "false_positives": 1097,
+        "false_negatives": 963,
+        "true_positives": 1399,
+        "specificity": 0.7329600778967867
+      },
+      "num_samples": 6470,
+      "date_range": "2023-06-15 to 2024-12-30",
+      "description": "Volatility-based 'Crisis' regime (thresh_stable<0.02815, thresh_crisis>0.04894)",
+      "avg_volatility": 1.9914280862992866
+    }
+  },
+  "comparison": [
+    {
+      "regime": "Stable",
+      "accuracy": 0.5764314077110285,
+      "precision": 0.4476276242471999,
+      "recall": 0.5420159476589654,
+      "f1_score": 0.49032059186189886,
+      "auc_roc": 0.6042707181625243,
+      "samples": 39035,
+      "avg_volatility": 0.018187257982323003,
+      "date_range": "2023-06-15 to 2024-12-30"
+    },
+    {
+      "regime": "Recovery",
+      "accuracy": 0.6098050458715596,
+      "precision": 0.47008063375300607,
+      "recall": 0.5206831714196177,
+      "f1_score": 0.49408965876143046,
+      "auc_roc": 0.634662401415085,
+      "samples": 17440,
+      "avg_volatility": 0.03577994069797833,
+      "date_range": "2023-06-08 to 2024-12-30"
+    },
+    {
+      "regime": "Crisis",
+      "accuracy": 0.6816074188562596,
+      "precision": 0.5604967948717948,
+      "recall": 0.59229466553768,
+      "f1_score": 0.5759571840263483,
+      "auc_roc": 0.7452713030974856,
+      "samples": 6470,
+      "avg_volatility": 1.9914280862992866,
+      "date_range": "2023-06-15 to 2024-12-30"
+    }
+  ],
+  "conclusion": "Model performs best during the 'Crisis' regime (F1: 0.576) and worst during 'Stable' (F1: 0.490). The model maintains broadly consistent performance across Stable, Recovery, and Crisis regimes, indicating reasonable robustness to changing volatility conditions.",
+  "detector_summary": {
+    "fitted": true,
+    "window_days": 20,
+    "q_low": 0.33,
+    "q_high": 0.66,
+    "thresh_stable_below": 0.028146,
+    "thresh_crisis_above": 0.048944,
+    "label_map": {
+      "vol < 0.028146": "Stable",
+      "0.028146 \u2264 vol \u2264 0.048944": "Recovery",
+      "vol > 0.048944": "Crisis"
+    }
+  }
+}

@@ -1,0 +1,913 @@
+2026-03-04 22:57:51 - training - INFO - run:289 - 🚀 STARTING REAL MODEL TRAINING PIPELINE
+2026-03-04 22:57:51 - training - INFO - prepare_data:48 - ============================================================
+2026-03-04 22:57:51 - training - INFO - prepare_data:49 - STEP 1: DATA PREPARATION
+2026-03-04 22:57:51 - training - INFO - prepare_data:50 - ============================================================
+2026-03-04 22:57:51 - training - INFO - prepare_data:53 - Loading raw data...
+2026-03-04 22:57:51 - training - ERROR - run:321 - ❌ Training failed: Missing column provided to 'parse_dates': 'Date'
+Traceback (most recent call last):
+  File "/Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/scripts/train_all_models.py", line 294, in run
+    df, feature_cols = self.prepare_data()
+                       ^^^^^^^^^^^^^^^^^^^
+  File "/Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/scripts/train_all_models.py", line 54, in prepare_data
+    df = self.data_loader.load_data()
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/preprocessing/data_loader.py", line 31, in load_data
+    df = pd.read_csv(
+         ^^^^^^^^^^^^
+  File "/Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/venv/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 948, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/venv/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 611, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/venv/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 1448, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/venv/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 1723, in _make_engine
+    return mapping[engine](f, **self.options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/venv/lib/python3.11/site-packages/pandas/io/parsers/c_parser_wrapper.py", line 161, in __init__
+    self._validate_parse_dates_presence(self.names)  # type: ignore[has-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/venv/lib/python3.11/site-packages/pandas/io/parsers/base_parser.py", line 242, in _validate_parse_dates_presence
+    raise ValueError(
+ValueError: Missing column provided to 'parse_dates': 'Date'
+2026-03-04 23:14:42 - training - INFO - run:289 - 🚀 STARTING REAL MODEL TRAINING PIPELINE
+2026-03-04 23:14:42 - training - INFO - prepare_data:48 - ============================================================
+2026-03-04 23:14:42 - training - INFO - prepare_data:49 - STEP 1: DATA PREPARATION
+2026-03-04 23:14:42 - training - INFO - prepare_data:50 - ============================================================
+2026-03-04 23:14:42 - training - INFO - prepare_data:53 - Loading raw data...
+2026-03-04 23:14:43 - training - INFO - prepare_data:57 - Engineering features...
+2026-03-04 23:14:45 - training - INFO - prepare_data:61 - Creating target variable...
+2026-03-04 23:14:46 - training - INFO - prepare_data:69 - Total features: 32
+2026-03-04 23:14:49 - training - INFO - prepare_data:74 - Processed data saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/data/processed/features_engineered.csv
+2026-03-04 23:14:49 - training - INFO - train_static_models:80 - ============================================================
+2026-03-04 23:14:49 - training - INFO - train_static_models:81 - STEP 2: TRAINING STATIC MODELS
+2026-03-04 23:14:49 - training - INFO - train_static_models:82 - ============================================================
+2026-03-04 23:14:49 - training - INFO - train_static_models:88 - Train samples: 0
+2026-03-04 23:14:49 - training - INFO - train_static_models:89 - Test samples: 431
+2026-03-04 23:14:49 - training - INFO - train_static_models:94 - 
+Training Logistic Regression (Static)...
+2026-03-04 23:14:49 - training - ERROR - run:321 - ❌ Training failed: Found array with 0 sample(s) (shape=(0, 32)) while a minimum of 1 is required by StandardScaler.
+Traceback (most recent call last):
+  File "/Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/scripts/train_all_models.py", line 300, in run
+    static_results = self.train_static_models(train_df, test_df, feature_cols)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/scripts/train_all_models.py", line 97, in train_static_models
+    model.train(X_train, y_train)
+  File "/Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/base_model.py", line 47, in train
+    self.model.fit(X_train, y_train)
+  File "/Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/venv/lib/python3.11/site-packages/sklearn/base.py", line 1152, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/venv/lib/python3.11/site-packages/sklearn/pipeline.py", line 423, in fit
+    Xt = self._fit(X, y, **fit_params_steps)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/venv/lib/python3.11/site-packages/sklearn/pipeline.py", line 377, in _fit
+    X, fitted_transformer = fit_transform_one_cached(
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/venv/lib/python3.11/site-packages/joblib/memory.py", line 353, in __call__
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/venv/lib/python3.11/site-packages/sklearn/pipeline.py", line 957, in _fit_transform_one
+    res = transformer.fit_transform(X, y, **fit_params)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/venv/lib/python3.11/site-packages/sklearn/utils/_set_output.py", line 157, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/venv/lib/python3.11/site-packages/sklearn/base.py", line 919, in fit_transform
+    return self.fit(X, y, **fit_params).transform(X)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/venv/lib/python3.11/site-packages/sklearn/preprocessing/_data.py", line 839, in fit
+    return self.partial_fit(X, y, sample_weight)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/venv/lib/python3.11/site-packages/sklearn/base.py", line 1152, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/venv/lib/python3.11/site-packages/sklearn/preprocessing/_data.py", line 875, in partial_fit
+    X = self._validate_data(
+        ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/venv/lib/python3.11/site-packages/sklearn/base.py", line 605, in _validate_data
+    out = check_array(X, input_name="X", **check_params)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/venv/lib/python3.11/site-packages/sklearn/utils/validation.py", line 967, in check_array
+    raise ValueError(
+ValueError: Found array with 0 sample(s) (shape=(0, 32)) while a minimum of 1 is required by StandardScaler.
+2026-03-04 23:16:58 - training - INFO - run:315 - 🚀 STARTING REAL MODEL TRAINING PIPELINE
+2026-03-04 23:16:58 - training - INFO - prepare_data:47 - ============================================================
+2026-03-04 23:16:58 - training - INFO - prepare_data:48 - STEP 1: DATA PREPARATION
+2026-03-04 23:16:58 - training - INFO - prepare_data:49 - ============================================================
+2026-03-04 23:16:58 - training - INFO - prepare_data:52 - Loading raw data...
+2026-03-04 23:16:59 - training - INFO - prepare_data:56 - Engineering features...
+2026-03-04 23:17:01 - training - INFO - prepare_data:60 - Creating target variable...
+2026-03-04 23:17:02 - training - INFO - prepare_data:68 - Total features: 32
+2026-03-04 23:17:04 - training - INFO - prepare_data:73 - Processed data saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/data/processed/features_engineered.csv
+2026-03-04 23:17:04 - training - INFO - run:325 - 
+📊 Final Data Splits:
+2026-03-04 23:17:04 - training - INFO - run:326 -    Train: 1678 samples
+2026-03-04 23:17:04 - training - INFO - run:327 -    Val: 14351 samples
+2026-03-04 23:17:04 - training - INFO - run:328 -    Test: 141426 samples
+2026-03-04 23:17:04 - training - INFO - train_static_models:79 - ============================================================
+2026-03-04 23:17:04 - training - INFO - train_static_models:80 - STEP 2: TRAINING STATIC MODELS
+2026-03-04 23:17:04 - training - INFO - train_static_models:81 - ============================================================
+2026-03-04 23:17:04 - training - INFO - train_static_models:93 - Train samples: 0
+2026-03-04 23:17:04 - training - INFO - train_static_models:94 - Test samples: 431
+2026-03-04 23:17:04 - training - WARNING - train_static_models:97 - ⚠️  Small training set (0 samples). Results may be unreliable.
+2026-03-04 23:17:04 - training - INFO - train_static_models:102 - 
+Training Logistic Regression (Static)...
+2026-03-04 23:17:04 - training - ERROR - train_static_models:148 -   ❌ Failed to train M1: Found array with 0 sample(s) (shape=(0, 32)) while a minimum of 1 is required by StandardScaler.
+2026-03-04 23:17:04 - training - INFO - train_static_models:102 - 
+Training Random Forest (Static)...
+2026-03-04 23:17:04 - training - ERROR - train_static_models:148 -   ❌ Failed to train M2: Found array with 0 sample(s) (shape=(0, 32)) while a minimum of 1 is required by RandomForestClassifier.
+2026-03-04 23:17:04 - training - INFO - train_static_models:102 - 
+Training Gradient Boosting (Static)...
+2026-03-04 23:17:04 - training - ERROR - train_static_models:148 -   ❌ Failed to train M3: Found array with 0 sample(s) (shape=(0, 32)) while a minimum of 1 is required by GradientBoostingClassifier.
+2026-03-04 23:17:04 - training - ERROR - run:340 - ❌ No static models trained successfully
+2026-03-04 23:19:33 - training - INFO - run:315 - 🚀 STARTING REAL MODEL TRAINING PIPELINE
+2026-03-04 23:19:33 - training - INFO - prepare_data:47 - ============================================================
+2026-03-04 23:19:33 - training - INFO - prepare_data:48 - STEP 1: DATA PREPARATION
+2026-03-04 23:19:33 - training - INFO - prepare_data:49 - ============================================================
+2026-03-04 23:19:33 - training - INFO - prepare_data:52 - Loading raw data...
+2026-03-04 23:19:34 - training - INFO - prepare_data:56 - Engineering features...
+2026-03-04 23:19:36 - training - INFO - prepare_data:60 - Creating target variable...
+2026-03-04 23:19:37 - training - INFO - prepare_data:68 - Total features: 32
+2026-03-04 23:19:39 - training - INFO - prepare_data:73 - Processed data saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/data/processed/features_engineered.csv
+2026-03-04 23:19:39 - training - INFO - run:325 - 
+📊 Final Data Splits:
+2026-03-04 23:19:39 - training - INFO - run:326 -    Train: 94417 samples
+2026-03-04 23:19:39 - training - INFO - run:327 -    Val: 31472 samples
+2026-03-04 23:19:39 - training - INFO - run:328 -    Test: 31473 samples
+2026-03-04 23:19:39 - training - INFO - train_static_models:79 - ============================================================
+2026-03-04 23:19:39 - training - INFO - train_static_models:80 - STEP 2: TRAINING STATIC MODELS
+2026-03-04 23:19:39 - training - INFO - train_static_models:81 - ============================================================
+2026-03-04 23:19:39 - training - INFO - train_static_models:93 - Train samples: 94417
+2026-03-04 23:19:39 - training - INFO - train_static_models:94 - Test samples: 31473
+2026-03-04 23:19:39 - training - INFO - train_static_models:102 - 
+Training Logistic Regression (Static)...
+2026-03-04 23:19:42 - training - INFO - train_static_models:119 -   Accuracy: 0.6006
+2026-03-04 23:19:42 - training - INFO - train_static_models:120 -   Precision: 0.4560
+2026-03-04 23:19:42 - training - INFO - train_static_models:121 -   Recall: 0.2787
+2026-03-04 23:19:42 - training - INFO - train_static_models:122 -   F1 Score: 0.3460
+2026-03-04 23:19:42 - training - INFO - train_static_models:123 -   AUC-ROC: 0.5785
+2026-03-04 23:19:42 - training - INFO - train_static_models:145 -   Model saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m1_model.pkl
+2026-03-04 23:19:42 - training - INFO - train_static_models:102 - 
+Training Random Forest (Static)...
+2026-03-04 23:19:46 - training - INFO - train_static_models:119 -   Accuracy: 0.6026
+2026-03-04 23:19:46 - training - INFO - train_static_models:120 -   Precision: 0.4782
+2026-03-04 23:19:46 - training - INFO - train_static_models:121 -   Recall: 0.5298
+2026-03-04 23:19:46 - training - INFO - train_static_models:122 -   F1 Score: 0.5027
+2026-03-04 23:19:46 - training - INFO - train_static_models:123 -   AUC-ROC: 0.6328
+2026-03-04 23:19:46 - training - INFO - train_static_models:145 -   Model saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m2_model.pkl
+2026-03-04 23:19:46 - training - INFO - train_static_models:102 - 
+Training Gradient Boosting (Static)...
+2026-03-04 23:21:19 - training - INFO - train_static_models:119 -   Accuracy: 0.6294
+2026-03-04 23:21:19 - training - INFO - train_static_models:120 -   Precision: 0.6658
+2026-03-04 23:21:19 - training - INFO - train_static_models:121 -   Recall: 0.0446
+2026-03-04 23:21:19 - training - INFO - train_static_models:122 -   F1 Score: 0.0836
+2026-03-04 23:21:19 - training - INFO - train_static_models:123 -   AUC-ROC: 0.6311
+2026-03-04 23:21:19 - training - INFO - train_static_models:145 -   Model saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m3_model.pkl
+2026-03-04 23:21:19 - training - INFO - train_adaptive_models:155 - ============================================================
+2026-03-04 23:21:19 - training - INFO - train_adaptive_models:156 - STEP 3: TRAINING ADAPTIVE MODELS
+2026-03-04 23:21:19 - training - INFO - train_adaptive_models:157 - ============================================================
+2026-03-04 23:21:19 - training - INFO - train_adaptive_models:169 - 
+Training Logistic Regression (Adaptive)...
+2026-03-04 23:21:22 - training - ERROR - train_adaptive_models:246 -   ❌ Failed to train M4: Input X contains infinity or a value too large for dtype('float64').
+2026-03-04 23:21:22 - training - INFO - train_adaptive_models:169 - 
+Training Random Forest (Adaptive)...
+2026-03-04 23:21:27 - training - ERROR - train_adaptive_models:246 -   ❌ Failed to train M5: Input X contains infinity or a value too large for dtype('float32').
+2026-03-04 23:21:27 - training - INFO - train_adaptive_models:169 - 
+Training Gradient Boosting (Adaptive)...
+2026-03-04 23:23:27 - training - ERROR - train_adaptive_models:246 -   ❌ Failed to train M6: Input X contains infinity or a value too large for dtype('float32').
+2026-03-04 23:23:27 - training - INFO - save_comparison_results:253 - ============================================================
+2026-03-04 23:23:27 - training - INFO - save_comparison_results:254 - STEP 4: SAVING COMPARISON RESULTS
+2026-03-04 23:23:27 - training - INFO - save_comparison_results:255 - ============================================================
+2026-03-04 23:23:27 - training - INFO - save_comparison_results:309 - Comparison results saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/model_comparison.json
+2026-03-04 23:23:27 - training - INFO - run:354 - ============================================================
+2026-03-04 23:23:27 - training - INFO - run:355 - ✅ TRAINING PIPELINE COMPLETE
+2026-03-04 23:23:27 - training - INFO - run:356 - Duration: 0:03:54.420958
+2026-03-04 23:23:27 - training - INFO - run:357 - ============================================================
+2026-03-04 23:23:27 - training - INFO - run:360 - 
+📊 RESULTS SUMMARY:
+2026-03-04 23:23:27 - training - INFO - run:361 -    Static models trained: 3
+2026-03-04 23:23:27 - training - INFO - run:362 -    Adaptive models trained: 0
+2026-03-04 23:23:27 - training - INFO - run:363 -    Static avg F1: 0.3107
+2026-03-05 02:07:06 - training - INFO - run:380 - 🚀 STARTING REAL MODEL TRAINING PIPELINE WITH VISUALIZATIONS
+2026-03-05 02:07:06 - training - INFO - prepare_data:59 - ============================================================
+2026-03-05 02:07:06 - training - INFO - prepare_data:60 - STEP 1: DATA PREPARATION
+2026-03-05 02:07:06 - training - INFO - prepare_data:61 - ============================================================
+2026-03-05 02:07:07 - training - ERROR - run:421 - ❌ Training failed: Replacement lists must match in length. Expecting 2 got 695 
+Traceback (most recent call last):
+  File "/Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/scripts/train_all_models.py", line 384, in run
+    df, feature_cols = self.prepare_data()
+                       ^^^^^^^^^^^^^^^^^^^
+  File "/Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/scripts/train_all_models.py", line 64, in prepare_data
+    df = self.feature_engineer.engineer_all_features(df)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/preprocessing/feature_engineering.py", line 55, in engineer_all_features
+    ticker_df = self._add_liquidity_features(ticker_df)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/preprocessing/feature_engineering.py", line 198, in _add_liquidity_features
+    df['vwap'] = df['vwap'].fillna(df['Close']).replace([np.inf, -np.inf], df['Close'])
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/venv/lib/python3.11/site-packages/pandas/core/generic.py", line 7863, in replace
+    raise ValueError(
+ValueError: Replacement lists must match in length. Expecting 2 got 695 
+2026-03-05 02:11:06 - training - INFO - run:380 - 🚀 STARTING REAL MODEL TRAINING PIPELINE WITH VISUALIZATIONS
+2026-03-05 02:11:06 - training - INFO - prepare_data:59 - ============================================================
+2026-03-05 02:11:06 - training - INFO - prepare_data:60 - STEP 1: DATA PREPARATION
+2026-03-05 02:11:06 - training - INFO - prepare_data:61 - ============================================================
+2026-03-05 02:11:11 - training - INFO - prepare_data:69 - Total features: 32
+2026-03-05 02:11:13 - training - INFO - prepare_data:73 - Processed data saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/data/processed/features_engineered.csv
+2026-03-05 02:11:13 - training - INFO - run:387 - 
+📊 Final Data Splits:
+2026-03-05 02:11:13 - training - INFO - run:388 -    Train: 94417 samples
+2026-03-05 02:11:13 - training - INFO - run:389 -    Val: 31472 samples
+2026-03-05 02:11:13 - training - INFO - run:390 -    Test: 31473 samples
+2026-03-05 02:11:13 - training - INFO - train_static_models:165 - ============================================================
+2026-03-05 02:11:13 - training - INFO - train_static_models:166 - STEP 2: TRAINING STATIC MODELS
+2026-03-05 02:11:13 - training - INFO - train_static_models:167 - ============================================================
+2026-03-05 02:11:13 - training - INFO - train_static_models:172 - Train samples: 94417
+2026-03-05 02:11:13 - training - INFO - train_static_models:173 - Test samples: 31473
+2026-03-05 02:11:13 - training - INFO - train_static_models:178 - 
+Training Logistic Regression (Static)...
+2026-03-05 02:11:15 - training - INFO - train_static_models:193 -   Accuracy: 0.5978
+2026-03-05 02:11:15 - training - INFO - train_static_models:194 -   Precision: 0.4539
+2026-03-05 02:11:15 - training - INFO - train_static_models:195 -   Recall: 0.3003
+2026-03-05 02:11:15 - training - INFO - train_static_models:196 -   F1 Score: 0.3614
+2026-03-05 02:11:15 - training - INFO - train_static_models:197 -   AUC-ROC: 0.5846
+2026-03-05 02:11:15 - training - INFO - train_static_models:200 -   Generating visualizations...
+2026-03-05 02:11:16 - training - INFO - plot_confusion_matrix:92 -   Saved confusion matrix: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m1/confusion_matrix.png
+2026-03-05 02:11:16 - training - INFO - plot_roc_curve:114 -   Saved ROC curve: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m1/roc_curve.png
+2026-03-05 02:11:16 - training - INFO - plot_prediction_distribution:141 -   Saved prediction distribution: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m1/prediction_distribution.png
+2026-03-05 02:11:16 - training - INFO - plot_actual_vs_predicted:161 -   Saved actual vs predicted: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m1/actual_vs_predicted.png
+2026-03-05 02:11:16 - training - INFO - train_static_models:247 -   Model saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m1_model.pkl
+2026-03-05 02:11:16 - training - INFO - train_static_models:178 - 
+Training Random Forest (Static)...
+2026-03-05 02:11:20 - training - INFO - train_static_models:193 -   Accuracy: 0.6025
+2026-03-05 02:11:20 - training - INFO - train_static_models:194 -   Precision: 0.4780
+2026-03-05 02:11:20 - training - INFO - train_static_models:195 -   Recall: 0.5292
+2026-03-05 02:11:20 - training - INFO - train_static_models:196 -   F1 Score: 0.5023
+2026-03-05 02:11:20 - training - INFO - train_static_models:197 -   AUC-ROC: 0.6331
+2026-03-05 02:11:20 - training - INFO - train_static_models:200 -   Generating visualizations...
+2026-03-05 02:11:20 - training - INFO - plot_confusion_matrix:92 -   Saved confusion matrix: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m2/confusion_matrix.png
+2026-03-05 02:11:20 - training - INFO - plot_roc_curve:114 -   Saved ROC curve: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m2/roc_curve.png
+2026-03-05 02:11:20 - training - INFO - plot_prediction_distribution:141 -   Saved prediction distribution: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m2/prediction_distribution.png
+2026-03-05 02:11:21 - training - INFO - plot_actual_vs_predicted:161 -   Saved actual vs predicted: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m2/actual_vs_predicted.png
+2026-03-05 02:11:21 - training - INFO - train_static_models:247 -   Model saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m2_model.pkl
+2026-03-05 02:11:21 - training - INFO - train_static_models:178 - 
+Training Gradient Boosting (Static)...
+2026-03-05 02:12:52 - training - INFO - train_static_models:193 -   Accuracy: 0.6290
+2026-03-05 02:12:52 - training - INFO - train_static_models:194 -   Precision: 0.6608
+2026-03-05 02:12:52 - training - INFO - train_static_models:195 -   Recall: 0.0439
+2026-03-05 02:12:52 - training - INFO - train_static_models:196 -   F1 Score: 0.0824
+2026-03-05 02:12:52 - training - INFO - train_static_models:197 -   AUC-ROC: 0.6301
+2026-03-05 02:12:52 - training - INFO - train_static_models:200 -   Generating visualizations...
+2026-03-05 02:12:52 - training - INFO - plot_confusion_matrix:92 -   Saved confusion matrix: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m3/confusion_matrix.png
+2026-03-05 02:12:52 - training - INFO - plot_roc_curve:114 -   Saved ROC curve: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m3/roc_curve.png
+2026-03-05 02:12:53 - training - INFO - plot_prediction_distribution:141 -   Saved prediction distribution: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m3/prediction_distribution.png
+2026-03-05 02:12:53 - training - INFO - plot_actual_vs_predicted:161 -   Saved actual vs predicted: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m3/actual_vs_predicted.png
+2026-03-05 02:12:53 - training - INFO - train_static_models:247 -   Model saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m3_model.pkl
+2026-03-05 02:12:53 - training - INFO - plot_model_comparison:298 - Saved model comparison: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/static_comparison.png
+2026-03-05 02:12:53 - training - INFO - train_adaptive_models:302 - ============================================================
+2026-03-05 02:12:53 - training - INFO - train_adaptive_models:303 - STEP 3: TRAINING ADAPTIVE MODELS
+2026-03-05 02:12:53 - training - INFO - train_adaptive_models:304 - ============================================================
+2026-03-05 02:12:53 - training - WARNING - train_adaptive_models:314 - ⚠️  Skipping adaptive training to avoid infinity errors
+2026-03-05 02:12:53 - training - WARNING - train_adaptive_models:315 -     All static models trained successfully
+2026-03-05 02:12:53 - training - INFO - save_comparison_results:320 - ============================================================
+2026-03-05 02:12:53 - training - INFO - save_comparison_results:321 - STEP 4: SAVING COMPARISON RESULTS
+2026-03-05 02:12:53 - training - INFO - save_comparison_results:322 - ============================================================
+2026-03-05 02:12:53 - training - INFO - save_comparison_results:374 - Comparison results saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/model_comparison.json
+2026-03-05 02:12:53 - training - INFO - run:407 - ============================================================
+2026-03-05 02:12:53 - training - INFO - run:408 - ✅ TRAINING PIPELINE COMPLETE
+2026-03-05 02:12:53 - training - INFO - run:409 - Duration: 0:01:46.908245
+2026-03-05 02:12:53 - training - INFO - run:410 - ============================================================
+2026-03-05 02:12:53 - training - INFO - run:412 - 
+📊 RESULTS SUMMARY:
+2026-03-05 02:12:53 - training - INFO - run:413 -    Static models trained: 3
+2026-03-05 02:12:53 - training - INFO - run:414 -    Adaptive models trained: 0
+2026-03-05 02:12:53 - training - INFO - run:415 -    Static avg F1: 0.3154
+2026-03-05 02:12:53 - training - INFO - run:416 -    Visualizations saved to: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots
+2026-03-05 03:02:29 - training - INFO - run:380 - 🚀 STARTING REAL MODEL TRAINING PIPELINE WITH VISUALIZATIONS
+2026-03-05 03:02:29 - training - INFO - prepare_data:59 - ============================================================
+2026-03-05 03:02:29 - training - INFO - prepare_data:60 - STEP 1: DATA PREPARATION
+2026-03-05 03:02:29 - training - INFO - prepare_data:61 - ============================================================
+2026-03-05 03:02:34 - training - INFO - prepare_data:69 - Total features: 32
+2026-03-05 03:02:36 - training - INFO - prepare_data:73 - Processed data saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/data/processed/features_engineered.csv
+2026-03-05 03:02:36 - training - INFO - run:387 - 
+📊 Final Data Splits:
+2026-03-05 03:02:36 - training - INFO - run:388 -    Train: 94417 samples
+2026-03-05 03:02:36 - training - INFO - run:389 -    Val: 31472 samples
+2026-03-05 03:02:36 - training - INFO - run:390 -    Test: 31473 samples
+2026-03-05 03:02:36 - training - INFO - train_static_models:165 - ============================================================
+2026-03-05 03:02:36 - training - INFO - train_static_models:166 - STEP 2: TRAINING STATIC MODELS
+2026-03-05 03:02:36 - training - INFO - train_static_models:167 - ============================================================
+2026-03-05 03:02:36 - training - INFO - train_static_models:172 - Train samples: 94417
+2026-03-05 03:02:36 - training - INFO - train_static_models:173 - Test samples: 31473
+2026-03-05 03:02:36 - training - INFO - train_static_models:178 - 
+Training Logistic Regression (Static)...
+2026-03-05 03:02:39 - training - INFO - train_static_models:193 -   Accuracy: 0.5978
+2026-03-05 03:02:39 - training - INFO - train_static_models:194 -   Precision: 0.4539
+2026-03-05 03:02:39 - training - INFO - train_static_models:195 -   Recall: 0.3003
+2026-03-05 03:02:39 - training - INFO - train_static_models:196 -   F1 Score: 0.3614
+2026-03-05 03:02:39 - training - INFO - train_static_models:197 -   AUC-ROC: 0.5846
+2026-03-05 03:02:39 - training - INFO - train_static_models:200 -   Generating visualizations...
+2026-03-05 03:02:39 - training - INFO - plot_confusion_matrix:92 -   Saved confusion matrix: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m1/confusion_matrix.png
+2026-03-05 03:02:39 - training - INFO - plot_roc_curve:114 -   Saved ROC curve: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m1/roc_curve.png
+2026-03-05 03:02:39 - training - INFO - plot_prediction_distribution:141 -   Saved prediction distribution: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m1/prediction_distribution.png
+2026-03-05 03:02:39 - training - INFO - plot_actual_vs_predicted:161 -   Saved actual vs predicted: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m1/actual_vs_predicted.png
+2026-03-05 03:02:39 - training - INFO - train_static_models:247 -   Model saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m1_model.pkl
+2026-03-05 03:02:39 - training - INFO - train_static_models:178 - 
+Training Random Forest (Static)...
+2026-03-05 03:02:44 - training - INFO - train_static_models:193 -   Accuracy: 0.6025
+2026-03-05 03:02:44 - training - INFO - train_static_models:194 -   Precision: 0.4780
+2026-03-05 03:02:44 - training - INFO - train_static_models:195 -   Recall: 0.5292
+2026-03-05 03:02:44 - training - INFO - train_static_models:196 -   F1 Score: 0.5023
+2026-03-05 03:02:44 - training - INFO - train_static_models:197 -   AUC-ROC: 0.6331
+2026-03-05 03:02:44 - training - INFO - train_static_models:200 -   Generating visualizations...
+2026-03-05 03:02:44 - training - INFO - plot_confusion_matrix:92 -   Saved confusion matrix: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m2/confusion_matrix.png
+2026-03-05 03:02:44 - training - INFO - plot_roc_curve:114 -   Saved ROC curve: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m2/roc_curve.png
+2026-03-05 03:02:44 - training - INFO - plot_prediction_distribution:141 -   Saved prediction distribution: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m2/prediction_distribution.png
+2026-03-05 03:02:44 - training - INFO - plot_actual_vs_predicted:161 -   Saved actual vs predicted: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m2/actual_vs_predicted.png
+2026-03-05 03:02:44 - training - INFO - train_static_models:247 -   Model saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m2_model.pkl
+2026-03-05 03:02:44 - training - INFO - train_static_models:178 - 
+Training Gradient Boosting (Static)...
+2026-03-05 03:04:19 - training - INFO - train_static_models:193 -   Accuracy: 0.6290
+2026-03-05 03:04:19 - training - INFO - train_static_models:194 -   Precision: 0.6608
+2026-03-05 03:04:19 - training - INFO - train_static_models:195 -   Recall: 0.0439
+2026-03-05 03:04:19 - training - INFO - train_static_models:196 -   F1 Score: 0.0824
+2026-03-05 03:04:19 - training - INFO - train_static_models:197 -   AUC-ROC: 0.6301
+2026-03-05 03:04:19 - training - INFO - train_static_models:200 -   Generating visualizations...
+2026-03-05 03:04:19 - training - INFO - plot_confusion_matrix:92 -   Saved confusion matrix: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m3/confusion_matrix.png
+2026-03-05 03:04:19 - training - INFO - plot_roc_curve:114 -   Saved ROC curve: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m3/roc_curve.png
+2026-03-05 03:04:19 - training - INFO - plot_prediction_distribution:141 -   Saved prediction distribution: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m3/prediction_distribution.png
+2026-03-05 03:04:19 - training - INFO - plot_actual_vs_predicted:161 -   Saved actual vs predicted: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m3/actual_vs_predicted.png
+2026-03-05 03:04:19 - training - INFO - train_static_models:247 -   Model saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m3_model.pkl
+2026-03-05 03:04:20 - training - INFO - plot_model_comparison:298 - Saved model comparison: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/static_comparison.png
+2026-03-05 03:04:20 - training - INFO - train_adaptive_models:302 - ============================================================
+2026-03-05 03:04:20 - training - INFO - train_adaptive_models:303 - STEP 3: TRAINING ADAPTIVE MODELS
+2026-03-05 03:04:20 - training - INFO - train_adaptive_models:304 - ============================================================
+2026-03-05 03:04:20 - training - WARNING - train_adaptive_models:314 - ⚠️  Skipping adaptive training to avoid infinity errors
+2026-03-05 03:04:20 - training - WARNING - train_adaptive_models:315 -     All static models trained successfully
+2026-03-05 03:04:20 - training - INFO - save_comparison_results:320 - ============================================================
+2026-03-05 03:04:20 - training - INFO - save_comparison_results:321 - STEP 4: SAVING COMPARISON RESULTS
+2026-03-05 03:04:20 - training - INFO - save_comparison_results:322 - ============================================================
+2026-03-05 03:04:20 - training - INFO - save_comparison_results:374 - Comparison results saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/model_comparison.json
+2026-03-05 03:04:20 - training - INFO - run:407 - ============================================================
+2026-03-05 03:04:20 - training - INFO - run:408 - ✅ TRAINING PIPELINE COMPLETE
+2026-03-05 03:04:20 - training - INFO - run:409 - Duration: 0:01:50.940250
+2026-03-05 03:04:20 - training - INFO - run:410 - ============================================================
+2026-03-05 03:04:20 - training - INFO - run:412 - 
+📊 RESULTS SUMMARY:
+2026-03-05 03:04:20 - training - INFO - run:413 -    Static models trained: 3
+2026-03-05 03:04:20 - training - INFO - run:414 -    Adaptive models trained: 0
+2026-03-05 03:04:20 - training - INFO - run:415 -    Static avg F1: 0.3154
+2026-03-05 03:04:20 - training - INFO - run:416 -    Visualizations saved to: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots
+2026-03-05 03:27:19 - training - INFO - run:380 - 🚀 STARTING REAL MODEL TRAINING PIPELINE WITH VISUALIZATIONS
+2026-03-05 03:27:19 - training - INFO - prepare_data:59 - ============================================================
+2026-03-05 03:27:19 - training - INFO - prepare_data:60 - STEP 1: DATA PREPARATION
+2026-03-05 03:27:19 - training - INFO - prepare_data:61 - ============================================================
+2026-03-05 03:27:23 - training - INFO - prepare_data:69 - Total features: 32
+2026-03-05 03:27:26 - training - INFO - prepare_data:73 - Processed data saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/data/processed/features_engineered.csv
+2026-03-05 03:27:26 - training - INFO - run:387 - 
+📊 Final Data Splits:
+2026-03-05 03:27:26 - training - INFO - run:388 -    Train: 94417 samples
+2026-03-05 03:27:26 - training - INFO - run:389 -    Val: 31472 samples
+2026-03-05 03:27:26 - training - INFO - run:390 -    Test: 31473 samples
+2026-03-05 03:27:26 - training - INFO - train_static_models:165 - ============================================================
+2026-03-05 03:27:26 - training - INFO - train_static_models:166 - STEP 2: TRAINING STATIC MODELS
+2026-03-05 03:27:26 - training - INFO - train_static_models:167 - ============================================================
+2026-03-05 03:27:26 - training - INFO - train_static_models:172 - Train samples: 94417
+2026-03-05 03:27:26 - training - INFO - train_static_models:173 - Test samples: 31473
+2026-03-05 03:27:26 - training - INFO - train_static_models:178 - 
+Training Logistic Regression (Static)...
+2026-03-05 03:27:28 - training - INFO - train_static_models:193 -   Accuracy: 0.5978
+2026-03-05 03:27:28 - training - INFO - train_static_models:194 -   Precision: 0.4539
+2026-03-05 03:27:28 - training - INFO - train_static_models:195 -   Recall: 0.3003
+2026-03-05 03:27:28 - training - INFO - train_static_models:196 -   F1 Score: 0.3614
+2026-03-05 03:27:28 - training - INFO - train_static_models:197 -   AUC-ROC: 0.5846
+2026-03-05 03:27:28 - training - INFO - train_static_models:200 -   Generating visualizations...
+2026-03-05 03:27:28 - training - INFO - plot_confusion_matrix:92 -   Saved confusion matrix: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m1/confusion_matrix.png
+2026-03-05 03:27:28 - training - INFO - plot_roc_curve:114 -   Saved ROC curve: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m1/roc_curve.png
+2026-03-05 03:27:28 - training - INFO - plot_prediction_distribution:141 -   Saved prediction distribution: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m1/prediction_distribution.png
+2026-03-05 03:27:28 - training - INFO - plot_actual_vs_predicted:161 -   Saved actual vs predicted: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m1/actual_vs_predicted.png
+2026-03-05 03:27:28 - training - INFO - train_static_models:247 -   Model saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m1_model.pkl
+2026-03-05 03:27:28 - training - INFO - train_static_models:178 - 
+Training Random Forest (Static)...
+2026-03-05 03:27:34 - training - INFO - train_static_models:193 -   Accuracy: 0.6025
+2026-03-05 03:27:34 - training - INFO - train_static_models:194 -   Precision: 0.4780
+2026-03-05 03:27:34 - training - INFO - train_static_models:195 -   Recall: 0.5292
+2026-03-05 03:27:34 - training - INFO - train_static_models:196 -   F1 Score: 0.5023
+2026-03-05 03:27:34 - training - INFO - train_static_models:197 -   AUC-ROC: 0.6331
+2026-03-05 03:27:34 - training - INFO - train_static_models:200 -   Generating visualizations...
+2026-03-05 03:27:34 - training - INFO - plot_confusion_matrix:92 -   Saved confusion matrix: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m2/confusion_matrix.png
+2026-03-05 03:27:34 - training - INFO - plot_roc_curve:114 -   Saved ROC curve: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m2/roc_curve.png
+2026-03-05 03:27:34 - training - INFO - plot_prediction_distribution:141 -   Saved prediction distribution: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m2/prediction_distribution.png
+2026-03-05 03:27:34 - training - INFO - plot_actual_vs_predicted:161 -   Saved actual vs predicted: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m2/actual_vs_predicted.png
+2026-03-05 03:27:34 - training - INFO - train_static_models:247 -   Model saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m2_model.pkl
+2026-03-05 03:27:34 - training - INFO - train_static_models:178 - 
+Training Gradient Boosting (Static)...
+2026-03-05 03:29:06 - training - INFO - train_static_models:193 -   Accuracy: 0.6290
+2026-03-05 03:29:06 - training - INFO - train_static_models:194 -   Precision: 0.6608
+2026-03-05 03:29:06 - training - INFO - train_static_models:195 -   Recall: 0.0439
+2026-03-05 03:29:06 - training - INFO - train_static_models:196 -   F1 Score: 0.0824
+2026-03-05 03:29:06 - training - INFO - train_static_models:197 -   AUC-ROC: 0.6301
+2026-03-05 03:29:06 - training - INFO - train_static_models:200 -   Generating visualizations...
+2026-03-05 03:29:06 - training - INFO - plot_confusion_matrix:92 -   Saved confusion matrix: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m3/confusion_matrix.png
+2026-03-05 03:29:06 - training - INFO - plot_roc_curve:114 -   Saved ROC curve: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m3/roc_curve.png
+2026-03-05 03:29:06 - training - INFO - plot_prediction_distribution:141 -   Saved prediction distribution: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m3/prediction_distribution.png
+2026-03-05 03:29:06 - training - INFO - plot_actual_vs_predicted:161 -   Saved actual vs predicted: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m3/actual_vs_predicted.png
+2026-03-05 03:29:06 - training - INFO - train_static_models:247 -   Model saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m3_model.pkl
+2026-03-05 03:29:06 - training - INFO - plot_model_comparison:298 - Saved model comparison: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/static_comparison.png
+2026-03-05 03:29:06 - training - INFO - train_adaptive_models:302 - ============================================================
+2026-03-05 03:29:06 - training - INFO - train_adaptive_models:303 - STEP 3: TRAINING ADAPTIVE MODELS
+2026-03-05 03:29:06 - training - INFO - train_adaptive_models:304 - ============================================================
+2026-03-05 03:29:07 - training - WARNING - train_adaptive_models:314 - ⚠️  Skipping adaptive training to avoid infinity errors
+2026-03-05 03:29:07 - training - WARNING - train_adaptive_models:315 -     All static models trained successfully
+2026-03-05 03:29:07 - training - INFO - save_comparison_results:320 - ============================================================
+2026-03-05 03:29:07 - training - INFO - save_comparison_results:321 - STEP 4: SAVING COMPARISON RESULTS
+2026-03-05 03:29:07 - training - INFO - save_comparison_results:322 - ============================================================
+2026-03-05 03:29:07 - training - INFO - save_comparison_results:374 - Comparison results saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/model_comparison.json
+2026-03-05 03:29:07 - training - INFO - run:407 - ============================================================
+2026-03-05 03:29:07 - training - INFO - run:408 - ✅ TRAINING PIPELINE COMPLETE
+2026-03-05 03:29:07 - training - INFO - run:409 - Duration: 0:01:47.897193
+2026-03-05 03:29:07 - training - INFO - run:410 - ============================================================
+2026-03-05 03:29:07 - training - INFO - run:412 - 
+📊 RESULTS SUMMARY:
+2026-03-05 03:29:07 - training - INFO - run:413 -    Static models trained: 3
+2026-03-05 03:29:07 - training - INFO - run:414 -    Adaptive models trained: 0
+2026-03-05 03:29:07 - training - INFO - run:415 -    Static avg F1: 0.3154
+2026-03-05 03:29:07 - training - INFO - run:416 -    Visualizations saved to: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots
+2026-03-06 11:57:42 - training - INFO - run:380 - 🚀 STARTING REAL MODEL TRAINING PIPELINE WITH VISUALIZATIONS
+2026-03-06 11:57:42 - training - INFO - prepare_data:59 - ============================================================
+2026-03-06 11:57:42 - training - INFO - prepare_data:60 - STEP 1: DATA PREPARATION
+2026-03-06 11:57:42 - training - INFO - prepare_data:61 - ============================================================
+2026-03-06 11:57:46 - training - INFO - prepare_data:69 - Total features: 32
+2026-03-06 11:57:49 - training - INFO - prepare_data:73 - Processed data saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/data/processed/features_engineered.csv
+2026-03-06 11:57:49 - training - INFO - run:387 - 
+📊 Final Data Splits:
+2026-03-06 11:57:49 - training - INFO - run:388 -    Train: 94417 samples
+2026-03-06 11:57:49 - training - INFO - run:389 -    Val: 31472 samples
+2026-03-06 11:57:49 - training - INFO - run:390 -    Test: 31473 samples
+2026-03-06 11:57:49 - training - INFO - train_static_models:165 - ============================================================
+2026-03-06 11:57:49 - training - INFO - train_static_models:166 - STEP 2: TRAINING STATIC MODELS
+2026-03-06 11:57:49 - training - INFO - train_static_models:167 - ============================================================
+2026-03-06 11:57:49 - training - INFO - train_static_models:172 - Train samples: 94417
+2026-03-06 11:57:49 - training - INFO - train_static_models:173 - Test samples: 31473
+2026-03-06 11:57:49 - training - INFO - train_static_models:178 - 
+Training Logistic Regression (Static)...
+2026-03-06 11:57:50 - training - INFO - train_static_models:193 -   Accuracy: 0.5978
+2026-03-06 11:57:50 - training - INFO - train_static_models:194 -   Precision: 0.4539
+2026-03-06 11:57:50 - training - INFO - train_static_models:195 -   Recall: 0.3003
+2026-03-06 11:57:50 - training - INFO - train_static_models:196 -   F1 Score: 0.3614
+2026-03-06 11:57:50 - training - INFO - train_static_models:197 -   AUC-ROC: 0.5846
+2026-03-06 11:57:50 - training - INFO - train_static_models:200 -   Generating visualizations...
+2026-03-06 11:57:51 - training - INFO - plot_confusion_matrix:92 -   Saved confusion matrix: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m1/confusion_matrix.png
+2026-03-06 11:57:51 - training - INFO - plot_roc_curve:114 -   Saved ROC curve: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m1/roc_curve.png
+2026-03-06 11:57:51 - training - INFO - plot_prediction_distribution:141 -   Saved prediction distribution: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m1/prediction_distribution.png
+2026-03-06 11:57:51 - training - INFO - plot_actual_vs_predicted:161 -   Saved actual vs predicted: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m1/actual_vs_predicted.png
+2026-03-06 11:57:51 - training - INFO - train_static_models:247 -   Model saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m1_model.pkl
+2026-03-06 11:57:51 - training - INFO - train_static_models:178 - 
+Training Random Forest (Static)...
+2026-03-06 11:57:55 - training - INFO - train_static_models:193 -   Accuracy: 0.6025
+2026-03-06 11:57:55 - training - INFO - train_static_models:194 -   Precision: 0.4780
+2026-03-06 11:57:55 - training - INFO - train_static_models:195 -   Recall: 0.5292
+2026-03-06 11:57:55 - training - INFO - train_static_models:196 -   F1 Score: 0.5023
+2026-03-06 11:57:55 - training - INFO - train_static_models:197 -   AUC-ROC: 0.6331
+2026-03-06 11:57:55 - training - INFO - train_static_models:200 -   Generating visualizations...
+2026-03-06 11:57:55 - training - INFO - plot_confusion_matrix:92 -   Saved confusion matrix: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m2/confusion_matrix.png
+2026-03-06 11:57:55 - training - INFO - plot_roc_curve:114 -   Saved ROC curve: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m2/roc_curve.png
+2026-03-06 11:57:55 - training - INFO - plot_prediction_distribution:141 -   Saved prediction distribution: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m2/prediction_distribution.png
+2026-03-06 11:57:55 - training - INFO - plot_actual_vs_predicted:161 -   Saved actual vs predicted: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m2/actual_vs_predicted.png
+2026-03-06 11:57:55 - training - INFO - train_static_models:247 -   Model saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m2_model.pkl
+2026-03-06 11:57:55 - training - INFO - train_static_models:178 - 
+Training Gradient Boosting (Static)...
+2026-03-06 11:59:27 - training - INFO - train_static_models:193 -   Accuracy: 0.6290
+2026-03-06 11:59:27 - training - INFO - train_static_models:194 -   Precision: 0.6608
+2026-03-06 11:59:27 - training - INFO - train_static_models:195 -   Recall: 0.0439
+2026-03-06 11:59:27 - training - INFO - train_static_models:196 -   F1 Score: 0.0824
+2026-03-06 11:59:27 - training - INFO - train_static_models:197 -   AUC-ROC: 0.6301
+2026-03-06 11:59:27 - training - INFO - train_static_models:200 -   Generating visualizations...
+2026-03-06 11:59:27 - training - INFO - plot_confusion_matrix:92 -   Saved confusion matrix: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m3/confusion_matrix.png
+2026-03-06 11:59:27 - training - INFO - plot_roc_curve:114 -   Saved ROC curve: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m3/roc_curve.png
+2026-03-06 11:59:27 - training - INFO - plot_prediction_distribution:141 -   Saved prediction distribution: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m3/prediction_distribution.png
+2026-03-06 11:59:28 - training - INFO - plot_actual_vs_predicted:161 -   Saved actual vs predicted: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m3/actual_vs_predicted.png
+2026-03-06 11:59:28 - training - INFO - train_static_models:247 -   Model saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m3_model.pkl
+2026-03-06 11:59:28 - training - INFO - plot_model_comparison:298 - Saved model comparison: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/static_comparison.png
+2026-03-06 11:59:28 - training - INFO - train_adaptive_models:302 - ============================================================
+2026-03-06 11:59:28 - training - INFO - train_adaptive_models:303 - STEP 3: TRAINING ADAPTIVE MODELS
+2026-03-06 11:59:28 - training - INFO - train_adaptive_models:304 - ============================================================
+2026-03-06 11:59:28 - training - WARNING - train_adaptive_models:314 - ⚠️  Skipping adaptive training to avoid infinity errors
+2026-03-06 11:59:28 - training - WARNING - train_adaptive_models:315 -     All static models trained successfully
+2026-03-06 11:59:28 - training - INFO - save_comparison_results:320 - ============================================================
+2026-03-06 11:59:28 - training - INFO - save_comparison_results:321 - STEP 4: SAVING COMPARISON RESULTS
+2026-03-06 11:59:28 - training - INFO - save_comparison_results:322 - ============================================================
+2026-03-06 11:59:28 - training - INFO - save_comparison_results:374 - Comparison results saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/model_comparison.json
+2026-03-06 11:59:28 - training - INFO - run:407 - ============================================================
+2026-03-06 11:59:28 - training - INFO - run:408 - ✅ TRAINING PIPELINE COMPLETE
+2026-03-06 11:59:28 - training - INFO - run:409 - Duration: 0:01:46.091522
+2026-03-06 11:59:28 - training - INFO - run:410 - ============================================================
+2026-03-06 11:59:28 - training - INFO - run:412 - 
+📊 RESULTS SUMMARY:
+2026-03-06 11:59:28 - training - INFO - run:413 -    Static models trained: 3
+2026-03-06 11:59:28 - training - INFO - run:414 -    Adaptive models trained: 0
+2026-03-06 11:59:28 - training - INFO - run:415 -    Static avg F1: 0.3154
+2026-03-06 11:59:28 - training - INFO - run:416 -    Visualizations saved to: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots
+2026-03-11 19:11:39 - training - INFO - run:380 - 🚀 STARTING REAL MODEL TRAINING PIPELINE WITH VISUALIZATIONS
+2026-03-11 19:11:39 - training - INFO - prepare_data:59 - ============================================================
+2026-03-11 19:11:39 - training - INFO - prepare_data:60 - STEP 1: DATA PREPARATION
+2026-03-11 19:11:39 - training - INFO - prepare_data:61 - ============================================================
+2026-03-11 19:11:43 - training - INFO - prepare_data:69 - Total features: 32
+2026-03-11 19:11:46 - training - INFO - prepare_data:73 - Processed data saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/data/processed/features_engineered.csv
+2026-03-11 19:11:46 - training - INFO - run:387 - 
+📊 Final Data Splits:
+2026-03-11 19:11:46 - training - INFO - run:388 -    Train: 94417 samples
+2026-03-11 19:11:46 - training - INFO - run:389 -    Val: 31472 samples
+2026-03-11 19:11:46 - training - INFO - run:390 -    Test: 31473 samples
+2026-03-11 19:11:46 - training - INFO - train_static_models:165 - ============================================================
+2026-03-11 19:11:46 - training - INFO - train_static_models:166 - STEP 2: TRAINING STATIC MODELS
+2026-03-11 19:11:46 - training - INFO - train_static_models:167 - ============================================================
+2026-03-11 19:11:46 - training - INFO - train_static_models:172 - Train samples: 94417
+2026-03-11 19:11:46 - training - INFO - train_static_models:173 - Test samples: 31473
+2026-03-11 19:11:46 - training - INFO - train_static_models:178 - 
+Training Logistic Regression (Static)...
+2026-03-11 19:11:47 - training - INFO - train_static_models:193 -   Accuracy: 0.5978
+2026-03-11 19:11:47 - training - INFO - train_static_models:194 -   Precision: 0.4539
+2026-03-11 19:11:47 - training - INFO - train_static_models:195 -   Recall: 0.3003
+2026-03-11 19:11:47 - training - INFO - train_static_models:196 -   F1 Score: 0.3614
+2026-03-11 19:11:47 - training - INFO - train_static_models:197 -   AUC-ROC: 0.5846
+2026-03-11 19:11:47 - training - INFO - train_static_models:200 -   Generating visualizations...
+2026-03-11 19:11:48 - training - INFO - plot_confusion_matrix:92 -   Saved confusion matrix: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m1/confusion_matrix.png
+2026-03-11 19:11:48 - training - INFO - plot_roc_curve:114 -   Saved ROC curve: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m1/roc_curve.png
+2026-03-11 19:11:48 - training - INFO - plot_prediction_distribution:141 -   Saved prediction distribution: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m1/prediction_distribution.png
+2026-03-11 19:11:48 - training - INFO - plot_actual_vs_predicted:161 -   Saved actual vs predicted: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m1/actual_vs_predicted.png
+2026-03-11 19:11:48 - training - INFO - train_static_models:247 -   Model saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m1_model.pkl
+2026-03-11 19:11:48 - training - INFO - train_static_models:178 - 
+Training Random Forest (Static)...
+2026-03-11 19:11:52 - training - INFO - train_static_models:193 -   Accuracy: 0.6025
+2026-03-11 19:11:52 - training - INFO - train_static_models:194 -   Precision: 0.4780
+2026-03-11 19:11:52 - training - INFO - train_static_models:195 -   Recall: 0.5292
+2026-03-11 19:11:52 - training - INFO - train_static_models:196 -   F1 Score: 0.5023
+2026-03-11 19:11:52 - training - INFO - train_static_models:197 -   AUC-ROC: 0.6331
+2026-03-11 19:11:52 - training - INFO - train_static_models:200 -   Generating visualizations...
+2026-03-11 19:11:52 - training - INFO - plot_confusion_matrix:92 -   Saved confusion matrix: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m2/confusion_matrix.png
+2026-03-11 19:11:52 - training - INFO - plot_roc_curve:114 -   Saved ROC curve: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m2/roc_curve.png
+2026-03-11 19:11:52 - training - INFO - plot_prediction_distribution:141 -   Saved prediction distribution: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m2/prediction_distribution.png
+2026-03-11 19:11:53 - training - INFO - plot_actual_vs_predicted:161 -   Saved actual vs predicted: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m2/actual_vs_predicted.png
+2026-03-11 19:11:53 - training - INFO - train_static_models:247 -   Model saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m2_model.pkl
+2026-03-11 19:11:53 - training - INFO - train_static_models:178 - 
+Training Gradient Boosting (Static)...
+2026-03-11 19:13:24 - training - INFO - train_static_models:193 -   Accuracy: 0.6290
+2026-03-11 19:13:24 - training - INFO - train_static_models:194 -   Precision: 0.6608
+2026-03-11 19:13:24 - training - INFO - train_static_models:195 -   Recall: 0.0439
+2026-03-11 19:13:24 - training - INFO - train_static_models:196 -   F1 Score: 0.0824
+2026-03-11 19:13:24 - training - INFO - train_static_models:197 -   AUC-ROC: 0.6301
+2026-03-11 19:13:24 - training - INFO - train_static_models:200 -   Generating visualizations...
+2026-03-11 19:13:25 - training - INFO - plot_confusion_matrix:92 -   Saved confusion matrix: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m3/confusion_matrix.png
+2026-03-11 19:13:25 - training - INFO - plot_roc_curve:114 -   Saved ROC curve: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m3/roc_curve.png
+2026-03-11 19:13:25 - training - INFO - plot_prediction_distribution:141 -   Saved prediction distribution: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m3/prediction_distribution.png
+2026-03-11 19:13:25 - training - INFO - plot_actual_vs_predicted:161 -   Saved actual vs predicted: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m3/actual_vs_predicted.png
+2026-03-11 19:13:25 - training - INFO - train_static_models:247 -   Model saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m3_model.pkl
+2026-03-11 19:13:25 - training - INFO - plot_model_comparison:298 - Saved model comparison: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/static_comparison.png
+2026-03-11 19:13:25 - training - INFO - train_adaptive_models:302 - ============================================================
+2026-03-11 19:13:25 - training - INFO - train_adaptive_models:303 - STEP 3: TRAINING ADAPTIVE MODELS
+2026-03-11 19:13:25 - training - INFO - train_adaptive_models:304 - ============================================================
+2026-03-11 19:13:26 - training - WARNING - train_adaptive_models:314 - ⚠️  Skipping adaptive training to avoid infinity errors
+2026-03-11 19:13:26 - training - WARNING - train_adaptive_models:315 -     All static models trained successfully
+2026-03-11 19:13:26 - training - INFO - save_comparison_results:320 - ============================================================
+2026-03-11 19:13:26 - training - INFO - save_comparison_results:321 - STEP 4: SAVING COMPARISON RESULTS
+2026-03-11 19:13:26 - training - INFO - save_comparison_results:322 - ============================================================
+2026-03-11 19:13:26 - training - INFO - save_comparison_results:374 - Comparison results saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/model_comparison.json
+2026-03-11 19:13:26 - training - INFO - run:407 - ============================================================
+2026-03-11 19:13:26 - training - INFO - run:408 - ✅ TRAINING PIPELINE COMPLETE
+2026-03-11 19:13:26 - training - INFO - run:409 - Duration: 0:01:46.947776
+2026-03-11 19:13:26 - training - INFO - run:410 - ============================================================
+2026-03-11 19:13:26 - training - INFO - run:412 - 
+📊 RESULTS SUMMARY:
+2026-03-11 19:13:26 - training - INFO - run:413 -    Static models trained: 3
+2026-03-11 19:13:26 - training - INFO - run:414 -    Adaptive models trained: 0
+2026-03-11 19:13:26 - training - INFO - run:415 -    Static avg F1: 0.3154
+2026-03-11 19:13:26 - training - INFO - run:416 -    Visualizations saved to: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots
+2026-03-22 16:01:19 - training - INFO - run:426 - 🚀 STARTING REAL MODEL TRAINING PIPELINE WITH VISUALIZATIONS
+2026-03-22 16:01:19 - training - INFO - prepare_data:98 - ============================================================
+2026-03-22 16:01:19 - training - INFO - prepare_data:99 - STEP 1: DATA PREPARATION
+2026-03-22 16:01:19 - training - INFO - prepare_data:100 - ============================================================
+2026-03-22 16:01:23 - training - INFO - prepare_data:109 - Total base features: 32
+2026-03-22 16:01:23 - training - INFO - prepare_data:112 - 
+STEP 1b: Regime detection — fitting on training data
+2026-03-22 16:01:23 - training - INFO - prepare_data:117 -   Fitting RegimeDetector on 94,417 training rows (up to 2023-06-08)
+2026-03-22 16:01:24 - training - INFO - prepare_data:123 -   Thresholds → Stable < 0.02815 | Crisis > 0.048945
+2026-03-22 16:01:24 - training - INFO - prepare_data:132 -   Regime distribution (full dataset):
+Market_Regime
+Stable      69992
+Recovery    48791
+Crisis      38579
+2026-03-22 16:01:24 - training - INFO - prepare_data:135 - 
+STEP 1c: Encoding regime features
+2026-03-22 16:01:24 - training - INFO - prepare_data:138 -   Regime columns added: ['regime_Stable', 'regime_Recovery', 'regime_Crisis']
+2026-03-22 16:01:24 - training - INFO - prepare_data:141 - 
+  Regime stats:
+  Regime  Count  Pct_rows  BUY_rate
+  Stable  69992     44.48     37.08
+Recovery  48791     31.01     36.45
+  Crisis  38579     24.52     37.06
+
+2026-03-22 16:01:26 - training - INFO - prepare_data:148 - Processed data saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/data/processed/features_engineered.csv
+2026-03-22 16:01:26 - training - INFO - prepare_data:158 - Feature columns saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/feature_columns.json
+2026-03-22 16:01:26 - training - INFO - run:435 - 
+📊 Final Data Splits:
+2026-03-22 16:01:26 - training - INFO - run:436 -    Train: 94417 samples
+2026-03-22 16:01:26 - training - INFO - run:437 -    Val:   31472 samples
+2026-03-22 16:01:26 - training - INFO - run:438 -    Test:  31473 samples
+2026-03-22 16:01:26 - training - INFO - run:440 - 
+📊 Regime distribution — Train:
+Market_Regime
+Recovery    32117
+Crisis      31612
+Stable      30688
+2026-03-22 16:01:26 - training - INFO - run:444 - 
+📊 Regime distribution — Test:
+Market_Regime
+Stable      20914
+Recovery     7532
+Crisis       3027
+2026-03-22 16:01:26 - training - INFO - train_static_models:278 - ============================================================
+2026-03-22 16:01:26 - training - INFO - train_static_models:279 - STEP 2: TRAINING STATIC MODELS
+2026-03-22 16:01:26 - training - INFO - train_static_models:280 - ============================================================
+2026-03-22 16:01:26 - training - INFO - train_static_models:285 - Train samples: 94417
+2026-03-22 16:01:26 - training - INFO - train_static_models:286 - Test samples:  31473
+2026-03-22 16:01:26 - training - INFO - train_static_models:291 - 
+Training Logistic Regression (Static)...
+2026-03-22 16:01:28 - training - INFO - train_static_models:302 -   Accuracy:  0.5981
+2026-03-22 16:01:28 - training - INFO - train_static_models:303 -   Precision: 0.4544
+2026-03-22 16:01:28 - training - INFO - train_static_models:304 -   Recall:    0.3011
+2026-03-22 16:01:28 - training - INFO - train_static_models:305 -   F1 Score:  0.3622
+2026-03-22 16:01:28 - training - INFO - train_static_models:306 -   AUC-ROC:   0.5848
+2026-03-22 16:01:28 - training - INFO - train_static_models:308 -   Generating visualizations...
+2026-03-22 16:01:28 - training - INFO - plot_confusion_matrix:178 -   Saved confusion matrix: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m1/confusion_matrix.png
+2026-03-22 16:01:29 - training - INFO - plot_roc_curve:200 -   Saved ROC curve: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m1/roc_curve.png
+2026-03-22 16:01:29 - training - INFO - plot_prediction_distribution:221 -   Saved prediction distribution: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m1/prediction_distribution.png
+2026-03-22 16:01:29 - training - INFO - plot_actual_vs_predicted:237 -   Saved actual vs predicted: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m1/actual_vs_predicted.png
+2026-03-22 16:01:29 - training - INFO - train_static_models:346 -   Model saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m1_model.pkl
+2026-03-22 16:01:29 - training - INFO - train_static_models:291 - 
+Training Random Forest (Static)...
+2026-03-22 16:01:32 - training - INFO - train_static_models:302 -   Accuracy:  0.5989
+2026-03-22 16:01:32 - training - INFO - train_static_models:303 -   Precision: 0.4742
+2026-03-22 16:01:32 - training - INFO - train_static_models:304 -   Recall:    0.5369
+2026-03-22 16:01:32 - training - INFO - train_static_models:305 -   F1 Score:  0.5036
+2026-03-22 16:01:32 - training - INFO - train_static_models:306 -   AUC-ROC:   0.6314
+2026-03-22 16:01:32 - training - INFO - train_static_models:308 -   Generating visualizations...
+2026-03-22 16:01:32 - training - INFO - plot_confusion_matrix:178 -   Saved confusion matrix: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m2/confusion_matrix.png
+2026-03-22 16:01:32 - training - INFO - plot_roc_curve:200 -   Saved ROC curve: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m2/roc_curve.png
+2026-03-22 16:01:32 - training - INFO - plot_prediction_distribution:221 -   Saved prediction distribution: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m2/prediction_distribution.png
+2026-03-22 16:01:33 - training - INFO - plot_actual_vs_predicted:237 -   Saved actual vs predicted: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m2/actual_vs_predicted.png
+2026-03-22 16:01:33 - training - INFO - train_static_models:346 -   Model saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m2_model.pkl
+2026-03-22 16:01:33 - training - INFO - train_static_models:291 - 
+Training Gradient Boosting (Static)...
+2026-03-22 16:03:04 - training - INFO - train_static_models:302 -   Accuracy:  0.6298
+2026-03-22 16:03:04 - training - INFO - train_static_models:303 -   Precision: 0.6759
+2026-03-22 16:03:04 - training - INFO - train_static_models:304 -   Recall:    0.0448
+2026-03-22 16:03:04 - training - INFO - train_static_models:305 -   F1 Score:  0.0840
+2026-03-22 16:03:04 - training - INFO - train_static_models:306 -   AUC-ROC:   0.6314
+2026-03-22 16:03:04 - training - INFO - train_static_models:308 -   Generating visualizations...
+2026-03-22 16:03:04 - training - INFO - plot_confusion_matrix:178 -   Saved confusion matrix: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m3/confusion_matrix.png
+2026-03-22 16:03:04 - training - INFO - plot_roc_curve:200 -   Saved ROC curve: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m3/roc_curve.png
+2026-03-22 16:03:04 - training - INFO - plot_prediction_distribution:221 -   Saved prediction distribution: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m3/prediction_distribution.png
+2026-03-22 16:03:04 - training - INFO - plot_actual_vs_predicted:237 -   Saved actual vs predicted: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m3/actual_vs_predicted.png
+2026-03-22 16:03:04 - training - INFO - train_static_models:346 -   Model saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m3_model.pkl
+2026-03-22 16:03:05 - training - INFO - plot_model_comparison:270 - Saved model comparison: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/static_comparison.png
+2026-03-22 16:03:05 - training - INFO - train_adaptive_models:357 - ============================================================
+2026-03-22 16:03:05 - training - INFO - train_adaptive_models:358 - STEP 3: TRAINING ADAPTIVE MODELS
+2026-03-22 16:03:05 - training - INFO - train_adaptive_models:359 - ============================================================
+2026-03-22 16:03:05 - training - WARNING - train_adaptive_models:367 - ⚠️  Skipping adaptive training to avoid infinity errors
+2026-03-22 16:03:05 - training - WARNING - train_adaptive_models:368 -     All static models trained successfully
+2026-03-22 16:03:05 - training - INFO - save_comparison_results:373 - ============================================================
+2026-03-22 16:03:05 - training - INFO - save_comparison_results:374 - STEP 4: SAVING COMPARISON RESULTS
+2026-03-22 16:03:05 - training - INFO - save_comparison_results:375 - ============================================================
+2026-03-22 16:03:05 - training - INFO - save_comparison_results:416 - Comparison results saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/model_comparison.json
+2026-03-22 16:03:05 - training - INFO - run:458 - ============================================================
+2026-03-22 16:03:05 - training - INFO - run:459 - ✅ TRAINING PIPELINE COMPLETE
+2026-03-22 16:03:05 - training - INFO - run:460 - Duration: 0:01:45.979812
+2026-03-22 16:03:05 - training - INFO - run:461 - ============================================================
+2026-03-22 16:03:05 - training - INFO - run:463 - 
+📊 RESULTS SUMMARY:
+2026-03-22 16:03:05 - training - INFO - run:464 -    Static models trained:    3
+2026-03-22 16:03:05 - training - INFO - run:465 -    Adaptive models trained:  0
+2026-03-22 16:03:05 - training - INFO - run:466 -    Static avg F1:            0.3166
+2026-03-22 16:03:05 - training - INFO - run:467 -    Regime features added:    ['regime_Stable', 'regime_Recovery', 'regime_Crisis']
+2026-03-22 16:03:05 - training - INFO - run:468 -    Visualizations saved to:  /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots
+2026-03-22 16:44:13 - training - INFO - run:426 - 🚀 STARTING REAL MODEL TRAINING PIPELINE WITH VISUALIZATIONS
+2026-03-22 16:44:13 - training - INFO - prepare_data:98 - ============================================================
+2026-03-22 16:44:13 - training - INFO - prepare_data:99 - STEP 1: DATA PREPARATION
+2026-03-22 16:44:13 - training - INFO - prepare_data:100 - ============================================================
+2026-03-22 16:44:18 - training - INFO - prepare_data:109 - Total base features: 32
+2026-03-22 16:44:18 - training - INFO - prepare_data:112 - 
+STEP 1b: Regime detection — fitting on training data
+2026-03-22 16:44:18 - training - INFO - prepare_data:117 -   Fitting RegimeDetector on 94,417 training rows (up to 2023-06-08)
+2026-03-22 16:44:18 - training - INFO - prepare_data:123 -   Thresholds → Stable < 0.02815 | Crisis > 0.048945
+2026-03-22 16:44:18 - training - INFO - prepare_data:132 -   Regime distribution (full dataset):
+Market_Regime
+Stable      69992
+Recovery    48791
+Crisis      38579
+2026-03-22 16:44:18 - training - INFO - prepare_data:135 - 
+STEP 1c: Encoding regime features
+2026-03-22 16:44:18 - training - INFO - prepare_data:138 -   Regime columns added: ['regime_Stable', 'regime_Recovery', 'regime_Crisis']
+2026-03-22 16:44:18 - training - INFO - prepare_data:141 - 
+  Regime stats:
+  Regime  Count  Pct_rows  BUY_rate
+  Stable  69992     44.48     37.08
+Recovery  48791     31.01     36.45
+  Crisis  38579     24.52     37.06
+
+2026-03-22 16:44:21 - training - INFO - prepare_data:148 - Processed data saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/data/processed/features_engineered.csv
+2026-03-22 16:44:21 - training - INFO - prepare_data:158 - Feature columns saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/feature_columns.json
+2026-03-22 16:44:21 - training - INFO - run:435 - 
+📊 Final Data Splits:
+2026-03-22 16:44:21 - training - INFO - run:436 -    Train: 94417 samples
+2026-03-22 16:44:21 - training - INFO - run:437 -    Val:   31472 samples
+2026-03-22 16:44:21 - training - INFO - run:438 -    Test:  31473 samples
+2026-03-22 16:44:21 - training - INFO - run:440 - 
+📊 Regime distribution — Train:
+Market_Regime
+Recovery    32117
+Crisis      31612
+Stable      30688
+2026-03-22 16:44:21 - training - INFO - run:444 - 
+📊 Regime distribution — Test:
+Market_Regime
+Stable      20914
+Recovery     7532
+Crisis       3027
+2026-03-22 16:44:21 - training - INFO - train_static_models:278 - ============================================================
+2026-03-22 16:44:21 - training - INFO - train_static_models:279 - STEP 2: TRAINING STATIC MODELS
+2026-03-22 16:44:21 - training - INFO - train_static_models:280 - ============================================================
+2026-03-22 16:44:21 - training - INFO - train_static_models:285 - Train samples: 94417
+2026-03-22 16:44:21 - training - INFO - train_static_models:286 - Test samples:  31473
+2026-03-22 16:44:21 - training - INFO - train_static_models:291 - 
+Training Logistic Regression (Static)...
+2026-03-22 16:44:24 - training - INFO - train_static_models:302 -   Accuracy:  0.5981
+2026-03-22 16:44:24 - training - INFO - train_static_models:303 -   Precision: 0.4544
+2026-03-22 16:44:24 - training - INFO - train_static_models:304 -   Recall:    0.3011
+2026-03-22 16:44:24 - training - INFO - train_static_models:305 -   F1 Score:  0.3622
+2026-03-22 16:44:24 - training - INFO - train_static_models:306 -   AUC-ROC:   0.5848
+2026-03-22 16:44:24 - training - INFO - train_static_models:308 -   Generating visualizations...
+2026-03-22 16:44:24 - training - INFO - plot_confusion_matrix:178 -   Saved confusion matrix: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m1/confusion_matrix.png
+2026-03-22 16:44:24 - training - INFO - plot_roc_curve:200 -   Saved ROC curve: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m1/roc_curve.png
+2026-03-22 16:44:24 - training - INFO - plot_prediction_distribution:221 -   Saved prediction distribution: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m1/prediction_distribution.png
+2026-03-22 16:44:25 - training - INFO - plot_actual_vs_predicted:237 -   Saved actual vs predicted: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m1/actual_vs_predicted.png
+2026-03-22 16:44:25 - training - INFO - train_static_models:346 -   Model saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m1_model.pkl
+2026-03-22 16:44:25 - training - INFO - train_static_models:291 - 
+Training Random Forest (Static)...
+2026-03-22 16:44:31 - training - INFO - train_static_models:302 -   Accuracy:  0.5989
+2026-03-22 16:44:31 - training - INFO - train_static_models:303 -   Precision: 0.4742
+2026-03-22 16:44:31 - training - INFO - train_static_models:304 -   Recall:    0.5369
+2026-03-22 16:44:31 - training - INFO - train_static_models:305 -   F1 Score:  0.5036
+2026-03-22 16:44:31 - training - INFO - train_static_models:306 -   AUC-ROC:   0.6314
+2026-03-22 16:44:31 - training - INFO - train_static_models:308 -   Generating visualizations...
+2026-03-22 16:44:31 - training - INFO - plot_confusion_matrix:178 -   Saved confusion matrix: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m2/confusion_matrix.png
+2026-03-22 16:44:31 - training - INFO - plot_roc_curve:200 -   Saved ROC curve: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m2/roc_curve.png
+2026-03-22 16:44:31 - training - INFO - plot_prediction_distribution:221 -   Saved prediction distribution: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m2/prediction_distribution.png
+2026-03-22 16:44:31 - training - INFO - plot_actual_vs_predicted:237 -   Saved actual vs predicted: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m2/actual_vs_predicted.png
+2026-03-22 16:44:31 - training - INFO - train_static_models:346 -   Model saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m2_model.pkl
+2026-03-22 16:44:31 - training - INFO - train_static_models:291 - 
+Training Gradient Boosting (Static)...
+2026-03-22 16:46:38 - training - INFO - train_static_models:302 -   Accuracy:  0.6298
+2026-03-22 16:46:38 - training - INFO - train_static_models:303 -   Precision: 0.6759
+2026-03-22 16:46:38 - training - INFO - train_static_models:304 -   Recall:    0.0448
+2026-03-22 16:46:38 - training - INFO - train_static_models:305 -   F1 Score:  0.0840
+2026-03-22 16:46:38 - training - INFO - train_static_models:306 -   AUC-ROC:   0.6314
+2026-03-22 16:46:38 - training - INFO - train_static_models:308 -   Generating visualizations...
+2026-03-22 16:46:38 - training - INFO - plot_confusion_matrix:178 -   Saved confusion matrix: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m3/confusion_matrix.png
+2026-03-22 16:46:38 - training - INFO - plot_roc_curve:200 -   Saved ROC curve: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m3/roc_curve.png
+2026-03-22 16:46:38 - training - INFO - plot_prediction_distribution:221 -   Saved prediction distribution: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m3/prediction_distribution.png
+2026-03-22 16:46:39 - training - INFO - plot_actual_vs_predicted:237 -   Saved actual vs predicted: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m3/actual_vs_predicted.png
+2026-03-22 16:46:39 - training - INFO - train_static_models:346 -   Model saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m3_model.pkl
+2026-03-22 16:46:39 - training - INFO - plot_model_comparison:270 - Saved model comparison: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/static_comparison.png
+2026-03-22 16:46:39 - training - INFO - train_adaptive_models:357 - ============================================================
+2026-03-22 16:46:39 - training - INFO - train_adaptive_models:358 - STEP 3: TRAINING ADAPTIVE MODELS
+2026-03-22 16:46:39 - training - INFO - train_adaptive_models:359 - ============================================================
+2026-03-22 16:46:39 - training - WARNING - train_adaptive_models:367 - ⚠️  Skipping adaptive training to avoid infinity errors
+2026-03-22 16:46:39 - training - WARNING - train_adaptive_models:368 -     All static models trained successfully
+2026-03-22 16:46:39 - training - INFO - save_comparison_results:373 - ============================================================
+2026-03-22 16:46:39 - training - INFO - save_comparison_results:374 - STEP 4: SAVING COMPARISON RESULTS
+2026-03-22 16:46:39 - training - INFO - save_comparison_results:375 - ============================================================
+2026-03-22 16:46:39 - training - INFO - save_comparison_results:416 - Comparison results saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/model_comparison.json
+2026-03-22 16:46:39 - training - INFO - run:458 - ============================================================
+2026-03-22 16:46:39 - training - INFO - run:459 - ✅ TRAINING PIPELINE COMPLETE
+2026-03-22 16:46:39 - training - INFO - run:460 - Duration: 0:02:25.995624
+2026-03-22 16:46:39 - training - INFO - run:461 - ============================================================
+2026-03-22 16:46:39 - training - INFO - run:463 - 
+📊 RESULTS SUMMARY:
+2026-03-22 16:46:39 - training - INFO - run:464 -    Static models trained:    3
+2026-03-22 16:46:39 - training - INFO - run:465 -    Adaptive models trained:  0
+2026-03-22 16:46:39 - training - INFO - run:466 -    Static avg F1:            0.3166
+2026-03-22 16:46:39 - training - INFO - run:467 -    Regime features added:    ['regime_Stable', 'regime_Recovery', 'regime_Crisis']
+2026-03-22 16:46:39 - training - INFO - run:468 -    Visualizations saved to:  /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots
+2026-03-24 12:55:42 - training - INFO - run:426 - 🚀 STARTING REAL MODEL TRAINING PIPELINE WITH VISUALIZATIONS
+2026-03-24 12:55:42 - training - INFO - prepare_data:98 - ============================================================
+2026-03-24 12:55:42 - training - INFO - prepare_data:99 - STEP 1: DATA PREPARATION
+2026-03-24 12:55:42 - training - INFO - prepare_data:100 - ============================================================
+2026-03-24 12:55:47 - training - INFO - prepare_data:109 - Total base features: 32
+2026-03-24 12:55:47 - training - INFO - prepare_data:112 - 
+STEP 1b: Regime detection — fitting on training data
+2026-03-24 12:55:47 - training - INFO - prepare_data:117 -   Fitting RegimeDetector on 93,704 training rows (up to 2023-06-01)
+2026-03-24 12:55:47 - training - INFO - prepare_data:123 -   Thresholds → Stable < 0.028054 | Crisis > 0.048004
+2026-03-24 12:55:48 - training - INFO - prepare_data:132 -   Regime distribution (full dataset):
+Market_Regime
+Stable      68303
+Recovery    45222
+Crisis      36709
+2026-03-24 12:55:48 - training - INFO - prepare_data:135 - 
+STEP 1c: Encoding regime features
+2026-03-24 12:55:48 - training - INFO - prepare_data:138 -   Regime columns added: ['regime_Stable', 'regime_Recovery', 'regime_Crisis']
+2026-03-24 12:55:48 - training - INFO - prepare_data:141 - 
+  Regime stats:
+  Regime  Count  Pct_rows  BUY_rate
+  Stable  68303     43.74     44.60
+Recovery  45222     28.96     42.34
+  Crisis  36709     23.51     40.96
+
+2026-03-24 12:55:50 - training - INFO - prepare_data:148 - Processed data saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/data/processed/features_engineered.csv
+2026-03-24 12:55:50 - training - INFO - prepare_data:158 - Feature columns saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/feature_columns.json
+2026-03-24 12:55:50 - training - INFO - run:435 - 
+📊 Final Data Splits:
+2026-03-24 12:55:50 - training - INFO - run:436 -    Train: 93704 samples
+2026-03-24 12:55:50 - training - INFO - run:437 -    Val:   31234 samples
+2026-03-24 12:55:50 - training - INFO - run:438 -    Test:  31236 samples
+2026-03-24 12:55:50 - training - INFO - run:440 - 
+📊 Regime distribution — Train:
+Market_Regime
+Crisis      29918
+Recovery    29037
+Stable      29035
+2026-03-24 12:55:50 - training - INFO - run:444 - 
+📊 Regime distribution — Test:
+Market_Regime
+Stable      20964
+Recovery     7275
+Crisis       2914
+2026-03-24 12:55:50 - training - INFO - train_static_models:278 - ============================================================
+2026-03-24 12:55:50 - training - INFO - train_static_models:279 - STEP 2: TRAINING STATIC MODELS
+2026-03-24 12:55:50 - training - INFO - train_static_models:280 - ============================================================
+2026-03-24 12:55:50 - training - INFO - train_static_models:285 - Train samples: 87990
+2026-03-24 12:55:50 - training - INFO - train_static_models:286 - Test samples:  31153
+2026-03-24 12:55:50 - training - INFO - train_static_models:291 - 
+Training Logistic Regression (Static)...
+2026-03-24 12:55:52 - training - INFO - train_static_models:302 -   Accuracy:  0.5543
+2026-03-24 12:55:52 - training - INFO - train_static_models:303 -   Precision: 0.5361
+2026-03-24 12:55:52 - training - INFO - train_static_models:304 -   Recall:    0.4973
+2026-03-24 12:55:52 - training - INFO - train_static_models:305 -   F1 Score:  0.5160
+2026-03-24 12:55:52 - training - INFO - train_static_models:306 -   AUC-ROC:   0.5687
+2026-03-24 12:55:52 - training - INFO - train_static_models:308 -   Generating visualizations...
+2026-03-24 12:55:52 - training - INFO - plot_confusion_matrix:178 -   Saved confusion matrix: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m1/confusion_matrix.png
+2026-03-24 12:55:52 - training - INFO - plot_roc_curve:200 -   Saved ROC curve: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m1/roc_curve.png
+2026-03-24 12:55:52 - training - INFO - plot_prediction_distribution:221 -   Saved prediction distribution: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m1/prediction_distribution.png
+2026-03-24 12:55:53 - training - INFO - plot_actual_vs_predicted:237 -   Saved actual vs predicted: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m1/actual_vs_predicted.png
+2026-03-24 12:55:53 - training - INFO - train_static_models:346 -   Model saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m1_model.pkl
+2026-03-24 12:55:53 - training - INFO - train_static_models:291 - 
+Training Random Forest (Static)...
+2026-03-24 12:55:56 - training - INFO - train_static_models:302 -   Accuracy:  0.5632
+2026-03-24 12:55:56 - training - INFO - train_static_models:303 -   Precision: 0.5401
+2026-03-24 12:55:56 - training - INFO - train_static_models:304 -   Recall:    0.5764
+2026-03-24 12:55:56 - training - INFO - train_static_models:305 -   F1 Score:  0.5577
+2026-03-24 12:55:56 - training - INFO - train_static_models:306 -   AUC-ROC:   0.5952
+2026-03-24 12:55:56 - training - INFO - train_static_models:308 -   Generating visualizations...
+2026-03-24 12:55:56 - training - INFO - plot_confusion_matrix:178 -   Saved confusion matrix: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m2/confusion_matrix.png
+2026-03-24 12:55:56 - training - INFO - plot_roc_curve:200 -   Saved ROC curve: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m2/roc_curve.png
+2026-03-24 12:55:56 - training - INFO - plot_prediction_distribution:221 -   Saved prediction distribution: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m2/prediction_distribution.png
+2026-03-24 12:55:56 - training - INFO - plot_actual_vs_predicted:237 -   Saved actual vs predicted: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m2/actual_vs_predicted.png
+2026-03-24 12:55:56 - training - INFO - train_static_models:346 -   Model saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m2_model.pkl
+2026-03-24 12:55:56 - training - INFO - train_static_models:291 - 
+Training Gradient Boosting (Static)...
+2026-03-24 12:57:21 - training - INFO - train_static_models:302 -   Accuracy:  0.5366
+2026-03-24 12:57:21 - training - INFO - train_static_models:303 -   Precision: 0.5922
+2026-03-24 12:57:21 - training - INFO - train_static_models:304 -   Recall:    0.0960
+2026-03-24 12:57:21 - training - INFO - train_static_models:305 -   F1 Score:  0.1653
+2026-03-24 12:57:21 - training - INFO - train_static_models:306 -   AUC-ROC:   0.5806
+2026-03-24 12:57:21 - training - INFO - train_static_models:308 -   Generating visualizations...
+2026-03-24 12:57:21 - training - INFO - plot_confusion_matrix:178 -   Saved confusion matrix: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m3/confusion_matrix.png
+2026-03-24 12:57:21 - training - INFO - plot_roc_curve:200 -   Saved ROC curve: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m3/roc_curve.png
+2026-03-24 12:57:21 - training - INFO - plot_prediction_distribution:221 -   Saved prediction distribution: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m3/prediction_distribution.png
+2026-03-24 12:57:22 - training - INFO - plot_actual_vs_predicted:237 -   Saved actual vs predicted: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/m3/actual_vs_predicted.png
+2026-03-24 12:57:22 - training - INFO - train_static_models:346 -   Model saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m3_model.pkl
+2026-03-24 12:57:22 - training - INFO - plot_model_comparison:270 - Saved model comparison: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/static_comparison.png
+2026-03-24 12:57:22 - training - INFO - train_adaptive_models:357 - ============================================================
+2026-03-24 12:57:22 - training - INFO - train_adaptive_models:358 - STEP 3: TRAINING ADAPTIVE MODELS
+2026-03-24 12:57:22 - training - INFO - train_adaptive_models:359 - ============================================================
+2026-03-24 12:57:22 - training - WARNING - train_adaptive_models:367 - ⚠️  Skipping adaptive training to avoid infinity errors
+2026-03-24 12:57:22 - training - WARNING - train_adaptive_models:368 -     All static models trained successfully
+2026-03-24 12:57:22 - training - INFO - save_comparison_results:373 - ============================================================
+2026-03-24 12:57:22 - training - INFO - save_comparison_results:374 - STEP 4: SAVING COMPARISON RESULTS
+2026-03-24 12:57:22 - training - INFO - save_comparison_results:375 - ============================================================
+2026-03-24 12:57:22 - training - INFO - save_comparison_results:416 - Comparison results saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/model_comparison.json
+2026-03-24 12:57:22 - training - INFO - run:458 - ============================================================
+2026-03-24 12:57:22 - training - INFO - run:459 - ✅ TRAINING PIPELINE COMPLETE
+2026-03-24 12:57:22 - training - INFO - run:460 - Duration: 0:01:39.364682
+2026-03-24 12:57:22 - training - INFO - run:461 - ============================================================
+2026-03-24 12:57:22 - training - INFO - run:463 - 
+📊 RESULTS SUMMARY:
+2026-03-24 12:57:22 - training - INFO - run:464 -    Static models trained:    3
+2026-03-24 12:57:22 - training - INFO - run:465 -    Adaptive models trained:  0
+2026-03-24 12:57:22 - training - INFO - run:466 -    Static avg F1:            0.4130
+2026-03-24 12:57:22 - training - INFO - run:467 -    Regime features added:    ['regime_Stable', 'regime_Recovery', 'regime_Crisis']
+2026-03-24 12:57:22 - training - INFO - run:468 -    Visualizations saved to:  /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots

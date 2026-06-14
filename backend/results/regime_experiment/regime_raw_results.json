@@ -1,0 +1,850 @@
+{
+  "baseline": {
+    "LogisticRegression": {
+      "accuracy": 0.6044483279053141,
+      "precision": 0.45560285388812277,
+      "recall": 0.3245078361873852,
+      "f1_score": 0.37904030327214683,
+      "auc_roc": 0.5885296111919687,
+      "n_samples": 62945,
+      "n_buy": 16679,
+      "n_sell": 46266,
+      "model_name": "LogisticRegression",
+      "tag": "baseline_static",
+      "n_train": 94417,
+      "features_used": 32
+    },
+    "RandomForest": {
+      "accuracy": 0.5964889983318771,
+      "precision": 0.4637421337626226,
+      "recall": 0.5412734338301234,
+      "f1_score": 0.4995172318666378,
+      "auc_roc": 0.6292244135666993,
+      "n_samples": 62945,
+      "n_buy": 27332,
+      "n_sell": 35613,
+      "model_name": "RandomForest",
+      "tag": "baseline_static",
+      "n_train": 94417,
+      "features_used": 32
+    },
+    "GradientBoosting": {
+      "accuracy": 0.6366192707919612,
+      "precision": 0.6577726218097448,
+      "recall": 0.04842635692018619,
+      "f1_score": 0.0902112087824669,
+      "auc_roc": 0.6289608538891905,
+      "n_samples": 62945,
+      "n_buy": 1724,
+      "n_sell": 61221,
+      "model_name": "GradientBoosting",
+      "tag": "baseline_static",
+      "n_train": 94417,
+      "features_used": 32
+    }
+  },
+  "global_with_regime": {
+    "LogisticRegression": {
+      "accuracy": 0.6034792278973707,
+      "precision": 0.45582674458576833,
+      "recall": 0.33975317077336975,
+      "f1_score": 0.3893225025078907,
+      "auc_roc": 0.5889470676042468,
+      "n_samples": 62945,
+      "n_buy": 17454,
+      "n_sell": 45491,
+      "model_name": "LogisticRegression",
+      "tag": "global_with_regime",
+      "n_train": 94417,
+      "features_used": 35
+    },
+    "RandomForest": {
+      "accuracy": 0.5981094606402415,
+      "precision": 0.4652109548482605,
+      "recall": 0.5367895118930691,
+      "f1_score": 0.49844360291056167,
+      "auc_roc": 0.6304960551417518,
+      "n_samples": 62945,
+      "n_buy": 27020,
+      "n_sell": 35925,
+      "model_name": "RandomForest",
+      "tag": "global_with_regime",
+      "n_train": 94417,
+      "features_used": 35
+    },
+    "GradientBoosting": {
+      "accuracy": 0.6361585511160537,
+      "precision": 0.6542840023966447,
+      "recall": 0.04663278814536448,
+      "f1_score": 0.0870605118392729,
+      "auc_roc": 0.6291454184789407,
+      "n_samples": 62945,
+      "n_buy": 1669,
+      "n_sell": 61276,
+      "model_name": "GradientBoosting",
+      "tag": "global_with_regime",
+      "n_train": 94417,
+      "features_used": 35
+    }
+  },
+  "per_regime_static": {
+    "Stable": {
+      "LogisticRegression": {
+        "accuracy": 0.5750814166497049,
+        "precision": 0.4334687477727888,
+        "recall": 0.41000404476203317,
+        "f1_score": 0.4214100121254114,
+        "auc_roc": 0.5711654749559476,
+        "n_samples": 39304,
+        "n_buy": 14031,
+        "n_sell": 25273,
+        "model_name": "LogisticRegression",
+        "tag": "per_regime_static_Stable",
+        "n_train": 30688,
+        "features_used": 32
+      },
+      "RandomForest": {
+        "accuracy": 0.5795084469774069,
+        "precision": 0.4499556606562223,
+        "recall": 0.5130780639072401,
+        "f1_score": 0.47944817159595576,
+        "auc_roc": 0.596910354993022,
+        "n_samples": 39304,
+        "n_buy": 16915,
+        "n_sell": 22389,
+        "model_name": "RandomForest",
+        "tag": "per_regime_static_Stable",
+        "n_train": 30688,
+        "features_used": 32
+      },
+      "GradientBoosting": {
+        "accuracy": 0.6208782821086912,
+        "precision": 0.476687543493389,
+        "recall": 0.046177699878657136,
+        "f1_score": 0.08419888144551657,
+        "auc_roc": 0.5901128062146852,
+        "n_samples": 39304,
+        "n_buy": 1437,
+        "n_sell": 37867,
+        "model_name": "GradientBoosting",
+        "tag": "per_regime_static_Stable",
+        "n_train": 30688,
+        "features_used": 32
+      }
+    },
+    "Recovery": {
+      "LogisticRegression": {
+        "accuracy": 0.6007556675062973,
+        "precision": 0.4508519003931848,
+        "recall": 0.45435033845137857,
+        "f1_score": 0.4525943590165283,
+        "auc_roc": 0.5998305258936216,
+        "n_samples": 16674,
+        "n_buy": 6104,
+        "n_sell": 10570,
+        "model_name": "LogisticRegression",
+        "tag": "per_regime_static_Recovery",
+        "n_train": 32117,
+        "features_used": 32
+      },
+      "RandomForest": {
+        "accuracy": 0.613590020391028,
+        "precision": 0.46867900032456994,
+        "recall": 0.4768036982004293,
+        "f1_score": 0.4727064407889353,
+        "auc_roc": 0.6309208076007825,
+        "n_samples": 16674,
+        "n_buy": 6162,
+        "n_sell": 10512,
+        "model_name": "RandomForest",
+        "tag": "per_regime_static_Recovery",
+        "n_train": 32117,
+        "features_used": 32
+      },
+      "GradientBoosting": {
+        "accuracy": 0.6396185678301547,
+        "precision": 0.5310077519379846,
+        "recall": 0.06785537394749876,
+        "f1_score": 0.12033377250768555,
+        "auc_roc": 0.6231080550288258,
+        "n_samples": 16674,
+        "n_buy": 774,
+        "n_sell": 15900,
+        "model_name": "GradientBoosting",
+        "tag": "per_regime_static_Recovery",
+        "n_train": 32117,
+        "features_used": 32
+      }
+    },
+    "Crisis": {
+      "LogisticRegression": {
+        "accuracy": 0.641309028276159,
+        "precision": 0.5052224371373307,
+        "recall": 0.5170229612034838,
+        "f1_score": 0.5110545881432206,
+        "auc_roc": 0.6720232527001775,
+        "n_samples": 6967,
+        "n_buy": 2585,
+        "n_sell": 4382,
+        "model_name": "LogisticRegression",
+        "tag": "per_regime_static_Crisis",
+        "n_train": 31612,
+        "features_used": 32
+      },
+      "RandomForest": {
+        "accuracy": 0.6825032295105498,
+        "precision": 0.5691629955947136,
+        "recall": 0.5114806017418844,
+        "f1_score": 0.5387823185988324,
+        "auc_roc": 0.7397000490106673,
+        "n_samples": 6967,
+        "n_buy": 2270,
+        "n_sell": 4697,
+        "model_name": "RandomForest",
+        "tag": "per_regime_static_Crisis",
+        "n_train": 31612,
+        "features_used": 32
+      },
+      "GradientBoosting": {
+        "accuracy": 0.6962824745227502,
+        "precision": 0.7350917431192661,
+        "recall": 0.25376088677751385,
+        "f1_score": 0.3772807533843437,
+        "auc_roc": 0.7357400173970932,
+        "n_samples": 6967,
+        "n_buy": 872,
+        "n_sell": 6095,
+        "model_name": "GradientBoosting",
+        "tag": "per_regime_static_Crisis",
+        "n_train": 31612,
+        "features_used": 32
+      }
+    }
+  },
+  "per_regime_adaptive": {
+    "Stable": {
+      "LogisticRegression": {
+        "yearly_metrics": {
+          "2022": {
+            "accuracy": 0.5017295833959994,
+            "precision": 0.36917931566761,
+            "recall": 0.625,
+            "f1_score": 0.46417596635937247,
+            "auc_roc": 0.539269345263109,
+            "n_samples": 6649,
+            "n_buy": 3887,
+            "n_sell": 2762
+          },
+          "2023": {
+            "accuracy": 0.5622092447787785,
+            "precision": 0.408254822790489,
+            "recall": 0.5048543689320388,
+            "f1_score": 0.45144487163586755,
+            "auc_roc": 0.5730011239988917,
+            "n_samples": 20206,
+            "n_buy": 8916,
+            "n_sell": 11290
+          },
+          "2024": {
+            "accuracy": 0.5750776020045626,
+            "precision": 0.44658842251840064,
+            "recall": 0.4364307931570762,
+            "f1_score": 0.44145118474093015,
+            "auc_roc": 0.5756279452066191,
+            "n_samples": 26739,
+            "n_buy": 10054,
+            "n_sell": 16685
+          }
+        },
+        "aggregated": {
+          "accuracy": 0.5463388100597801,
+          "precision": 0.40800752032549986,
+          "recall": 0.522095054029705,
+          "f1_score": 0.4523573409120567,
+          "auc_roc": 0.5626328048228733
+        },
+        "tag": "per_regime_adaptive_Stable"
+      },
+      "RandomForest": {
+        "yearly_metrics": {
+          "2022": {
+            "accuracy": 0.518273424575124,
+            "precision": 0.3719288336628071,
+            "recall": 0.5736062717770035,
+            "f1_score": 0.45125920849751583,
+            "auc_roc": 0.5496101451119857,
+            "n_samples": 6649,
+            "n_buy": 3541,
+            "n_sell": 3108
+          },
+          "2023": {
+            "accuracy": 0.5756211026427793,
+            "precision": 0.4222399453116099,
+            "recall": 0.5140083217753121,
+            "f1_score": 0.4636266966910615,
+            "auc_roc": 0.5934374131547571,
+            "n_samples": 20206,
+            "n_buy": 8777,
+            "n_sell": 11429
+          },
+          "2024": {
+            "accuracy": 0.5678222820599125,
+            "precision": 0.45108024691358023,
+            "recall": 0.5682348367029549,
+            "f1_score": 0.5029249827942188,
+            "auc_roc": 0.5983388992127334,
+            "n_samples": 26739,
+            "n_buy": 12960,
+            "n_sell": 13779
+          }
+        },
+        "aggregated": {
+          "accuracy": 0.5539056030926052,
+          "precision": 0.4150830086293324,
+          "recall": 0.5519498100850901,
+          "f1_score": 0.47260362932759875,
+          "auc_roc": 0.5804621524931587
+        },
+        "tag": "per_regime_adaptive_Stable"
+      },
+      "GradientBoosting": {
+        "yearly_metrics": {
+          "2022": {
+            "accuracy": 0.6020454203639645,
+            "precision": 0.3848684210526316,
+            "recall": 0.2547909407665505,
+            "f1_score": 0.3066037735849056,
+            "auc_roc": 0.5470784496414424,
+            "n_samples": 6649,
+            "n_buy": 1520,
+            "n_sell": 5129
+          },
+          "2023": {
+            "accuracy": 0.6395130159358606,
+            "precision": 0.4631474103585657,
+            "recall": 0.06449375866851595,
+            "f1_score": 0.11322132943754565,
+            "auc_roc": 0.5812321587053992,
+            "n_samples": 20206,
+            "n_buy": 1004,
+            "n_sell": 19202
+          },
+          "2024": {
+            "accuracy": 0.6143834847974868,
+            "precision": 0.4901793339026473,
+            "recall": 0.05579315707620529,
+            "f1_score": 0.10018326206475259,
+            "auc_roc": 0.5968294771276554,
+            "n_samples": 26739,
+            "n_buy": 1171,
+            "n_sell": 25568
+          }
+        },
+        "aggregated": {
+          "accuracy": 0.6186473070324373,
+          "precision": 0.44606505510461486,
+          "recall": 0.12502595217042392,
+          "f1_score": 0.17333612169573462,
+          "auc_roc": 0.5750466951581658
+        },
+        "tag": "per_regime_adaptive_Stable"
+      }
+    },
+    "Recovery": {
+      "LogisticRegression": {
+        "yearly_metrics": {
+          "2022": {
+            "accuracy": 0.538708918346537,
+            "precision": 0.40058479532163743,
+            "recall": 0.5672259751579865,
+            "f1_score": 0.4695589429061062,
+            "auc_roc": 0.5635785595563132,
+            "n_samples": 12749,
+            "n_buy": 6498,
+            "n_sell": 6251
+          },
+          "2023": {
+            "accuracy": 0.5887077906886065,
+            "precision": 0.4265989847715736,
+            "recall": 0.4616567787299495,
+            "f1_score": 0.44343604896580835,
+            "auc_roc": 0.5913787041511483,
+            "n_samples": 12823,
+            "n_buy": 4925,
+            "n_sell": 7898
+          },
+          "2024": {
+            "accuracy": 0.6006773399014779,
+            "precision": 0.4522119060622611,
+            "recall": 0.4676645015532335,
+            "f1_score": 0.45980841316118287,
+            "auc_roc": 0.6033665739077433,
+            "n_samples": 9744,
+            "n_buy": 3662,
+            "n_sell": 6082
+          }
+        },
+        "aggregated": {
+          "accuracy": 0.5760313496455405,
+          "precision": 0.4264652287184907,
+          "recall": 0.49884908514705645,
+          "f1_score": 0.4576011350110325,
+          "auc_roc": 0.586107945871735
+        },
+        "tag": "per_regime_adaptive_Recovery"
+      },
+      "RandomForest": {
+        "yearly_metrics": {
+          "2022": {
+            "accuracy": 0.5424739195230999,
+            "precision": 0.40615570307785154,
+            "recall": 0.5866201786881674,
+            "f1_score": 0.47998573593652494,
+            "auc_roc": 0.5751874153453057,
+            "n_samples": 12749,
+            "n_buy": 6628,
+            "n_sell": 6121
+          },
+          "2023": {
+            "accuracy": 0.5989238087810965,
+            "precision": 0.4380234505862647,
+            "recall": 0.4596791913865085,
+            "f1_score": 0.44859011472070337,
+            "auc_roc": 0.6103914925918039,
+            "n_samples": 12823,
+            "n_buy": 4776,
+            "n_sell": 8047
+          },
+          "2024": {
+            "accuracy": 0.617508210180624,
+            "precision": 0.4753053637812002,
+            "recall": 0.5055069189494493,
+            "f1_score": 0.48994115231969343,
+            "auc_roc": 0.6417376092673271,
+            "n_samples": 9744,
+            "n_buy": 3766,
+            "n_sell": 5978
+          }
+        },
+        "aggregated": {
+          "accuracy": 0.5863019794949401,
+          "precision": 0.43982817248177214,
+          "recall": 0.5172687630080417,
+          "f1_score": 0.4728390009923073,
+          "auc_roc": 0.6091055057348123
+        },
+        "tag": "per_regime_adaptive_Recovery"
+      },
+      "GradientBoosting": {
+        "yearly_metrics": {
+          "2022": {
+            "accuracy": 0.600909875284336,
+            "precision": 0.4271107215892492,
+            "recall": 0.31858792765308347,
+            "f1_score": 0.36495257114328505,
+            "auc_roc": 0.5698509383051543,
+            "n_samples": 12749,
+            "n_buy": 3423,
+            "n_sell": 9326
+          },
+          "2023": {
+            "accuracy": 0.648366216953911,
+            "precision": 0.5311572700296736,
+            "recall": 0.07866402988354208,
+            "f1_score": 0.13703349282296653,
+            "auc_roc": 0.6038517583016805,
+            "n_samples": 12823,
+            "n_buy": 674,
+            "n_sell": 12149
+          },
+          "2024": {
+            "accuracy": 0.6373152709359606,
+            "precision": 0.5074309978768577,
+            "recall": 0.0674950578932505,
+            "f1_score": 0.11914257228315055,
+            "auc_roc": 0.6346541012417901,
+            "n_samples": 9744,
+            "n_buy": 471,
+            "n_sell": 9273
+          }
+        },
+        "aggregated": {
+          "accuracy": 0.6288637877247358,
+          "precision": 0.4885663298319269,
+          "recall": 0.1549156718099587,
+          "f1_score": 0.20704287874980068,
+          "auc_roc": 0.602785599282875
+        },
+        "tag": "per_regime_adaptive_Recovery"
+      }
+    },
+    "Crisis": {
+      "LogisticRegression": {
+        "yearly_metrics": {
+          "2008": {
+            "accuracy": 0.7317073170731707,
+            "precision": 0.676923076923077,
+            "recall": 0.8712871287128713,
+            "f1_score": 0.761904761904762,
+            "auc_roc": 0.7869383092155369,
+            "n_samples": 205,
+            "n_buy": 130,
+            "n_sell": 75
+          },
+          "2009": {
+            "accuracy": 0.5311004784688995,
+            "precision": 0.5103092783505154,
+            "recall": 0.9705882352941176,
+            "f1_score": 0.6689189189189189,
+            "auc_roc": 0.7190764156129742,
+            "n_samples": 209,
+            "n_buy": 194,
+            "n_sell": 15
+          },
+          "2010": {
+            "accuracy": 0.5965665236051502,
+            "precision": 0.6326530612244898,
+            "recall": 0.2897196261682243,
+            "f1_score": 0.39743589743589747,
+            "auc_roc": 0.616525738021065,
+            "n_samples": 233,
+            "n_buy": 49,
+            "n_sell": 184
+          },
+          "2011": {
+            "accuracy": 0.6111111111111112,
+            "precision": 0.5459770114942529,
+            "recall": 0.8878504672897196,
+            "f1_score": 0.6761565836298933,
+            "auc_roc": 0.7040989035249098,
+            "n_samples": 234,
+            "n_buy": 174,
+            "n_sell": 60
+          },
+          "2012": {
+            "accuracy": 0.6318181818181818,
+            "precision": 0.5724137931034483,
+            "recall": 0.8137254901960784,
+            "f1_score": 0.6720647773279352,
+            "auc_roc": 0.7382851445663012,
+            "n_samples": 220,
+            "n_buy": 145,
+            "n_sell": 75
+          },
+          "2014": {
+            "accuracy": 0.6822916666666666,
+            "precision": 0.6357142857142857,
+            "recall": 0.898989898989899,
+            "f1_score": 0.7447698744769875,
+            "auc_roc": 0.7847290105354622,
+            "n_samples": 192,
+            "n_buy": 140,
+            "n_sell": 52
+          },
+          "2015": {
+            "accuracy": 0.6649214659685864,
+            "precision": 0.638095238095238,
+            "recall": 0.7204301075268817,
+            "f1_score": 0.6767676767676767,
+            "auc_roc": 0.7627825323677859,
+            "n_samples": 191,
+            "n_buy": 105,
+            "n_sell": 86
+          },
+          "2021": {
+            "accuracy": 0.48931337119256585,
+            "precision": 0.3799166213521842,
+            "recall": 0.5788456227561447,
+            "f1_score": 0.4587437075946597,
+            "auc_roc": 0.5168869351969856,
+            "n_samples": 9685,
+            "n_buy": 5517,
+            "n_sell": 4168
+          },
+          "2022": {
+            "accuracy": 0.6096561147802323,
+            "precision": 0.4633983658495915,
+            "recall": 0.43306841203054386,
+            "f1_score": 0.44772031577251487,
+            "auc_roc": 0.6006873395007059,
+            "n_samples": 17564,
+            "n_buy": 5997,
+            "n_sell": 11567
+          },
+          "2023": {
+            "accuracy": 0.6343178621659634,
+            "precision": 0.4857734092084842,
+            "recall": 0.46370370370370373,
+            "f1_score": 0.4744820616472966,
+            "auc_roc": 0.653820689376245,
+            "n_samples": 5688,
+            "n_buy": 1933,
+            "n_sell": 3755
+          },
+          "2024": {
+            "accuracy": 0.6514846502264721,
+            "precision": 0.516774193548387,
+            "recall": 0.55741127348643,
+            "f1_score": 0.5363240709742216,
+            "auc_roc": 0.6897979492927087,
+            "n_samples": 3974,
+            "n_buy": 1550,
+            "n_sell": 2424
+          }
+        },
+        "aggregated": {
+          "accuracy": 0.6212989766433636,
+          "precision": 0.550722575896723,
+          "recall": 0.6805109060140558,
+          "f1_score": 0.5922989678591604,
+          "auc_roc": 0.6885117242918799
+        },
+        "tag": "per_regime_adaptive_Crisis"
+      },
+      "RandomForest": {
+        "yearly_metrics": {
+          "2008": {
+            "accuracy": 0.7268292682926829,
+            "precision": 0.7586206896551724,
+            "recall": 0.6534653465346535,
+            "f1_score": 0.7021276595744682,
+            "auc_roc": 0.7956016755521705,
+            "n_samples": 205,
+            "n_buy": 87,
+            "n_sell": 118
+          },
+          "2009": {
+            "accuracy": 0.7033492822966507,
+            "precision": 0.7127659574468085,
+            "recall": 0.6568627450980392,
+            "f1_score": 0.6836734693877551,
+            "auc_roc": 0.7689206523730987,
+            "n_samples": 209,
+            "n_buy": 94,
+            "n_sell": 115
+          },
+          "2010": {
+            "accuracy": 0.6180257510729614,
+            "precision": 0.5714285714285714,
+            "recall": 0.6728971962616822,
+            "f1_score": 0.6180257510729614,
+            "auc_roc": 0.6867675419077287,
+            "n_samples": 233,
+            "n_buy": 126,
+            "n_sell": 107
+          },
+          "2011": {
+            "accuracy": 0.6538461538461539,
+            "precision": 0.5844155844155844,
+            "recall": 0.8411214953271028,
+            "f1_score": 0.689655172413793,
+            "auc_roc": 0.7343439546692176,
+            "n_samples": 234,
+            "n_buy": 154,
+            "n_sell": 80
+          },
+          "2012": {
+            "accuracy": 0.65,
+            "precision": 0.5899280575539568,
+            "recall": 0.803921568627451,
+            "f1_score": 0.6804979253112032,
+            "auc_roc": 0.7393652376204719,
+            "n_samples": 220,
+            "n_buy": 139,
+            "n_sell": 81
+          },
+          "2014": {
+            "accuracy": 0.7135416666666666,
+            "precision": 0.7075471698113207,
+            "recall": 0.7575757575757576,
+            "f1_score": 0.7317073170731707,
+            "auc_roc": 0.8034104485717389,
+            "n_samples": 192,
+            "n_buy": 106,
+            "n_sell": 86
+          },
+          "2015": {
+            "accuracy": 0.6858638743455497,
+            "precision": 0.6736842105263158,
+            "recall": 0.6881720430107527,
+            "f1_score": 0.6808510638297872,
+            "auc_roc": 0.7684880403774412,
+            "n_samples": 191,
+            "n_buy": 95,
+            "n_sell": 96
+          },
+          "2021": {
+            "accuracy": 0.5527103768714507,
+            "precision": 0.3934032983508246,
+            "recall": 0.3623308478320906,
+            "f1_score": 0.3772282921219091,
+            "auc_roc": 0.5112778890217502,
+            "n_samples": 9685,
+            "n_buy": 3335,
+            "n_sell": 6350
+          },
+          "2022": {
+            "accuracy": 0.5882486905033022,
+            "precision": 0.4444747240768497,
+            "recall": 0.5083372292348449,
+            "f1_score": 0.474265774934574,
+            "auc_roc": 0.6119934994260264,
+            "n_samples": 17564,
+            "n_buy": 7339,
+            "n_sell": 10225
+          },
+          "2023": {
+            "accuracy": 0.6629746835443038,
+            "precision": 0.5280957336108221,
+            "recall": 0.5012345679012346,
+            "f1_score": 0.5143146693691412,
+            "auc_roc": 0.702409884632107,
+            "n_samples": 5688,
+            "n_buy": 1922,
+            "n_sell": 3766
+          },
+          "2024": {
+            "accuracy": 0.7033215903371918,
+            "precision": 0.6055646481178396,
+            "recall": 0.5149617258176757,
+            "f1_score": 0.5566002256487401,
+            "auc_roc": 0.759515743201042,
+            "n_samples": 3974,
+            "n_buy": 1222,
+            "n_sell": 2752
+          }
+        },
+        "aggregated": {
+          "accuracy": 0.6598828488888103,
+          "precision": 0.597266240454006,
+          "recall": 0.6328073202928441,
+          "f1_score": 0.6099043018852276,
+          "auc_roc": 0.7165540515775267
+        },
+        "tag": "per_regime_adaptive_Crisis"
+      },
+      "GradientBoosting": {
+        "yearly_metrics": {
+          "2008": {
+            "accuracy": 0.6536585365853659,
+            "precision": 0.6339285714285714,
+            "recall": 0.7029702970297029,
+            "f1_score": 0.6666666666666666,
+            "auc_roc": 0.7143945163747143,
+            "n_samples": 205,
+            "n_buy": 112,
+            "n_sell": 93
+          },
+          "2009": {
+            "accuracy": 0.6794258373205742,
+            "precision": 0.7536231884057971,
+            "recall": 0.5098039215686274,
+            "f1_score": 0.6081871345029239,
+            "auc_roc": 0.7362103719992671,
+            "n_samples": 209,
+            "n_buy": 69,
+            "n_sell": 140
+          },
+          "2010": {
+            "accuracy": 0.5493562231759657,
+            "precision": 0.5089285714285714,
+            "recall": 0.5327102803738317,
+            "f1_score": 0.5205479452054794,
+            "auc_roc": 0.6325470998368194,
+            "n_samples": 233,
+            "n_buy": 112,
+            "n_sell": 121
+          },
+          "2011": {
+            "accuracy": 0.6367521367521367,
+            "precision": 0.5723684210526315,
+            "recall": 0.8130841121495327,
+            "f1_score": 0.6718146718146718,
+            "auc_roc": 0.7319891088380308,
+            "n_samples": 234,
+            "n_buy": 152,
+            "n_sell": 82
+          },
+          "2012": {
+            "accuracy": 0.5909090909090909,
+            "precision": 0.5379746835443038,
+            "recall": 0.8333333333333334,
+            "f1_score": 0.653846153846154,
+            "auc_roc": 0.7127783316716517,
+            "n_samples": 220,
+            "n_buy": 158,
+            "n_sell": 62
+          },
+          "2014": {
+            "accuracy": 0.6979166666666666,
+            "precision": 0.6666666666666666,
+            "recall": 0.8282828282828283,
+            "f1_score": 0.7387387387387387,
+            "auc_roc": 0.7700662539372216,
+            "n_samples": 192,
+            "n_buy": 123,
+            "n_sell": 69
+          },
+          "2015": {
+            "accuracy": 0.6492146596858639,
+            "precision": 0.6226415094339622,
+            "recall": 0.7096774193548387,
+            "f1_score": 0.663316582914573,
+            "auc_roc": 0.7453368444151854,
+            "n_samples": 191,
+            "n_buy": 106,
+            "n_sell": 85
+          },
+          "2021": {
+            "accuracy": 0.5778007227671658,
+            "precision": 0.421105866486851,
+            "recall": 0.3449323391328362,
+            "f1_score": 0.3792318202520115,
+            "auc_roc": 0.5324680440759306,
+            "n_samples": 9685,
+            "n_buy": 2966,
+            "n_sell": 6719
+          },
+          "2022": {
+            "accuracy": 0.6296401730813027,
+            "precision": 0.48879837067209775,
+            "recall": 0.2992052360916316,
+            "f1_score": 0.37119381343644275,
+            "auc_roc": 0.6040598264520046,
+            "n_samples": 17564,
+            "n_buy": 3928,
+            "n_sell": 13636
+          },
+          "2023": {
+            "accuracy": 0.6833684950773559,
+            "precision": 0.678343949044586,
+            "recall": 0.21037037037037037,
+            "f1_score": 0.32114587259705996,
+            "auc_roc": 0.6966031351216537,
+            "n_samples": 5688,
+            "n_buy": 628,
+            "n_sell": 5060
+          },
+          "2024": {
+            "accuracy": 0.7111222949169602,
+            "precision": 0.7453310696095077,
+            "recall": 0.30549756437021575,
+            "f1_score": 0.43336623889437315,
+            "auc_roc": 0.7581197031326761,
+            "n_samples": 3974,
+            "n_buy": 589,
+            "n_sell": 3385
+          }
+        },
+        "aggregated": {
+          "accuracy": 0.6417422579034953,
+          "precision": 0.6027009879794133,
+          "recall": 0.5536243365507043,
+          "f1_score": 0.5480050580790086,
+          "auc_roc": 0.6940521123504687
+        },
+        "tag": "per_regime_adaptive_Crisis"
+      }
+    }
+  }
+}

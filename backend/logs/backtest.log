@@ -1,0 +1,103 @@
+2026-03-04 23:23:28 - backtest - INFO - run_backtest:116 - ============================================================
+2026-03-04 23:23:28 - backtest - INFO - run_backtest:117 - RUNNING REAL BACKTEST
+2026-03-04 23:23:28 - backtest - INFO - run_backtest:118 - ============================================================
+2026-03-04 23:23:28 - backtest - INFO - run_backtest:129 - Test period: 2022-01-03 00:00:00 to 2024-12-30 00:00:00
+2026-03-04 23:23:28 - backtest - INFO - run_backtest:130 - Total samples: 116136
+2026-03-05 02:12:55 - backtest - INFO - run_backtest:144 - ============================================================
+2026-03-05 02:12:55 - backtest - INFO - run_backtest:145 - RUNNING REAL BACKTEST
+2026-03-05 02:12:55 - backtest - INFO - run_backtest:146 - ============================================================
+2026-03-05 02:12:55 - backtest - INFO - run_backtest:157 - Test period: 2022-01-03 00:00:00 to 2024-12-30 00:00:00
+2026-03-05 02:12:55 - backtest - INFO - run_backtest:158 - Total samples: 116136
+2026-03-05 02:12:55 - backtest - INFO - load_best_model:75 - No adaptive models available, using best static model
+2026-03-05 02:12:55 - backtest - INFO - load_best_model:77 - Using: Random Forest (Static)
+2026-03-05 02:12:55 - backtest - INFO - load_best_model:78 - F1 Score: 0.5023
+2026-03-05 02:12:55 - backtest - INFO - generate_predictions:95 - Generating real predictions...
+2026-03-05 03:04:22 - backtest - INFO - run_backtest:102 - ============================================================
+2026-03-05 03:04:22 - backtest - INFO - run_backtest:103 - RUNNING REAL BACKTEST (OPTIMIZED)
+2026-03-05 03:04:22 - backtest - INFO - run_backtest:104 - ============================================================
+2026-03-05 03:04:22 - backtest - INFO - run_backtest:107 - Loading processed data...
+2026-03-05 03:04:22 - backtest - INFO - run_backtest:116 - Test period: 2022-01-03 00:00:00 to 2024-12-30 00:00:00
+2026-03-05 03:04:22 - backtest - INFO - load_best_model:50 - Using: Random Forest (Static)
+2026-03-05 03:04:22 - backtest - INFO - load_best_model:51 - F1 Score: 0.5023
+2026-03-05 03:04:22 - backtest - INFO - generate_predictions_fast:69 - Generating predictions (vectorized - FAST)...
+2026-03-05 03:04:22 - backtest - INFO - generate_predictions_fast:75 - Using 5 stocks for backtesting
+2026-03-05 03:04:22 - backtest - INFO - generate_predictions_fast:76 - Total samples: 3372
+2026-03-05 03:04:22 - backtest - INFO - generate_predictions_fast:83 - Running model predictions...
+2026-03-05 03:04:22 - backtest - INFO - generate_predictions_fast:96 - Generated 3372 predictions
+2026-03-05 03:04:23 - backtest - INFO - run_backtest:141 -   BERUWALA RESORTS: Return 31329.64%
+2026-03-05 03:04:23 - backtest - INFO - run_backtest:141 -   INDUSTRIAL ASPH.: Return 4040765.11%
+2026-03-05 03:04:23 - backtest - INFO - run_backtest:141 -   LCB FINANCE PLC: Return 516.70%
+2026-03-05 03:04:23 - backtest - INFO - run_backtest:141 -   MARAWILA RESORTS: Return 6559.29%
+2026-03-05 03:04:23 - backtest - INFO - run_backtest:141 -   VALLIBEL: Return 95.52%
+2026-03-05 03:04:23 - backtest - INFO - save_backtest_results:214 - Results saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/backtest_results.json
+2026-03-05 03:04:23 - backtest - INFO - run_backtest:151 - ============================================================
+2026-03-05 03:04:23 - backtest - INFO - run_backtest:152 - Final Return: 815853.25%
+2026-03-05 03:04:23 - backtest - INFO - run_backtest:153 - Win Rate: 58.31%
+2026-03-05 03:04:23 - backtest - INFO - run_backtest:154 - ============================================================
+2026-03-05 03:29:08 - backtest - INFO - run_backtest:102 - ============================================================
+2026-03-05 03:29:08 - backtest - INFO - run_backtest:103 - RUNNING REAL BACKTEST (OPTIMIZED)
+2026-03-05 03:29:08 - backtest - INFO - run_backtest:104 - ============================================================
+2026-03-05 03:29:08 - backtest - INFO - run_backtest:107 - Loading processed data...
+2026-03-05 03:29:09 - backtest - INFO - run_backtest:116 - Test period: 2022-01-03 00:00:00 to 2024-12-30 00:00:00
+2026-03-05 03:29:09 - backtest - INFO - load_best_model:50 - Using: Random Forest (Static)
+2026-03-05 03:29:09 - backtest - INFO - load_best_model:51 - F1 Score: 0.5023
+2026-03-05 03:29:09 - backtest - INFO - generate_predictions_fast:69 - Generating predictions (vectorized - FAST)...
+2026-03-05 03:29:09 - backtest - INFO - generate_predictions_fast:75 - Using 5 stocks for backtesting
+2026-03-05 03:29:09 - backtest - INFO - generate_predictions_fast:76 - Total samples: 3372
+2026-03-05 03:29:09 - backtest - INFO - generate_predictions_fast:83 - Running model predictions...
+2026-03-05 03:29:09 - backtest - INFO - generate_predictions_fast:96 - Generated 3372 predictions
+2026-03-05 03:29:09 - backtest - INFO - run_backtest:141 -   BERUWALA RESORTS: Return 1000.00%
+2026-03-05 03:29:09 - backtest - INFO - run_backtest:141 -   INDUSTRIAL ASPH.: Return 1000.00%
+2026-03-05 03:29:09 - backtest - INFO - run_backtest:141 -   LCB FINANCE PLC: Return 465.75%
+2026-03-05 03:29:09 - backtest - INFO - run_backtest:141 -   MARAWILA RESORTS: Return 1000.00%
+2026-03-05 03:29:09 - backtest - INFO - run_backtest:141 -   VALLIBEL: Return 89.30%
+2026-03-05 03:29:09 - backtest - INFO - save_backtest_results:214 - Results saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/backtest_results.json
+2026-03-05 03:29:09 - backtest - INFO - run_backtest:151 - ============================================================
+2026-03-05 03:29:09 - backtest - INFO - run_backtest:152 - Final Return: 711.01%
+2026-03-05 03:29:09 - backtest - INFO - run_backtest:153 - Win Rate: 58.31%
+2026-03-05 03:29:09 - backtest - INFO - run_backtest:154 - ============================================================
+2026-03-05 18:42:26 - backtest - INFO - run_backtest:102 - ============================================================
+2026-03-05 18:42:26 - backtest - INFO - run_backtest:103 - RUNNING REAL BACKTEST (OPTIMIZED)
+2026-03-05 18:42:26 - backtest - INFO - run_backtest:104 - ============================================================
+2026-03-05 18:42:26 - backtest - INFO - run_backtest:107 - Loading processed data...
+2026-03-05 18:42:27 - backtest - INFO - run_backtest:116 - Test period: 2022-01-03 00:00:00 to 2024-12-30 00:00:00
+2026-03-05 18:42:27 - backtest - INFO - load_best_model:50 - Using: Random Forest (Static)
+2026-03-05 18:42:27 - backtest - INFO - load_best_model:51 - F1 Score: 0.5023
+2026-03-05 18:42:28 - backtest - INFO - generate_predictions_fast:69 - Generating predictions (vectorized - FAST)...
+2026-03-05 18:42:28 - backtest - INFO - generate_predictions_fast:75 - Using 5 stocks for backtesting
+2026-03-05 18:42:28 - backtest - INFO - generate_predictions_fast:76 - Total samples: 3372
+2026-03-05 18:42:28 - backtest - INFO - generate_predictions_fast:83 - Running model predictions...
+2026-03-05 18:42:28 - backtest - INFO - generate_predictions_fast:96 - Generated 3372 predictions
+2026-03-05 18:42:28 - backtest - INFO - run_backtest:141 -   BERUWALA RESORTS: Return 1000.00%
+2026-03-05 18:42:28 - backtest - INFO - run_backtest:141 -   INDUSTRIAL ASPH.: Return 1000.00%
+2026-03-05 18:42:28 - backtest - INFO - run_backtest:141 -   LCB FINANCE PLC: Return 465.75%
+2026-03-05 18:42:28 - backtest - INFO - run_backtest:141 -   MARAWILA RESORTS: Return 1000.00%
+2026-03-05 18:42:28 - backtest - INFO - run_backtest:141 -   VALLIBEL: Return 89.30%
+2026-03-05 18:42:28 - backtest - INFO - save_backtest_results:214 - Results saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/backtest_results.json
+2026-03-05 18:42:28 - backtest - INFO - run_backtest:151 - ============================================================
+2026-03-05 18:42:28 - backtest - INFO - run_backtest:152 - Final Return: 711.01%
+2026-03-05 18:42:28 - backtest - INFO - run_backtest:153 - Win Rate: 58.31%
+2026-03-05 18:42:28 - backtest - INFO - run_backtest:154 - ============================================================
+2026-03-05 18:42:28 - backtest - INFO - <module>:220 - Backtest complete
+2026-03-22 16:46:43 - backtest - INFO - run_backtest:102 - ============================================================
+2026-03-22 16:46:43 - backtest - INFO - run_backtest:103 - RUNNING REAL BACKTEST (OPTIMIZED)
+2026-03-22 16:46:43 - backtest - INFO - run_backtest:104 - ============================================================
+2026-03-22 16:46:43 - backtest - INFO - run_backtest:107 - Loading processed data...
+2026-03-22 16:46:44 - backtest - INFO - run_backtest:116 - Test period: 2022-01-03 00:00:00 to 2024-12-30 00:00:00
+2026-03-22 16:46:44 - backtest - INFO - load_best_model:50 - Using: Random Forest (Static)
+2026-03-22 16:46:44 - backtest - INFO - load_best_model:51 - F1 Score: 0.5036
+2026-03-22 16:46:44 - backtest - INFO - generate_predictions_fast:69 - Generating predictions (vectorized - FAST)...
+2026-03-22 16:46:44 - backtest - INFO - generate_predictions_fast:75 - Using 5 stocks for backtesting
+2026-03-22 16:46:44 - backtest - INFO - generate_predictions_fast:76 - Total samples: 3372
+2026-03-22 16:46:44 - backtest - INFO - generate_predictions_fast:83 - Running model predictions...
+2026-03-22 16:46:44 - backtest - INFO - generate_predictions_fast:96 - Generated 3372 predictions
+2026-03-22 16:46:44 - backtest - INFO - run_backtest:141 -   BERUWALA RESORTS: Return 1000.00%
+2026-03-22 16:46:44 - backtest - INFO - run_backtest:141 -   VALLIBEL: Return 94.44%
+2026-03-22 16:46:44 - backtest - INFO - run_backtest:141 -   INDUSTRIAL ASPH.: Return 1000.00%
+2026-03-22 16:46:44 - backtest - INFO - run_backtest:141 -   MARAWILA RESORTS: Return 1000.00%
+2026-03-22 16:46:44 - backtest - INFO - run_backtest:141 -   AMANA BANK: Return 181.21%
+2026-03-22 16:46:44 - backtest - INFO - save_backtest_results:214 - Results saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/backtest_results.json
+2026-03-22 16:46:44 - backtest - INFO - run_backtest:151 - ============================================================
+2026-03-22 16:46:44 - backtest - INFO - run_backtest:152 - Final Return: 655.13%
+2026-03-22 16:46:44 - backtest - INFO - run_backtest:153 - Win Rate: 65.17%
+2026-03-22 16:46:44 - backtest - INFO - run_backtest:154 - ============================================================

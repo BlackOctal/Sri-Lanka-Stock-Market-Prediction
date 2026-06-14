@@ -1,0 +1,198 @@
+2026-03-04 23:23:27 - experiments - INFO - load_trained_models:52 - Loading trained models...
+2026-03-04 23:23:27 - experiments - INFO - load_trained_models:64 - Loaded M1
+2026-03-04 23:23:27 - experiments - INFO - load_trained_models:64 - Loaded M2
+2026-03-04 23:23:27 - experiments - INFO - load_trained_models:64 - Loaded M3
+2026-03-04 23:23:27 - experiments - INFO - load_trained_models:80 - All models loaded
+2026-03-04 23:23:27 - experiments - INFO - run_all_experiments:84 - ============================================================
+2026-03-04 23:23:27 - experiments - INFO - run_all_experiments:85 - RUNNING ALL EXPERIMENTS
+2026-03-04 23:23:27 - experiments - INFO - run_all_experiments:86 - ============================================================
+2026-03-04 23:23:28 - experiments.experiment_runner - INFO - run_all_experiments:40 - Starting all experiments...
+2026-03-04 23:23:28 - experiments.experiment_runner - INFO - run_all_experiments:46 - ============================================================
+2026-03-04 23:23:28 - experiments.exp1_static_vs_adaptive - INFO - run:44 - Running Experiment 1: Static vs Adaptive
+2026-03-04 23:23:28 - experiments.experiment_runner - ERROR - run_all_experiments:54 - Experiment 1 failed: Input X contains infinity or a value too large for dtype('float64').
+2026-03-04 23:23:28 - experiments.experiment_runner - INFO - run_all_experiments:59 - ============================================================
+2026-03-04 23:23:28 - experiments.exp2_volatility_ablation - INFO - run:41 - Running Experiment 2: Volatility Ablation
+2026-03-04 23:23:28 - experiments.exp2_volatility_ablation - INFO - run:51 - Volatility features: ['volatility_10', 'volatility_20', 'hl_spread', 'atr']
+2026-03-04 23:23:28 - experiments.exp2_volatility_ablation - INFO - run:59 - Training with volatility features...
+2026-03-04 23:23:28 - experiments.experiment_runner - ERROR - run_all_experiments:66 - Experiment 2 failed: Input X contains infinity or a value too large for dtype('float32').
+2026-03-04 23:23:28 - experiments.experiment_runner - INFO - run_all_experiments:71 - ============================================================
+2026-03-04 23:23:28 - experiments.exp3_regime_analysis - INFO - run:62 - Running Experiment 3: Regime Analysis
+2026-03-04 23:23:28 - experiments.exp3_regime_analysis - INFO - run:67 - Analyzing Stable regime...
+2026-03-04 23:23:28 - experiments.exp3_regime_analysis - WARNING - run:76 - No data for Stable regime
+2026-03-04 23:23:28 - experiments.exp3_regime_analysis - INFO - run:67 - Analyzing Crisis regime...
+2026-03-04 23:23:28 - experiments.experiment_runner - ERROR - run_all_experiments:79 - Experiment 3 failed: No model trained for year 2022
+2026-03-04 23:23:28 - experiments.experiment_runner - INFO - run_all_experiments:82 - ============================================================
+2026-03-04 23:23:28 - experiments.experiment_runner - INFO - run_all_experiments:83 - All experiments complete
+2026-03-04 23:23:28 - experiments - INFO - save_experiment_results:138 - Saved /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/exp1_static_vs_adaptive.json
+2026-03-04 23:23:28 - experiments - INFO - save_experiment_results:138 - Saved /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/exp2_volatility_ablation.json
+2026-03-04 23:23:28 - experiments - INFO - save_experiment_results:138 - Saved /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/exp3_regime_analysis.json
+2026-03-05 02:12:53 - experiments - INFO - load_trained_models:52 - Loading trained models...
+2026-03-05 02:12:53 - experiments - INFO - load_trained_models:64 - Loaded M1
+2026-03-05 02:12:53 - experiments - INFO - load_trained_models:64 - Loaded M2
+2026-03-05 02:12:53 - experiments - INFO - load_trained_models:64 - Loaded M3
+2026-03-05 02:12:53 - experiments - INFO - load_trained_models:80 - All models loaded
+2026-03-05 02:12:53 - experiments - INFO - run_all_experiments:84 - ============================================================
+2026-03-05 02:12:53 - experiments - INFO - run_all_experiments:85 - RUNNING ALL EXPERIMENTS
+2026-03-05 02:12:53 - experiments - INFO - run_all_experiments:86 - ============================================================
+2026-03-05 02:12:54 - experiments.experiment_runner - INFO - run_all_experiments:40 - Starting all experiments...
+2026-03-05 02:12:54 - experiments.experiment_runner - INFO - run_all_experiments:46 - ============================================================
+2026-03-05 02:12:54 - experiments.exp1_static_vs_adaptive - INFO - run:44 - Running Experiment 1: Static vs Adaptive
+2026-03-05 02:12:54 - experiments.exp1_static_vs_adaptive - WARNING - run:71 - Model M4 not trained, skipping
+2026-03-05 02:12:54 - experiments.exp1_static_vs_adaptive - WARNING - run:71 - Model M5 not trained, skipping
+2026-03-05 02:12:54 - experiments.exp1_static_vs_adaptive - WARNING - run:71 - Model M6 not trained, skipping
+2026-03-05 02:12:54 - experiments.experiment_runner - ERROR - run_all_experiments:54 - Experiment 1 failed: "None of [Index(['model'], dtype='object')] are in the [columns]"
+2026-03-05 02:12:54 - experiments.experiment_runner - INFO - run_all_experiments:59 - ============================================================
+2026-03-05 02:12:54 - experiments.exp2_volatility_ablation - INFO - run:41 - Running Experiment 2: Volatility Ablation
+2026-03-05 02:12:54 - experiments.exp2_volatility_ablation - INFO - run:51 - Volatility features: ['volatility_10', 'volatility_20', 'hl_spread', 'atr']
+2026-03-05 02:12:54 - experiments.exp2_volatility_ablation - INFO - run:59 - Training with volatility features...
+2026-03-05 02:12:54 - experiments.exp2_volatility_ablation - INFO - run:77 - Training without volatility features...
+2026-03-05 02:12:55 - experiments.exp2_volatility_ablation - INFO - run:106 - Experiment 2 complete. F1 impact: 0.98%
+2026-03-05 02:12:55 - experiments.experiment_runner - INFO - run_all_experiments:71 - ============================================================
+2026-03-05 02:12:55 - experiments.exp3_regime_analysis - INFO - run:62 - Running Experiment 3: Regime Analysis
+2026-03-05 02:12:55 - experiments.exp3_regime_analysis - INFO - run:67 - Analyzing Stable regime...
+2026-03-05 02:12:55 - experiments.exp3_regime_analysis - WARNING - run:76 - No data for Stable regime
+2026-03-05 02:12:55 - experiments.exp3_regime_analysis - INFO - run:67 - Analyzing Crisis regime...
+2026-03-05 02:12:55 - experiments.experiment_runner - ERROR - run_all_experiments:79 - Experiment 3 failed: No model trained for year 2022
+2026-03-05 02:12:55 - experiments.experiment_runner - INFO - run_all_experiments:82 - ============================================================
+2026-03-05 02:12:55 - experiments.experiment_runner - INFO - run_all_experiments:83 - All experiments complete
+2026-03-05 02:12:55 - experiments - INFO - save_experiment_results:138 - Saved /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/exp1_static_vs_adaptive.json
+2026-03-05 02:12:55 - experiments - INFO - save_experiment_results:138 - Saved /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/exp2_volatility_ablation.json
+2026-03-05 02:12:55 - experiments - INFO - save_experiment_results:138 - Saved /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/exp3_regime_analysis.json
+2026-03-05 03:04:20 - experiments - INFO - load_trained_models:52 - Loading trained models...
+2026-03-05 03:04:20 - experiments - INFO - load_trained_models:64 - Loaded M1
+2026-03-05 03:04:20 - experiments - INFO - load_trained_models:64 - Loaded M2
+2026-03-05 03:04:20 - experiments - INFO - load_trained_models:64 - Loaded M3
+2026-03-05 03:04:20 - experiments - INFO - load_trained_models:80 - All models loaded
+2026-03-05 03:04:20 - experiments - INFO - run_all_experiments:84 - ============================================================
+2026-03-05 03:04:20 - experiments - INFO - run_all_experiments:85 - RUNNING ALL EXPERIMENTS
+2026-03-05 03:04:20 - experiments - INFO - run_all_experiments:86 - ============================================================
+2026-03-05 03:04:21 - experiments.experiment_runner - INFO - run_all_experiments:40 - Starting all experiments...
+2026-03-05 03:04:21 - experiments.experiment_runner - INFO - run_all_experiments:46 - ============================================================
+2026-03-05 03:04:21 - experiments.exp1_static_vs_adaptive - INFO - run:44 - Running Experiment 1: Static vs Adaptive
+2026-03-05 03:04:21 - experiments.exp1_static_vs_adaptive - WARNING - run:71 - Model M4 not trained, skipping
+2026-03-05 03:04:21 - experiments.exp1_static_vs_adaptive - WARNING - run:71 - Model M5 not trained, skipping
+2026-03-05 03:04:21 - experiments.exp1_static_vs_adaptive - WARNING - run:71 - Model M6 not trained, skipping
+2026-03-05 03:04:21 - experiments.experiment_runner - ERROR - run_all_experiments:54 - Experiment 1 failed: "None of [Index(['model'], dtype='object')] are in the [columns]"
+2026-03-05 03:04:21 - experiments.experiment_runner - INFO - run_all_experiments:59 - ============================================================
+2026-03-05 03:04:21 - experiments.exp2_volatility_ablation - INFO - run:41 - Running Experiment 2: Volatility Ablation
+2026-03-05 03:04:21 - experiments.exp2_volatility_ablation - INFO - run:51 - Volatility features: ['volatility_10', 'volatility_20', 'hl_spread', 'atr']
+2026-03-05 03:04:21 - experiments.exp2_volatility_ablation - INFO - run:59 - Training with volatility features...
+2026-03-05 03:04:22 - experiments.exp2_volatility_ablation - INFO - run:77 - Training without volatility features...
+2026-03-05 03:04:22 - experiments.exp2_volatility_ablation - INFO - run:106 - Experiment 2 complete. F1 impact: 0.98%
+2026-03-05 03:04:22 - experiments.experiment_runner - INFO - run_all_experiments:71 - ============================================================
+2026-03-05 03:04:22 - experiments.exp3_regime_analysis - INFO - run:62 - Running Experiment 3: Regime Analysis
+2026-03-05 03:04:22 - experiments.exp3_regime_analysis - INFO - run:67 - Analyzing Stable regime...
+2026-03-05 03:04:22 - experiments.exp3_regime_analysis - WARNING - run:76 - No data for Stable regime
+2026-03-05 03:04:22 - experiments.exp3_regime_analysis - INFO - run:67 - Analyzing Crisis regime...
+2026-03-05 03:04:22 - experiments.experiment_runner - ERROR - run_all_experiments:79 - Experiment 3 failed: No model trained for year 2022
+2026-03-05 03:04:22 - experiments.experiment_runner - INFO - run_all_experiments:82 - ============================================================
+2026-03-05 03:04:22 - experiments.experiment_runner - INFO - run_all_experiments:83 - All experiments complete
+2026-03-05 03:04:22 - experiments - INFO - save_experiment_results:138 - Saved /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/exp1_static_vs_adaptive.json
+2026-03-05 03:04:22 - experiments - INFO - save_experiment_results:138 - Saved /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/exp2_volatility_ablation.json
+2026-03-05 03:04:22 - experiments - INFO - save_experiment_results:138 - Saved /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/exp3_regime_analysis.json
+2026-03-05 03:29:07 - experiments - INFO - load_trained_models:52 - Loading trained models...
+2026-03-05 03:29:07 - experiments - INFO - load_trained_models:64 - Loaded M1
+2026-03-05 03:29:07 - experiments - INFO - load_trained_models:64 - Loaded M2
+2026-03-05 03:29:07 - experiments - INFO - load_trained_models:64 - Loaded M3
+2026-03-05 03:29:07 - experiments - INFO - load_trained_models:80 - All models loaded
+2026-03-05 03:29:07 - experiments - INFO - run_all_experiments:84 - ============================================================
+2026-03-05 03:29:07 - experiments - INFO - run_all_experiments:85 - RUNNING ALL EXPERIMENTS
+2026-03-05 03:29:07 - experiments - INFO - run_all_experiments:86 - ============================================================
+2026-03-05 03:29:07 - experiments.experiment_runner - INFO - run_all_experiments:40 - Starting all experiments...
+2026-03-05 03:29:07 - experiments.experiment_runner - INFO - run_all_experiments:46 - ============================================================
+2026-03-05 03:29:07 - experiments.exp1_static_vs_adaptive - INFO - run:33 - Running Experiment 1: Static vs Adaptive
+2026-03-05 03:29:08 - experiments.exp1_static_vs_adaptive - WARNING - run:60 - Model M4 not trained, skipping
+2026-03-05 03:29:08 - experiments.exp1_static_vs_adaptive - WARNING - run:60 - Model M5 not trained, skipping
+2026-03-05 03:29:08 - experiments.exp1_static_vs_adaptive - WARNING - run:60 - Model M6 not trained, skipping
+2026-03-05 03:29:08 - experiments.exp1_static_vs_adaptive - WARNING - run:97 - No adaptive models available for comparison
+2026-03-05 03:29:08 - experiments.exp1_static_vs_adaptive - INFO - run:119 - Experiment 1 complete
+2026-03-05 03:29:08 - experiments.experiment_runner - INFO - run_all_experiments:59 - ============================================================
+2026-03-05 03:29:08 - experiments.exp2_volatility_ablation - INFO - run:41 - Running Experiment 2: Volatility Ablation
+2026-03-05 03:29:08 - experiments.exp2_volatility_ablation - INFO - run:51 - Volatility features: ['volatility_10', 'volatility_20', 'hl_spread', 'atr']
+2026-03-05 03:29:08 - experiments.exp2_volatility_ablation - INFO - run:59 - Training with volatility features...
+2026-03-05 03:29:08 - experiments.exp2_volatility_ablation - INFO - run:77 - Training without volatility features...
+2026-03-05 03:29:08 - experiments.exp2_volatility_ablation - INFO - run:106 - Experiment 2 complete. F1 impact: 0.98%
+2026-03-05 03:29:08 - experiments.experiment_runner - INFO - run_all_experiments:71 - ============================================================
+2026-03-05 03:29:08 - experiments.exp3_regime_analysis - INFO - run:62 - Running Experiment 3: Regime Analysis
+2026-03-05 03:29:08 - experiments.exp3_regime_analysis - INFO - run:67 - Analyzing Stable regime...
+2026-03-05 03:29:08 - experiments.exp3_regime_analysis - WARNING - run:76 - No data for Stable regime
+2026-03-05 03:29:08 - experiments.exp3_regime_analysis - INFO - run:67 - Analyzing Crisis regime...
+2026-03-05 03:29:08 - experiments.experiment_runner - ERROR - run_all_experiments:79 - Experiment 3 failed: No model trained for year 2022
+2026-03-05 03:29:08 - experiments.experiment_runner - INFO - run_all_experiments:82 - ============================================================
+2026-03-05 03:29:08 - experiments.experiment_runner - INFO - run_all_experiments:83 - All experiments complete
+2026-03-05 03:29:08 - experiments - INFO - save_experiment_results:138 - Saved /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/exp1_static_vs_adaptive.json
+2026-03-05 03:29:08 - experiments - INFO - save_experiment_results:138 - Saved /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/exp2_volatility_ablation.json
+2026-03-05 03:29:08 - experiments - INFO - save_experiment_results:138 - Saved /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/exp3_regime_analysis.json
+2026-03-05 18:42:16 - experiments - INFO - load_trained_models:52 - Loading trained models...
+2026-03-05 18:42:16 - experiments - INFO - load_trained_models:64 - Loaded M1
+2026-03-05 18:42:16 - experiments - INFO - load_trained_models:64 - Loaded M2
+2026-03-05 18:42:16 - experiments - INFO - load_trained_models:64 - Loaded M3
+2026-03-05 18:42:16 - experiments - INFO - load_trained_models:80 - All models loaded
+2026-03-05 18:42:16 - experiments - INFO - run_all_experiments:84 - ============================================================
+2026-03-05 18:42:16 - experiments - INFO - run_all_experiments:85 - RUNNING ALL EXPERIMENTS
+2026-03-05 18:42:16 - experiments - INFO - run_all_experiments:86 - ============================================================
+2026-03-05 18:42:16 - experiments.experiment_runner - INFO - run_all_experiments:40 - Starting all experiments...
+2026-03-05 18:42:16 - experiments.experiment_runner - INFO - run_all_experiments:46 - ============================================================
+2026-03-05 18:42:16 - experiments.exp1_static_vs_adaptive - INFO - run:33 - Running Experiment 1: Static vs Adaptive
+2026-03-05 18:42:16 - experiments.exp1_static_vs_adaptive - WARNING - run:60 - Model M4 not trained, skipping
+2026-03-05 18:42:16 - experiments.exp1_static_vs_adaptive - WARNING - run:60 - Model M5 not trained, skipping
+2026-03-05 18:42:16 - experiments.exp1_static_vs_adaptive - WARNING - run:60 - Model M6 not trained, skipping
+2026-03-05 18:42:16 - experiments.exp1_static_vs_adaptive - WARNING - run:97 - No adaptive models available for comparison
+2026-03-05 18:42:17 - experiments.exp1_static_vs_adaptive - INFO - run:119 - Experiment 1 complete
+2026-03-05 18:42:17 - experiments.experiment_runner - INFO - run_all_experiments:59 - ============================================================
+2026-03-05 18:42:17 - experiments.exp2_volatility_ablation - INFO - run:41 - Running Experiment 2: Volatility Ablation
+2026-03-05 18:42:17 - experiments.exp2_volatility_ablation - INFO - run:51 - Volatility features: ['volatility_10', 'volatility_20', 'hl_spread', 'atr']
+2026-03-05 18:42:17 - experiments.exp2_volatility_ablation - INFO - run:59 - Training with volatility features...
+2026-03-05 18:42:17 - experiments.exp2_volatility_ablation - INFO - run:77 - Training without volatility features...
+2026-03-05 18:42:17 - experiments.exp2_volatility_ablation - INFO - run:106 - Experiment 2 complete. F1 impact: 0.98%
+2026-03-05 18:42:17 - experiments.experiment_runner - INFO - run_all_experiments:71 - ============================================================
+2026-03-05 18:42:17 - experiments.exp3_regime_analysis - INFO - run:62 - Running Experiment 3: Regime Analysis
+2026-03-05 18:42:17 - experiments.exp3_regime_analysis - INFO - run:67 - Analyzing Stable regime...
+2026-03-05 18:42:17 - experiments.exp3_regime_analysis - WARNING - run:76 - No data for Stable regime
+2026-03-05 18:42:17 - experiments.exp3_regime_analysis - INFO - run:67 - Analyzing Crisis regime...
+2026-03-05 18:42:17 - experiments.experiment_runner - ERROR - run_all_experiments:79 - Experiment 3 failed: No model trained for year 2022
+2026-03-05 18:42:17 - experiments.experiment_runner - INFO - run_all_experiments:82 - ============================================================
+2026-03-05 18:42:17 - experiments.experiment_runner - INFO - run_all_experiments:83 - All experiments complete
+2026-03-05 18:42:17 - experiments - INFO - save_experiment_results:138 - Saved /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/exp1_static_vs_adaptive.json
+2026-03-05 18:42:17 - experiments - INFO - save_experiment_results:138 - Saved /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/exp2_volatility_ablation.json
+2026-03-05 18:42:17 - experiments - INFO - save_experiment_results:138 - Saved /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/exp3_regime_analysis.json
+2026-03-05 18:42:17 - experiments - INFO - <module>:144 - ✅ All experiments complete
+2026-03-22 16:46:39 - experiments - INFO - load_trained_models:52 - Loading trained models...
+2026-03-22 16:46:39 - experiments - INFO - load_trained_models:64 - Loaded M1
+2026-03-22 16:46:39 - experiments - INFO - load_trained_models:64 - Loaded M2
+2026-03-22 16:46:39 - experiments - INFO - load_trained_models:64 - Loaded M3
+2026-03-22 16:46:40 - experiments - INFO - load_trained_models:80 - All models loaded
+2026-03-22 16:46:40 - experiments - INFO - run_all_experiments:84 - ============================================================
+2026-03-22 16:46:40 - experiments - INFO - run_all_experiments:85 - RUNNING ALL EXPERIMENTS
+2026-03-22 16:46:40 - experiments - INFO - run_all_experiments:86 - ============================================================
+2026-03-22 16:46:41 - experiments.experiment_runner - INFO - run_all_experiments:40 - Starting all experiments...
+2026-03-22 16:46:41 - experiments.experiment_runner - INFO - run_all_experiments:46 - ============================================================
+2026-03-22 16:46:41 - experiments.exp1_static_vs_adaptive - INFO - run:33 - Running Experiment 1: Static vs Adaptive
+2026-03-22 16:46:41 - experiments.exp1_static_vs_adaptive - ERROR - run:75 - Failed to evaluate M4: 'NoneType' object has no attribute 'predict'
+2026-03-22 16:46:41 - experiments.exp1_static_vs_adaptive - ERROR - run:75 - Failed to evaluate M5: 'NoneType' object has no attribute 'predict'
+2026-03-22 16:46:41 - experiments.exp1_static_vs_adaptive - ERROR - run:75 - Failed to evaluate M6: 'NoneType' object has no attribute 'predict'
+2026-03-22 16:46:42 - experiments.experiment_runner - ERROR - run_all_experiments:54 - Experiment 1 failed: "None of [Index(['model'], dtype='object')] are in the [columns]"
+2026-03-22 16:46:42 - experiments.experiment_runner - INFO - run_all_experiments:59 - ============================================================
+2026-03-22 16:46:42 - experiments.exp2_volatility_ablation - INFO - run:41 - Running Experiment 2: Volatility Ablation
+2026-03-22 16:46:42 - experiments.exp2_volatility_ablation - INFO - run:51 - Volatility features: ['volatility_10', 'volatility_20', 'hl_spread', 'atr']
+2026-03-22 16:46:42 - experiments.exp2_volatility_ablation - INFO - run:59 - Training with volatility features...
+2026-03-22 16:46:42 - experiments.exp2_volatility_ablation - INFO - run:77 - Training without volatility features...
+2026-03-22 16:46:43 - experiments.exp2_volatility_ablation - INFO - run:106 - Experiment 2 complete. F1 impact: 0.98%
+2026-03-22 16:46:43 - experiments.experiment_runner - INFO - run_all_experiments:71 - ============================================================
+2026-03-22 16:46:43 - experiments.experiment_runner - ERROR - run_all_experiments:79 - Experiment 3 failed: Experiment3.run() missing 1 required positional argument: 'feature_cols'
+2026-03-22 16:46:43 - experiments.experiment_runner - INFO - run_all_experiments:82 - ============================================================
+2026-03-22 16:46:43 - experiments.experiment_runner - INFO - run_all_experiments:83 - All experiments complete
+2026-03-22 16:46:43 - experiments - INFO - save_experiment_results:138 - Saved /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/exp1_static_vs_adaptive.json
+2026-03-22 16:46:43 - experiments - INFO - save_experiment_results:138 - Saved /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/exp2_volatility_ablation.json
+2026-03-22 16:46:43 - experiments - INFO - save_experiment_results:138 - Saved /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/exp3_regime_analysis.json
+2026-03-22 16:57:45 - experiments.exp3_regime_analysis - INFO - run:75 - Running Experiment 3: Volatility-based Regime Analysis
+2026-03-22 16:57:45 - experiments.exp3_regime_analysis - INFO - run:78 -   Fitting regime thresholds on training data...
+2026-03-22 16:57:46 - experiments.exp3_regime_analysis - INFO - run:81 -   Thresholds → Stable < 0.028146 | Crisis > 0.048944
+2026-03-22 16:57:46 - experiments.exp3_regime_analysis - INFO - run:89 -   Regime distribution in test set:
+Market_Regime
+Stable      39035
+Recovery    17440
+Crisis       6470
+2026-03-22 16:57:46 - experiments.exp3_regime_analysis - INFO - run:101 -   Evaluating on 'Stable' regime (39035 rows) ...
+2026-03-22 16:57:46 - experiments.exp3_regime_analysis - INFO - run:101 -   Evaluating on 'Recovery' regime (17440 rows) ...
+2026-03-22 16:57:46 - experiments.exp3_regime_analysis - INFO - run:101 -   Evaluating on 'Crisis' regime (6470 rows) ...

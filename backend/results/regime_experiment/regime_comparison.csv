@@ -1,0 +1,25 @@
+Experiment,Regime,Model,accuracy,precision,recall,f1_score,auc_roc,n_samples,n_train
+Baseline (no regime),ALL,LogisticRegression,0.6044,0.4556,0.3245,0.379,0.5885,62945.0,94417.0
+Baseline (no regime),ALL,RandomForest,0.5965,0.4637,0.5413,0.4995,0.6292,62945.0,94417.0
+Baseline (no regime),ALL,GradientBoosting,0.6366,0.6578,0.0484,0.0902,0.629,62945.0,94417.0
+Global + regime features,ALL,LogisticRegression,0.6035,0.4558,0.3398,0.3893,0.5889,62945.0,94417.0
+Global + regime features,ALL,RandomForest,0.5981,0.4652,0.5368,0.4984,0.6305,62945.0,94417.0
+Global + regime features,ALL,GradientBoosting,0.6362,0.6543,0.0466,0.0871,0.6291,62945.0,94417.0
+Per-regime static,Stable,LogisticRegression,0.5751,0.4335,0.41,0.4214,0.5712,39304.0,30688.0
+Per-regime static,Stable,RandomForest,0.5795,0.45,0.5131,0.4794,0.5969,39304.0,30688.0
+Per-regime static,Stable,GradientBoosting,0.6209,0.4767,0.0462,0.0842,0.5901,39304.0,30688.0
+Per-regime static,Recovery,LogisticRegression,0.6008,0.4509,0.4544,0.4526,0.5998,16674.0,32117.0
+Per-regime static,Recovery,RandomForest,0.6136,0.4687,0.4768,0.4727,0.6309,16674.0,32117.0
+Per-regime static,Recovery,GradientBoosting,0.6396,0.531,0.0679,0.1203,0.6231,16674.0,32117.0
+Per-regime static,Crisis,LogisticRegression,0.6413,0.5052,0.517,0.5111,0.672,6967.0,31612.0
+Per-regime static,Crisis,RandomForest,0.6825,0.5692,0.5115,0.5388,0.7397,6967.0,31612.0
+Per-regime static,Crisis,GradientBoosting,0.6963,0.7351,0.2538,0.3773,0.7357,6967.0,31612.0
+Per-regime adaptive,Stable,LogisticRegression,0.5463,0.408,0.5221,0.4524,0.5626,,
+Per-regime adaptive,Stable,RandomForest,0.5539,0.4151,0.5519,0.4726,0.5805,,
+Per-regime adaptive,Stable,GradientBoosting,0.6186,0.4461,0.125,0.1733,0.575,,
+Per-regime adaptive,Recovery,LogisticRegression,0.576,0.4265,0.4988,0.4576,0.5861,,
+Per-regime adaptive,Recovery,RandomForest,0.5863,0.4398,0.5173,0.4728,0.6091,,
+Per-regime adaptive,Recovery,GradientBoosting,0.6289,0.4886,0.1549,0.207,0.6028,,
+Per-regime adaptive,Crisis,LogisticRegression,0.6213,0.5507,0.6805,0.5923,0.6885,,
+Per-regime adaptive,Crisis,RandomForest,0.6599,0.5973,0.6328,0.6099,0.7166,,
+Per-regime adaptive,Crisis,GradientBoosting,0.6417,0.6027,0.5536,0.548,0.6941,,

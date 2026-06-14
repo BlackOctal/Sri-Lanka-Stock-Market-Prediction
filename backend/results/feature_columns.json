@@ -1,0 +1,57 @@
+{
+  "features": [
+    "daily_return",
+    "log_return",
+    "ma_5",
+    "ma_5_ratio",
+    "ma_10",
+    "ma_10_ratio",
+    "ma_20",
+    "ma_20_ratio",
+    "rsi",
+    "macd",
+    "macd_signal",
+    "macd_diff",
+    "volatility_10",
+    "volatility_20",
+    "hl_spread",
+    "atr",
+    "volume_change",
+    "turnover_change",
+    "vwap",
+    "obv",
+    "pvt",
+    "volume_ratio",
+    "return_lag_1",
+    "return_lag_2",
+    "return_lag_3",
+    "return_lag_4",
+    "return_lag_5",
+    "return_lag_6",
+    "return_lag_7",
+    "return_lag_8",
+    "return_lag_9",
+    "return_lag_10"
+  ],
+  "regime_features": [
+    "regime_Stable",
+    "regime_Recovery",
+    "regime_Crisis"
+  ],
+  "detector": {
+    "fitted": true,
+    "window_days": 20,
+    "return_type": "log_return",
+    "min_periods": 20,
+    "q_low": 0.33,
+    "q_high": 0.66,
+    "thresh_stable_below": 0.028054,
+    "thresh_crisis_above": 0.048004,
+    "label_map": {
+      "vol < 0.028054": "Stable",
+      "0.028054 <= vol <= 0.048004": "Recovery",
+      "vol > 0.048004": "Crisis",
+      "vol = NaN (first window-1 rows)": "NaN \u2014 excluded from training"
+    }
+  }
+}

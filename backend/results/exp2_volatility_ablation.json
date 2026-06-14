@@ -1,0 +1,55 @@
+{
+  "with_volatility": {
+    "accuracy": 0.4726010883791417,
+    "precision": 0.34765713180044505,
+    "recall": 0.5090664400056665,
+    "f1_score": 0.4131567853447285,
+    "auc_roc": 0.4877636794084771,
+    "confusion_matrix": [
+      [
+        33325,
+        40457
+      ],
+      [
+        20793,
+        21561
+      ]
+    ],
+    "true_negatives": 33325,
+    "false_positives": 40457,
+    "false_negatives": 20793,
+    "true_positives": 21561,
+    "specificity": 0.4516684286140251
+  },
+  "without_volatility": {
+    "accuracy": 0.48209857408555484,
+    "precision": 0.3503356156317817,
+    "recall": 0.49168909666147237,
+    "f1_score": 0.40914761731681687,
+    "auc_roc": 0.48467691805132734,
+    "confusion_matrix": [
+      [
+        35164,
+        38618
+      ],
+      [
+        21529,
+        20825
+      ]
+    ],
+    "true_negatives": 35164,
+    "false_positives": 38618,
+    "false_negatives": 21529,
+    "true_positives": 20825,
+    "specificity": 0.4765932070152612
+  },
+  "volatility_features": [
+    "volatility_10",
+    "volatility_20",
+    "hl_spread",
+    "atr"
+  ],
+  "num_volatility_features": 4,
+  "f1_impact_pct": 0.979883019777478,
+  "conclusion": "Volatility features provide modest improvement (0.98%). They add value but are not the dominant signal."
+}

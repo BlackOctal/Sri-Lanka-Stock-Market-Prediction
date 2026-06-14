@@ -1,0 +1,605 @@
+2026-03-11 19:13:47 - adaptive_training - INFO - run:274 - 🚀 ADAPTIVE TRAINING PIPELINE STARTED
+2026-03-11 19:13:47 - adaptive_training - INFO - _load_processed_data:142 - Loading processed data from /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/data/processed/features_engineered.csv
+2026-03-11 19:13:47 - adaptive_training - INFO - _load_processed_data:148 - Data loaded: 157,362 rows, 32 features
+2026-03-11 19:13:47 - adaptive_training - INFO - _load_processed_data:149 - Date range: 2007-01-02 → 2024-12-30
+2026-03-11 19:13:47 - adaptive_training - INFO - _build_windows:159 - Available years in data: [2007, 2008, 2009, 2010, 2011, 2012, 2014, 2015, 2021, 2022, 2023, 2024]
+2026-03-11 19:13:47 - adaptive_training - WARNING - _build_windows:173 - Skipping 2008: train=189, test=205 (too small)
+2026-03-11 19:13:47 - adaptive_training - INFO - _build_windows:184 -   Window → test 2009: train 394 rows | test 209 rows
+2026-03-11 19:13:47 - adaptive_training - INFO - _build_windows:184 -   Window → test 2010: train 603 rows | test 233 rows
+2026-03-11 19:13:47 - adaptive_training - INFO - _build_windows:184 -   Window → test 2011: train 836 rows | test 234 rows
+2026-03-11 19:13:47 - adaptive_training - INFO - _build_windows:184 -   Window → test 2012: train 1,070 rows | test 220 rows
+2026-03-11 19:13:47 - adaptive_training - INFO - _build_windows:184 -   Window → test 2014: train 1,290 rows | test 197 rows
+2026-03-11 19:13:47 - adaptive_training - INFO - _build_windows:184 -   Window → test 2015: train 1,487 rows | test 191 rows
+2026-03-11 19:13:47 - adaptive_training - INFO - _build_windows:184 -   Window → test 2021: train 1,678 rows | test 39,548 rows
+2026-03-11 19:13:47 - adaptive_training - INFO - _build_windows:184 -   Window → test 2022: train 41,226 rows | test 36,962 rows
+2026-03-11 19:13:47 - adaptive_training - INFO - _build_windows:184 -   Window → test 2023: train 78,188 rows | test 38,717 rows
+2026-03-11 19:13:47 - adaptive_training - INFO - _build_windows:184 -   Window → test 2024: train 116,905 rows | test 40,457 rows
+2026-03-11 19:13:47 - adaptive_training - INFO - _train_model:200 - ============================================================
+2026-03-11 19:13:47 - adaptive_training - INFO - _train_model:201 - Training M4: Logistic Regression (Adaptive)
+2026-03-11 19:13:47 - adaptive_training - INFO - _train_model:202 - ============================================================
+2026-03-11 19:13:47 - adaptive_training - INFO - _train_model:211 -   Year 2009 ...
+2026-03-11 19:16:37 - adaptive_training - INFO - run:275 - 🚀 ADAPTIVE TRAINING PIPELINE STARTED
+2026-03-11 19:16:37 - adaptive_training - INFO - _load_processed_data:142 - Loading processed data from /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/data/processed/features_engineered.csv
+2026-03-11 19:16:38 - adaptive_training - INFO - _load_processed_data:148 - Data loaded: 157,362 rows, 32 features
+2026-03-11 19:16:38 - adaptive_training - INFO - _load_processed_data:149 - Date range: 2007-01-02 → 2024-12-30
+2026-03-11 19:16:38 - adaptive_training - INFO - _build_windows:159 - Available years in data: [2007, 2008, 2009, 2010, 2011, 2012, 2014, 2015, 2021, 2022, 2023, 2024]
+2026-03-11 19:16:38 - adaptive_training - WARNING - _build_windows:173 - Skipping 2008: train=189, test=205 (too small)
+2026-03-11 19:16:38 - adaptive_training - INFO - _build_windows:184 -   Window → test 2009: train 394 rows | test 209 rows
+2026-03-11 19:16:38 - adaptive_training - INFO - _build_windows:184 -   Window → test 2010: train 603 rows | test 233 rows
+2026-03-11 19:16:38 - adaptive_training - INFO - _build_windows:184 -   Window → test 2011: train 836 rows | test 234 rows
+2026-03-11 19:16:38 - adaptive_training - INFO - _build_windows:184 -   Window → test 2012: train 1,070 rows | test 220 rows
+2026-03-11 19:16:38 - adaptive_training - INFO - _build_windows:184 -   Window → test 2014: train 1,290 rows | test 197 rows
+2026-03-11 19:16:38 - adaptive_training - INFO - _build_windows:184 -   Window → test 2015: train 1,487 rows | test 191 rows
+2026-03-11 19:16:38 - adaptive_training - INFO - _build_windows:184 -   Window → test 2021: train 1,678 rows | test 39,548 rows
+2026-03-11 19:16:38 - adaptive_training - INFO - _build_windows:184 -   Window → test 2022: train 41,226 rows | test 36,962 rows
+2026-03-11 19:16:38 - adaptive_training - INFO - _build_windows:184 -   Window → test 2023: train 78,188 rows | test 38,717 rows
+2026-03-11 19:16:38 - adaptive_training - INFO - _build_windows:184 -   Window → test 2024: train 116,905 rows | test 40,457 rows
+2026-03-11 19:16:38 - adaptive_training - INFO - _train_model:200 - ============================================================
+2026-03-11 19:16:38 - adaptive_training - INFO - _train_model:201 - Training M4: Logistic Regression (Adaptive)
+2026-03-11 19:16:38 - adaptive_training - INFO - _train_model:202 - ============================================================
+2026-03-11 19:16:38 - adaptive_training - INFO - _train_model:211 -   Year 2009 ...
+2026-03-11 19:16:39 - adaptive_training - INFO - _train_model:241 -     Acc=0.5311 | P=0.5103 | R=0.9706 | F1=0.6689 | AUC=0.7201
+2026-03-11 19:16:39 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2009_model.pkl
+2026-03-11 19:16:39 - adaptive_training - INFO - _train_model:211 -   Year 2010 ...
+2026-03-11 19:16:40 - adaptive_training - INFO - _train_model:241 -     Acc=0.6052 | P=0.6471 | R=0.3084 | F1=0.4177 | AUC=0.6164
+2026-03-11 19:16:40 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2010_model.pkl
+2026-03-11 19:16:40 - adaptive_training - INFO - _train_model:211 -   Year 2011 ...
+2026-03-11 19:16:40 - adaptive_training - INFO - _train_model:241 -     Acc=0.6068 | P=0.5429 | R=0.8879 | F1=0.6738 | AUC=0.7034
+2026-03-11 19:16:40 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2011_model.pkl
+2026-03-11 19:16:40 - adaptive_training - INFO - _train_model:211 -   Year 2012 ...
+2026-03-11 19:16:40 - adaptive_training - INFO - _train_model:241 -     Acc=0.6318 | P=0.5724 | R=0.8137 | F1=0.6721 | AUC=0.7414
+2026-03-11 19:16:40 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2012_model.pkl
+2026-03-11 19:16:40 - adaptive_training - INFO - _train_model:211 -   Year 2014 ...
+2026-03-11 19:16:40 - adaptive_training - INFO - _train_model:241 -     Acc=0.6802 | P=0.6408 | R=0.8835 | F1=0.7429 | AUC=0.7773
+2026-03-11 19:16:40 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2014_model.pkl
+2026-03-11 19:16:40 - adaptive_training - INFO - _train_model:211 -   Year 2015 ...
+2026-03-11 19:16:40 - adaptive_training - INFO - _train_model:241 -     Acc=0.6649 | P=0.6355 | R=0.7312 | F1=0.6800 | AUC=0.7630
+2026-03-11 19:16:40 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2015_model.pkl
+2026-03-11 19:16:40 - adaptive_training - INFO - _train_model:211 -   Year 2021 ...
+2026-03-11 19:16:40 - adaptive_training - INFO - _train_model:241 -     Acc=0.4538 | P=0.3643 | R=0.6067 | F1=0.4553 | AUC=0.4831
+2026-03-11 19:16:40 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2021_model.pkl
+2026-03-11 19:16:40 - adaptive_training - INFO - _train_model:211 -   Year 2022 ...
+2026-03-11 19:16:41 - adaptive_training - INFO - _train_model:241 -     Acc=0.5628 | P=0.4157 | R=0.5295 | F1=0.4657 | AUC=0.5786
+2026-03-11 19:16:41 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2022_model.pkl
+2026-03-11 19:16:41 - adaptive_training - INFO - _train_model:211 -   Year 2023 ...
+2026-03-11 19:16:42 - adaptive_training - INFO - _train_model:241 -     Acc=0.6157 | P=0.4494 | R=0.3514 | F1=0.3944 | AUC=0.5962
+2026-03-11 19:16:42 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2023_model.pkl
+2026-03-11 19:16:42 - adaptive_training - INFO - _train_model:211 -   Year 2024 ...
+2026-03-11 19:16:43 - adaptive_training - INFO - _train_model:241 -     Acc=0.5964 | P=0.4557 | R=0.3584 | F1=0.4013 | AUC=0.5912
+2026-03-11 19:16:43 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2024_model.pkl
+2026-03-11 19:16:43 - adaptive_training - INFO - run:301 - 
+  ✅ M4 overall F1: 0.5572
+2026-03-11 19:16:43 - adaptive_training - INFO - _train_model:200 - ============================================================
+2026-03-11 19:16:43 - adaptive_training - INFO - _train_model:201 - Training M5: Random Forest (Adaptive)
+2026-03-11 19:16:43 - adaptive_training - INFO - _train_model:202 - ============================================================
+2026-03-11 19:16:43 - adaptive_training - INFO - _train_model:211 -   Year 2009 ...
+2026-03-11 19:16:43 - adaptive_training - INFO - _train_model:241 -     Acc=0.6986 | P=0.7010 | R=0.6667 | F1=0.6834 | AUC=0.7658
+2026-03-11 19:16:43 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2009_model.pkl
+2026-03-11 19:16:43 - adaptive_training - INFO - _train_model:211 -   Year 2010 ...
+2026-03-11 19:16:43 - adaptive_training - INFO - _train_model:241 -     Acc=0.6524 | P=0.6083 | R=0.6822 | F1=0.6432 | AUC=0.6986
+2026-03-11 19:16:43 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2010_model.pkl
+2026-03-11 19:16:43 - adaptive_training - INFO - _train_model:211 -   Year 2011 ...
+2026-03-11 19:16:43 - adaptive_training - INFO - _train_model:241 -     Acc=0.6496 | P=0.5828 | R=0.8224 | F1=0.6822 | AUC=0.7353
+2026-03-11 19:16:43 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2011_model.pkl
+2026-03-11 19:16:43 - adaptive_training - INFO - _train_model:211 -   Year 2012 ...
+2026-03-11 19:16:43 - adaptive_training - INFO - _train_model:241 -     Acc=0.6545 | P=0.5929 | R=0.8137 | F1=0.6860 | AUC=0.7453
+2026-03-11 19:16:43 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2012_model.pkl
+2026-03-11 19:16:43 - adaptive_training - INFO - _train_model:211 -   Year 2014 ...
+2026-03-11 19:16:44 - adaptive_training - INFO - _train_model:241 -     Acc=0.7056 | P=0.7143 | R=0.7282 | F1=0.7212 | AUC=0.7833
+2026-03-11 19:16:44 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2014_model.pkl
+2026-03-11 19:16:44 - adaptive_training - INFO - _train_model:211 -   Year 2015 ...
+2026-03-11 19:16:44 - adaptive_training - INFO - _train_model:241 -     Acc=0.6806 | P=0.6633 | R=0.6989 | F1=0.6806 | AUC=0.7644
+2026-03-11 19:16:44 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2015_model.pkl
+2026-03-11 19:16:44 - adaptive_training - INFO - _train_model:211 -   Year 2021 ...
+2026-03-11 19:16:44 - adaptive_training - INFO - _train_model:241 -     Acc=0.4812 | P=0.3593 | R=0.4841 | F1=0.4125 | AUC=0.4890
+2026-03-11 19:16:44 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2021_model.pkl
+2026-03-11 19:16:44 - adaptive_training - INFO - _train_model:211 -   Year 2022 ...
+2026-03-11 19:16:45 - adaptive_training - INFO - _train_model:241 -     Acc=0.5488 | P=0.4142 | R=0.6122 | F1=0.4941 | AUC=0.5941
+2026-03-11 19:16:45 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2022_model.pkl
+2026-03-11 19:16:45 - adaptive_training - INFO - _train_model:211 -   Year 2023 ...
+2026-03-11 19:16:48 - adaptive_training - INFO - _train_model:241 -     Acc=0.5939 | P=0.4414 | R=0.5284 | F1=0.4810 | AUC=0.6234
+2026-03-11 19:16:48 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2023_model.pkl
+2026-03-11 19:16:48 - adaptive_training - INFO - _train_model:211 -   Year 2024 ...
+2026-03-11 19:16:53 - adaptive_training - INFO - _train_model:241 -     Acc=0.5927 | P=0.4684 | R=0.5888 | F1=0.5217 | AUC=0.6319
+2026-03-11 19:16:53 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2024_model.pkl
+2026-03-11 19:16:53 - adaptive_training - INFO - run:301 - 
+  ✅ M5 overall F1: 0.6006
+2026-03-11 19:16:53 - adaptive_training - INFO - _train_model:200 - ============================================================
+2026-03-11 19:16:53 - adaptive_training - INFO - _train_model:201 - Training M6: Gradient Boosting (Adaptive)
+2026-03-11 19:16:53 - adaptive_training - INFO - _train_model:202 - ============================================================
+2026-03-11 19:16:53 - adaptive_training - INFO - _train_model:211 -   Year 2009 ...
+2026-03-11 19:16:53 - adaptive_training - INFO - _train_model:241 -     Acc=0.6555 | P=0.6923 | R=0.5294 | F1=0.6000 | AUC=0.7536
+2026-03-11 19:16:53 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2009_model.pkl
+2026-03-11 19:16:53 - adaptive_training - INFO - _train_model:211 -   Year 2010 ...
+2026-03-11 19:16:54 - adaptive_training - INFO - _train_model:241 -     Acc=0.5837 | P=0.5463 | R=0.5514 | F1=0.5488 | AUC=0.6543
+2026-03-11 19:16:54 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2010_model.pkl
+2026-03-11 19:16:54 - adaptive_training - INFO - _train_model:211 -   Year 2011 ...
+2026-03-11 19:16:54 - adaptive_training - INFO - _train_model:241 -     Acc=0.6538 | P=0.5867 | R=0.8224 | F1=0.6848 | AUC=0.7152
+2026-03-11 19:16:54 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2011_model.pkl
+2026-03-11 19:16:54 - adaptive_training - INFO - _train_model:211 -   Year 2012 ...
+2026-03-11 19:16:55 - adaptive_training - INFO - _train_model:241 -     Acc=0.5955 | P=0.5419 | R=0.8235 | F1=0.6537 | AUC=0.7058
+2026-03-11 19:16:55 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2012_model.pkl
+2026-03-11 19:16:55 - adaptive_training - INFO - _train_model:211 -   Year 2014 ...
+2026-03-11 19:16:56 - adaptive_training - INFO - _train_model:241 -     Acc=0.6954 | P=0.6777 | R=0.7961 | F1=0.7321 | AUC=0.7517
+2026-03-11 19:16:56 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2014_model.pkl
+2026-03-11 19:16:56 - adaptive_training - INFO - _train_model:211 -   Year 2015 ...
+2026-03-11 19:16:57 - adaptive_training - INFO - _train_model:241 -     Acc=0.6911 | P=0.6635 | R=0.7419 | F1=0.7005 | AUC=0.7612
+2026-03-11 19:16:57 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2015_model.pkl
+2026-03-11 19:16:57 - adaptive_training - INFO - _train_model:211 -   Year 2021 ...
+2026-03-11 19:16:58 - adaptive_training - INFO - _train_model:241 -     Acc=0.5210 | P=0.3706 | R=0.3916 | F1=0.3808 | AUC=0.4907
+2026-03-11 19:16:58 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2021_model.pkl
+2026-03-11 19:16:58 - adaptive_training - INFO - _train_model:211 -   Year 2022 ...
+2026-03-11 19:17:37 - adaptive_training - INFO - _train_model:241 -     Acc=0.6228 | P=0.4576 | R=0.2589 | F1=0.3307 | AUC=0.5907
+2026-03-11 19:17:37 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2022_model.pkl
+2026-03-11 19:17:37 - adaptive_training - INFO - _train_model:211 -   Year 2023 ...
+2026-03-11 19:19:35 - adaptive_training - INFO - _train_model:241 -     Acc=0.6517 | P=0.6189 | R=0.0567 | F1=0.1038 | AUC=0.6171
+2026-03-11 19:19:35 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2023_model.pkl
+2026-03-11 19:19:35 - adaptive_training - INFO - _train_model:211 -   Year 2024 ...
+2026-03-11 19:22:42 - adaptive_training - INFO - _train_model:241 -     Acc=0.6312 | P=0.6279 | R=0.0555 | F1=0.1020 | AUC=0.6283
+2026-03-11 19:22:42 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2024_model.pkl
+2026-03-11 19:22:42 - adaptive_training - INFO - run:301 - 
+  ✅ M6 overall F1: 0.4837
+2026-03-11 19:27:34 - adaptive_training - INFO - run:275 - 🚀 ADAPTIVE TRAINING PIPELINE STARTED
+2026-03-11 19:27:34 - adaptive_training - INFO - _load_processed_data:142 - Loading processed data from /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/data/processed/features_engineered.csv
+2026-03-11 19:27:35 - adaptive_training - INFO - _load_processed_data:148 - Data loaded: 157,362 rows, 32 features
+2026-03-11 19:27:35 - adaptive_training - INFO - _load_processed_data:149 - Date range: 2007-01-02 → 2024-12-30
+2026-03-11 19:27:35 - adaptive_training - INFO - _build_windows:159 - Available years in data: [2007, 2008, 2009, 2010, 2011, 2012, 2014, 2015, 2021, 2022, 2023, 2024]
+2026-03-11 19:27:35 - adaptive_training - WARNING - _build_windows:173 - Skipping 2008: train=189, test=205 (too small)
+2026-03-11 19:27:35 - adaptive_training - INFO - _build_windows:184 -   Window → test 2009: train 394 rows | test 209 rows
+2026-03-11 19:27:35 - adaptive_training - INFO - _build_windows:184 -   Window → test 2010: train 603 rows | test 233 rows
+2026-03-11 19:27:35 - adaptive_training - INFO - _build_windows:184 -   Window → test 2011: train 836 rows | test 234 rows
+2026-03-11 19:27:35 - adaptive_training - INFO - _build_windows:184 -   Window → test 2012: train 1,070 rows | test 220 rows
+2026-03-11 19:27:35 - adaptive_training - INFO - _build_windows:184 -   Window → test 2014: train 1,290 rows | test 197 rows
+2026-03-11 19:27:35 - adaptive_training - INFO - _build_windows:184 -   Window → test 2015: train 1,487 rows | test 191 rows
+2026-03-11 19:27:35 - adaptive_training - INFO - _build_windows:184 -   Window → test 2021: train 1,678 rows | test 39,548 rows
+2026-03-11 19:27:35 - adaptive_training - INFO - _build_windows:184 -   Window → test 2022: train 41,226 rows | test 36,962 rows
+2026-03-11 19:27:35 - adaptive_training - INFO - _build_windows:184 -   Window → test 2023: train 78,188 rows | test 38,717 rows
+2026-03-11 19:27:35 - adaptive_training - INFO - _build_windows:184 -   Window → test 2024: train 116,905 rows | test 40,457 rows
+2026-03-11 19:27:35 - adaptive_training - INFO - _train_model:200 - ============================================================
+2026-03-11 19:27:35 - adaptive_training - INFO - _train_model:201 - Training M4: Logistic Regression (Adaptive)
+2026-03-11 19:27:35 - adaptive_training - INFO - _train_model:202 - ============================================================
+2026-03-11 19:27:35 - adaptive_training - INFO - _train_model:211 -   Year 2009 ...
+2026-03-11 19:27:36 - adaptive_training - INFO - _train_model:241 -     Acc=0.5311 | P=0.5103 | R=0.9706 | F1=0.6689 | AUC=0.7201
+2026-03-11 19:27:36 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2009_model.pkl
+2026-03-11 19:27:36 - adaptive_training - INFO - _train_model:211 -   Year 2010 ...
+2026-03-11 19:27:37 - adaptive_training - INFO - _train_model:241 -     Acc=0.6052 | P=0.6471 | R=0.3084 | F1=0.4177 | AUC=0.6164
+2026-03-11 19:27:37 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2010_model.pkl
+2026-03-11 19:27:37 - adaptive_training - INFO - _train_model:211 -   Year 2011 ...
+2026-03-11 19:27:37 - adaptive_training - INFO - _train_model:241 -     Acc=0.6068 | P=0.5429 | R=0.8879 | F1=0.6738 | AUC=0.7034
+2026-03-11 19:27:37 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2011_model.pkl
+2026-03-11 19:27:37 - adaptive_training - INFO - _train_model:211 -   Year 2012 ...
+2026-03-11 19:27:37 - adaptive_training - INFO - _train_model:241 -     Acc=0.6318 | P=0.5724 | R=0.8137 | F1=0.6721 | AUC=0.7414
+2026-03-11 19:27:37 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2012_model.pkl
+2026-03-11 19:27:37 - adaptive_training - INFO - _train_model:211 -   Year 2014 ...
+2026-03-11 19:27:37 - adaptive_training - INFO - _train_model:241 -     Acc=0.6802 | P=0.6408 | R=0.8835 | F1=0.7429 | AUC=0.7773
+2026-03-11 19:27:37 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2014_model.pkl
+2026-03-11 19:27:37 - adaptive_training - INFO - _train_model:211 -   Year 2015 ...
+2026-03-11 19:27:37 - adaptive_training - INFO - _train_model:241 -     Acc=0.6649 | P=0.6355 | R=0.7312 | F1=0.6800 | AUC=0.7630
+2026-03-11 19:27:37 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2015_model.pkl
+2026-03-11 19:27:37 - adaptive_training - INFO - _train_model:211 -   Year 2021 ...
+2026-03-11 19:27:37 - adaptive_training - INFO - _train_model:241 -     Acc=0.4538 | P=0.3643 | R=0.6067 | F1=0.4553 | AUC=0.4831
+2026-03-11 19:27:37 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2021_model.pkl
+2026-03-11 19:27:37 - adaptive_training - INFO - _train_model:211 -   Year 2022 ...
+2026-03-11 19:27:39 - adaptive_training - INFO - _train_model:241 -     Acc=0.5628 | P=0.4157 | R=0.5295 | F1=0.4657 | AUC=0.5786
+2026-03-11 19:27:39 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2022_model.pkl
+2026-03-11 19:27:39 - adaptive_training - INFO - _train_model:211 -   Year 2023 ...
+2026-03-11 19:27:39 - adaptive_training - INFO - _train_model:241 -     Acc=0.6157 | P=0.4494 | R=0.3514 | F1=0.3944 | AUC=0.5962
+2026-03-11 19:27:39 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2023_model.pkl
+2026-03-11 19:27:39 - adaptive_training - INFO - _train_model:211 -   Year 2024 ...
+2026-03-11 19:27:40 - adaptive_training - INFO - _train_model:241 -     Acc=0.5964 | P=0.4557 | R=0.3584 | F1=0.4013 | AUC=0.5912
+2026-03-11 19:27:40 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2024_model.pkl
+2026-03-11 19:27:40 - adaptive_training - INFO - run:301 - 
+  ✅ M4 overall F1: 0.5572
+2026-03-11 19:27:40 - adaptive_training - INFO - _train_model:200 - ============================================================
+2026-03-11 19:27:40 - adaptive_training - INFO - _train_model:201 - Training M5: Random Forest (Adaptive)
+2026-03-11 19:27:40 - adaptive_training - INFO - _train_model:202 - ============================================================
+2026-03-11 19:27:40 - adaptive_training - INFO - _train_model:211 -   Year 2009 ...
+2026-03-11 19:27:40 - adaptive_training - INFO - _train_model:241 -     Acc=0.6986 | P=0.7010 | R=0.6667 | F1=0.6834 | AUC=0.7658
+2026-03-11 19:27:40 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2009_model.pkl
+2026-03-11 19:27:40 - adaptive_training - INFO - _train_model:211 -   Year 2010 ...
+2026-03-11 19:27:40 - adaptive_training - INFO - _train_model:241 -     Acc=0.6524 | P=0.6083 | R=0.6822 | F1=0.6432 | AUC=0.6986
+2026-03-11 19:27:40 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2010_model.pkl
+2026-03-11 19:27:40 - adaptive_training - INFO - _train_model:211 -   Year 2011 ...
+2026-03-11 19:27:40 - adaptive_training - INFO - _train_model:241 -     Acc=0.6496 | P=0.5828 | R=0.8224 | F1=0.6822 | AUC=0.7353
+2026-03-11 19:27:40 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2011_model.pkl
+2026-03-11 19:27:40 - adaptive_training - INFO - _train_model:211 -   Year 2012 ...
+2026-03-11 19:27:40 - adaptive_training - INFO - _train_model:241 -     Acc=0.6545 | P=0.5929 | R=0.8137 | F1=0.6860 | AUC=0.7453
+2026-03-11 19:27:40 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2012_model.pkl
+2026-03-11 19:27:40 - adaptive_training - INFO - _train_model:211 -   Year 2014 ...
+2026-03-11 19:27:41 - adaptive_training - INFO - _train_model:241 -     Acc=0.7056 | P=0.7143 | R=0.7282 | F1=0.7212 | AUC=0.7833
+2026-03-11 19:27:41 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2014_model.pkl
+2026-03-11 19:27:41 - adaptive_training - INFO - _train_model:211 -   Year 2015 ...
+2026-03-11 19:27:41 - adaptive_training - INFO - _train_model:241 -     Acc=0.6806 | P=0.6633 | R=0.6989 | F1=0.6806 | AUC=0.7644
+2026-03-11 19:27:41 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2015_model.pkl
+2026-03-11 19:27:41 - adaptive_training - INFO - _train_model:211 -   Year 2021 ...
+2026-03-11 19:27:41 - adaptive_training - INFO - _train_model:241 -     Acc=0.4812 | P=0.3593 | R=0.4841 | F1=0.4125 | AUC=0.4890
+2026-03-11 19:27:41 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2021_model.pkl
+2026-03-11 19:27:41 - adaptive_training - INFO - _train_model:211 -   Year 2022 ...
+2026-03-11 19:27:43 - adaptive_training - INFO - _train_model:241 -     Acc=0.5488 | P=0.4142 | R=0.6122 | F1=0.4941 | AUC=0.5941
+2026-03-11 19:27:43 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2022_model.pkl
+2026-03-11 19:27:43 - adaptive_training - INFO - _train_model:211 -   Year 2023 ...
+2026-03-11 19:27:46 - adaptive_training - INFO - _train_model:241 -     Acc=0.5939 | P=0.4414 | R=0.5284 | F1=0.4810 | AUC=0.6234
+2026-03-11 19:27:46 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2023_model.pkl
+2026-03-11 19:27:46 - adaptive_training - INFO - _train_model:211 -   Year 2024 ...
+2026-03-11 19:27:52 - adaptive_training - INFO - _train_model:241 -     Acc=0.5927 | P=0.4684 | R=0.5888 | F1=0.5217 | AUC=0.6319
+2026-03-11 19:27:52 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2024_model.pkl
+2026-03-11 19:27:52 - adaptive_training - INFO - run:301 - 
+  ✅ M5 overall F1: 0.6006
+2026-03-11 19:27:52 - adaptive_training - INFO - _train_model:200 - ============================================================
+2026-03-11 19:27:52 - adaptive_training - INFO - _train_model:201 - Training M6: Gradient Boosting (Adaptive)
+2026-03-11 19:27:52 - adaptive_training - INFO - _train_model:202 - ============================================================
+2026-03-11 19:27:52 - adaptive_training - INFO - _train_model:211 -   Year 2009 ...
+2026-03-11 19:27:52 - adaptive_training - INFO - _train_model:241 -     Acc=0.6555 | P=0.6923 | R=0.5294 | F1=0.6000 | AUC=0.7536
+2026-03-11 19:27:52 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2009_model.pkl
+2026-03-11 19:27:52 - adaptive_training - INFO - _train_model:211 -   Year 2010 ...
+2026-03-11 19:27:52 - adaptive_training - INFO - _train_model:241 -     Acc=0.5837 | P=0.5463 | R=0.5514 | F1=0.5488 | AUC=0.6543
+2026-03-11 19:27:52 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2010_model.pkl
+2026-03-11 19:27:52 - adaptive_training - INFO - _train_model:211 -   Year 2011 ...
+2026-03-11 19:27:53 - adaptive_training - INFO - _train_model:241 -     Acc=0.6538 | P=0.5867 | R=0.8224 | F1=0.6848 | AUC=0.7152
+2026-03-11 19:27:53 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2011_model.pkl
+2026-03-11 19:27:53 - adaptive_training - INFO - _train_model:211 -   Year 2012 ...
+2026-03-11 19:27:54 - adaptive_training - INFO - _train_model:241 -     Acc=0.5955 | P=0.5419 | R=0.8235 | F1=0.6537 | AUC=0.7058
+2026-03-11 19:27:54 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2012_model.pkl
+2026-03-11 19:27:54 - adaptive_training - INFO - _train_model:211 -   Year 2014 ...
+2026-03-11 19:27:55 - adaptive_training - INFO - _train_model:241 -     Acc=0.6954 | P=0.6777 | R=0.7961 | F1=0.7321 | AUC=0.7517
+2026-03-11 19:27:55 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2014_model.pkl
+2026-03-11 19:27:55 - adaptive_training - INFO - _train_model:211 -   Year 2015 ...
+2026-03-11 19:27:56 - adaptive_training - INFO - _train_model:241 -     Acc=0.6911 | P=0.6635 | R=0.7419 | F1=0.7005 | AUC=0.7612
+2026-03-11 19:27:56 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2015_model.pkl
+2026-03-11 19:27:56 - adaptive_training - INFO - _train_model:211 -   Year 2021 ...
+2026-03-11 19:27:57 - adaptive_training - INFO - _train_model:241 -     Acc=0.5210 | P=0.3706 | R=0.3916 | F1=0.3808 | AUC=0.4907
+2026-03-11 19:27:57 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2021_model.pkl
+2026-03-11 19:27:57 - adaptive_training - INFO - _train_model:211 -   Year 2022 ...
+2026-03-11 19:28:35 - adaptive_training - INFO - _train_model:241 -     Acc=0.6228 | P=0.4576 | R=0.2589 | F1=0.3307 | AUC=0.5907
+2026-03-11 19:28:35 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2022_model.pkl
+2026-03-11 19:28:35 - adaptive_training - INFO - _train_model:211 -   Year 2023 ...
+2026-03-11 19:30:03 - adaptive_training - INFO - _train_model:241 -     Acc=0.6517 | P=0.6189 | R=0.0567 | F1=0.1038 | AUC=0.6171
+2026-03-11 19:30:04 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2023_model.pkl
+2026-03-11 19:30:04 - adaptive_training - INFO - _train_model:211 -   Year 2024 ...
+2026-03-11 19:32:56 - adaptive_training - INFO - _train_model:241 -     Acc=0.6312 | P=0.6279 | R=0.0555 | F1=0.1020 | AUC=0.6283
+2026-03-11 19:32:56 - adaptive_training - INFO - _train_model:255 -     Saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2024_model.pkl
+2026-03-11 19:32:56 - adaptive_training - INFO - run:301 - 
+  ✅ M6 overall F1: 0.4837
+2026-03-11 19:32:56 - adaptive_training - INFO - run:310 - 
+📄 Adaptive results saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/adaptive_results.json
+2026-03-11 19:32:56 - adaptive_training - INFO - _update_comparison:359 - ✅ model_comparison.json updated with adaptive results
+2026-03-11 19:32:56 - adaptive_training - INFO - _print_summary:362 - 
+======================================================================
+2026-03-11 19:32:56 - adaptive_training - INFO - _print_summary:363 -   ADAPTIVE TRAINING SUMMARY
+2026-03-11 19:32:56 - adaptive_training - INFO - _print_summary:364 - ======================================================================
+2026-03-11 19:32:56 - adaptive_training - INFO - _print_summary:365 -   Model                                  Acc   Prec    Rec     F1    AUC
+2026-03-11 19:32:56 - adaptive_training - INFO - _print_summary:366 -   --------------------------------------------------------------------
+2026-03-11 19:32:56 - adaptive_training - INFO - _print_summary:369 -   Logistic Regression (Adaptive)      0.5949 0.5234 0.6441 0.5572 0.6571
+2026-03-11 19:32:56 - adaptive_training - INFO - _print_summary:369 -   Random Forest (Adaptive)            0.6258 0.5546 0.6626 0.6006 0.6831
+2026-03-11 19:32:56 - adaptive_training - INFO - _print_summary:369 -   Gradient Boosting (Adaptive)        0.6302 0.5783 0.5027 0.4837 0.6669
+2026-03-11 19:32:56 - adaptive_training - INFO - _print_summary:377 - ======================================================================
+2026-03-11 19:32:56 - adaptive_training - INFO - run:319 - 
+✅ ADAPTIVE TRAINING COMPLETE  (took 0:05:21.201561)
+2026-03-11 19:57:09 - adaptive_training - INFO - run:538 - 🚀 ADAPTIVE TRAINING PIPELINE STARTED
+2026-03-11 19:57:09 - adaptive_training - INFO - _load_processed_data:403 - Loading processed data …
+2026-03-11 19:57:10 - adaptive_training - INFO - _load_processed_data:407 - Data: 157,362 rows | 32 features | 2007-01-02 → 2024-12-30
+2026-03-11 19:57:10 - adaptive_training - INFO - _build_windows:413 - Available years in data: [2007, 2008, 2009, 2010, 2011, 2012, 2014, 2015, 2021, 2022, 2023, 2024]
+2026-03-11 19:57:10 - adaptive_training - WARNING - _build_windows:421 - Skipping 2008: train=189, test=205
+2026-03-11 19:57:10 - adaptive_training - INFO - _build_windows:427 -   Window → test 2009: train 394 | test 209
+2026-03-11 19:57:10 - adaptive_training - INFO - _build_windows:427 -   Window → test 2010: train 603 | test 233
+2026-03-11 19:57:10 - adaptive_training - INFO - _build_windows:427 -   Window → test 2011: train 836 | test 234
+2026-03-11 19:57:10 - adaptive_training - INFO - _build_windows:427 -   Window → test 2012: train 1,070 | test 220
+2026-03-11 19:57:10 - adaptive_training - INFO - _build_windows:427 -   Window → test 2014: train 1,290 | test 197
+2026-03-11 19:57:10 - adaptive_training - INFO - _build_windows:427 -   Window → test 2015: train 1,487 | test 191
+2026-03-11 19:57:10 - adaptive_training - INFO - _build_windows:427 -   Window → test 2021: train 1,678 | test 39,548
+2026-03-11 19:57:10 - adaptive_training - INFO - _build_windows:427 -   Window → test 2022: train 41,226 | test 36,962
+2026-03-11 19:57:10 - adaptive_training - INFO - _build_windows:427 -   Window → test 2023: train 78,188 | test 38,717
+2026-03-11 19:57:10 - adaptive_training - INFO - _build_windows:427 -   Window → test 2024: train 116,905 | test 40,457
+2026-03-11 19:57:10 - adaptive_training - INFO - _train_model:432 - ============================================================
+2026-03-11 19:57:10 - adaptive_training - INFO - _train_model:433 - Training M4: Logistic Regression (Adaptive)
+2026-03-11 19:57:10 - adaptive_training - INFO - _train_model:434 - ============================================================
+2026-03-11 19:57:10 - adaptive_training - INFO - _train_model:447 -   Year 2009 …
+2026-03-11 19:57:12 - adaptive_training - INFO - _train_model:472 -     Acc=0.5311 | P=0.5103 | R=0.9706 | F1=0.6689 | AUC=0.7201
+2026-03-11 19:57:12 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2009_model.pkl
+2026-03-11 19:57:12 - adaptive_training - INFO - _train_model:447 -   Year 2010 …
+2026-03-11 19:57:12 - adaptive_training - INFO - _train_model:472 -     Acc=0.6052 | P=0.6471 | R=0.3084 | F1=0.4177 | AUC=0.6164
+2026-03-11 19:57:12 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2010_model.pkl
+2026-03-11 19:57:12 - adaptive_training - INFO - _train_model:447 -   Year 2011 …
+2026-03-11 19:57:12 - adaptive_training - INFO - _train_model:472 -     Acc=0.6068 | P=0.5429 | R=0.8879 | F1=0.6738 | AUC=0.7034
+2026-03-11 19:57:12 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2011_model.pkl
+2026-03-11 19:57:12 - adaptive_training - INFO - _train_model:447 -   Year 2012 …
+2026-03-11 19:57:12 - adaptive_training - INFO - _train_model:472 -     Acc=0.6318 | P=0.5724 | R=0.8137 | F1=0.6721 | AUC=0.7414
+2026-03-11 19:57:12 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2012_model.pkl
+2026-03-11 19:57:12 - adaptive_training - INFO - _train_model:447 -   Year 2014 …
+2026-03-11 19:57:13 - adaptive_training - INFO - _train_model:472 -     Acc=0.6802 | P=0.6408 | R=0.8835 | F1=0.7429 | AUC=0.7773
+2026-03-11 19:57:13 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2014_model.pkl
+2026-03-11 19:57:13 - adaptive_training - INFO - _train_model:447 -   Year 2015 …
+2026-03-11 19:57:13 - adaptive_training - INFO - _train_model:472 -     Acc=0.6649 | P=0.6355 | R=0.7312 | F1=0.6800 | AUC=0.7630
+2026-03-11 19:57:13 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2015_model.pkl
+2026-03-11 19:57:13 - adaptive_training - INFO - _train_model:447 -   Year 2021 …
+2026-03-11 19:57:13 - adaptive_training - INFO - _train_model:472 -     Acc=0.4538 | P=0.3643 | R=0.6067 | F1=0.4553 | AUC=0.4831
+2026-03-11 19:57:13 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2021_model.pkl
+2026-03-11 19:57:13 - adaptive_training - INFO - _train_model:447 -   Year 2022 …
+2026-03-11 19:57:13 - adaptive_training - INFO - _train_model:472 -     Acc=0.5628 | P=0.4157 | R=0.5295 | F1=0.4657 | AUC=0.5786
+2026-03-11 19:57:13 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2022_model.pkl
+2026-03-11 19:57:13 - adaptive_training - INFO - _train_model:447 -   Year 2023 …
+2026-03-11 19:57:14 - adaptive_training - INFO - _train_model:472 -     Acc=0.6157 | P=0.4494 | R=0.3514 | F1=0.3944 | AUC=0.5962
+2026-03-11 19:57:14 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2023_model.pkl
+2026-03-11 19:57:14 - adaptive_training - INFO - _train_model:447 -   Year 2024 …
+2026-03-11 19:57:15 - adaptive_training - INFO - _train_model:472 -     Acc=0.5964 | P=0.4557 | R=0.3584 | F1=0.4013 | AUC=0.5912
+2026-03-11 19:57:15 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2024_model.pkl
+2026-03-11 19:57:15 - adaptive_training - INFO - _train_model:489 -   Generating charts for M4 …
+2026-03-11 19:57:15 - adaptive_training - INFO - confusion_matrix_chart:137 -     Saved confusion_matrix → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m4/confusion_matrix.png
+2026-03-11 19:57:15 - adaptive_training - INFO - roc_curve_chart:157 -     Saved roc_curve → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m4/roc_curve.png
+2026-03-11 19:57:15 - adaptive_training - INFO - prediction_distribution_chart:184 -     Saved prediction_distribution → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m4/prediction_distribution.png
+2026-03-11 19:57:15 - adaptive_training - INFO - actual_vs_predicted_chart:202 -     Saved actual_vs_predicted → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m4/actual_vs_predicted.png
+2026-03-11 19:57:15 - adaptive_training - INFO - accuracy_per_year_chart:235 -     Saved accuracy_per_year → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m4/accuracy_per_year.png
+2026-03-11 19:57:16 - adaptive_training - INFO - f1_trend_chart:261 -     Saved f1_trend → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m4/f1_trend.png
+2026-03-11 19:57:16 - adaptive_training - INFO - loss_curve_chart:283 -     Saved loss_curve → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m4/loss_curve.png
+2026-03-11 19:57:16 - adaptive_training - INFO - run:577 - 
+  ✅ M4 overall F1: 0.5572
+2026-03-11 19:57:16 - adaptive_training - INFO - _train_model:432 - ============================================================
+2026-03-11 19:57:16 - adaptive_training - INFO - _train_model:433 - Training M5: Random Forest (Adaptive)
+2026-03-11 19:57:16 - adaptive_training - INFO - _train_model:434 - ============================================================
+2026-03-11 19:57:16 - adaptive_training - INFO - _train_model:447 -   Year 2009 …
+2026-03-11 19:57:16 - adaptive_training - INFO - _train_model:472 -     Acc=0.6986 | P=0.7010 | R=0.6667 | F1=0.6834 | AUC=0.7658
+2026-03-11 19:57:16 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2009_model.pkl
+2026-03-11 19:57:16 - adaptive_training - INFO - _train_model:447 -   Year 2010 …
+2026-03-11 19:57:16 - adaptive_training - INFO - _train_model:472 -     Acc=0.6524 | P=0.6083 | R=0.6822 | F1=0.6432 | AUC=0.6986
+2026-03-11 19:57:16 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2010_model.pkl
+2026-03-11 19:57:16 - adaptive_training - INFO - _train_model:447 -   Year 2011 …
+2026-03-11 19:57:16 - adaptive_training - INFO - _train_model:472 -     Acc=0.6496 | P=0.5828 | R=0.8224 | F1=0.6822 | AUC=0.7353
+2026-03-11 19:57:16 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2011_model.pkl
+2026-03-11 19:57:16 - adaptive_training - INFO - _train_model:447 -   Year 2012 …
+2026-03-11 19:57:16 - adaptive_training - INFO - _train_model:472 -     Acc=0.6545 | P=0.5929 | R=0.8137 | F1=0.6860 | AUC=0.7453
+2026-03-11 19:57:16 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2012_model.pkl
+2026-03-11 19:57:16 - adaptive_training - INFO - _train_model:447 -   Year 2014 …
+2026-03-11 19:57:16 - adaptive_training - INFO - _train_model:472 -     Acc=0.7056 | P=0.7143 | R=0.7282 | F1=0.7212 | AUC=0.7833
+2026-03-11 19:57:16 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2014_model.pkl
+2026-03-11 19:57:16 - adaptive_training - INFO - _train_model:447 -   Year 2015 …
+2026-03-11 19:57:16 - adaptive_training - INFO - _train_model:472 -     Acc=0.6806 | P=0.6633 | R=0.6989 | F1=0.6806 | AUC=0.7644
+2026-03-11 19:57:16 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2015_model.pkl
+2026-03-11 19:57:16 - adaptive_training - INFO - _train_model:447 -   Year 2021 …
+2026-03-11 19:57:16 - adaptive_training - INFO - _train_model:472 -     Acc=0.4812 | P=0.3593 | R=0.4841 | F1=0.4125 | AUC=0.4890
+2026-03-11 19:57:16 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2021_model.pkl
+2026-03-11 19:57:16 - adaptive_training - INFO - _train_model:447 -   Year 2022 …
+2026-03-11 19:57:18 - adaptive_training - INFO - _train_model:472 -     Acc=0.5488 | P=0.4142 | R=0.6122 | F1=0.4941 | AUC=0.5941
+2026-03-11 19:57:19 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2022_model.pkl
+2026-03-11 19:57:19 - adaptive_training - INFO - _train_model:447 -   Year 2023 …
+2026-03-11 19:57:22 - adaptive_training - INFO - _train_model:472 -     Acc=0.5939 | P=0.4414 | R=0.5284 | F1=0.4810 | AUC=0.6234
+2026-03-11 19:57:22 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2023_model.pkl
+2026-03-11 19:57:22 - adaptive_training - INFO - _train_model:447 -   Year 2024 …
+2026-03-11 19:57:27 - adaptive_training - INFO - _train_model:472 -     Acc=0.5927 | P=0.4684 | R=0.5888 | F1=0.5217 | AUC=0.6319
+2026-03-11 19:57:27 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2024_model.pkl
+2026-03-11 19:57:27 - adaptive_training - INFO - _train_model:489 -   Generating charts for M5 …
+2026-03-11 19:57:27 - adaptive_training - INFO - confusion_matrix_chart:137 -     Saved confusion_matrix → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m5/confusion_matrix.png
+2026-03-11 19:57:27 - adaptive_training - INFO - roc_curve_chart:157 -     Saved roc_curve → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m5/roc_curve.png
+2026-03-11 19:57:28 - adaptive_training - INFO - prediction_distribution_chart:184 -     Saved prediction_distribution → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m5/prediction_distribution.png
+2026-03-11 19:57:28 - adaptive_training - INFO - actual_vs_predicted_chart:202 -     Saved actual_vs_predicted → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m5/actual_vs_predicted.png
+2026-03-11 19:57:28 - adaptive_training - INFO - accuracy_per_year_chart:235 -     Saved accuracy_per_year → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m5/accuracy_per_year.png
+2026-03-11 19:57:28 - adaptive_training - INFO - f1_trend_chart:261 -     Saved f1_trend → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m5/f1_trend.png
+2026-03-11 19:57:28 - adaptive_training - INFO - loss_curve_chart:283 -     Saved loss_curve → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m5/loss_curve.png
+2026-03-11 19:57:28 - adaptive_training - INFO - run:577 - 
+  ✅ M5 overall F1: 0.6006
+2026-03-11 19:57:28 - adaptive_training - INFO - _train_model:432 - ============================================================
+2026-03-11 19:57:28 - adaptive_training - INFO - _train_model:433 - Training M6: Gradient Boosting (Adaptive)
+2026-03-11 19:57:28 - adaptive_training - INFO - _train_model:434 - ============================================================
+2026-03-11 19:57:28 - adaptive_training - INFO - _train_model:447 -   Year 2009 …
+2026-03-11 19:57:28 - adaptive_training - INFO - _train_model:472 -     Acc=0.6555 | P=0.6923 | R=0.5294 | F1=0.6000 | AUC=0.7536
+2026-03-11 19:57:28 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2009_model.pkl
+2026-03-11 19:57:28 - adaptive_training - INFO - _train_model:447 -   Year 2010 …
+2026-03-11 19:57:29 - adaptive_training - INFO - _train_model:472 -     Acc=0.5837 | P=0.5463 | R=0.5514 | F1=0.5488 | AUC=0.6543
+2026-03-11 19:57:29 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2010_model.pkl
+2026-03-11 19:57:29 - adaptive_training - INFO - _train_model:447 -   Year 2011 …
+2026-03-11 19:57:29 - adaptive_training - INFO - _train_model:472 -     Acc=0.6538 | P=0.5867 | R=0.8224 | F1=0.6848 | AUC=0.7152
+2026-03-11 19:57:29 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2011_model.pkl
+2026-03-11 19:57:29 - adaptive_training - INFO - _train_model:447 -   Year 2012 …
+2026-03-11 19:57:30 - adaptive_training - INFO - _train_model:472 -     Acc=0.5955 | P=0.5419 | R=0.8235 | F1=0.6537 | AUC=0.7058
+2026-03-11 19:57:30 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2012_model.pkl
+2026-03-11 19:57:30 - adaptive_training - INFO - _train_model:447 -   Year 2014 …
+2026-03-11 19:57:31 - adaptive_training - INFO - _train_model:472 -     Acc=0.6954 | P=0.6777 | R=0.7961 | F1=0.7321 | AUC=0.7517
+2026-03-11 19:57:31 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2014_model.pkl
+2026-03-11 19:57:31 - adaptive_training - INFO - _train_model:447 -   Year 2015 …
+2026-03-11 19:57:32 - adaptive_training - INFO - _train_model:472 -     Acc=0.6911 | P=0.6635 | R=0.7419 | F1=0.7005 | AUC=0.7612
+2026-03-11 19:57:32 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2015_model.pkl
+2026-03-11 19:57:32 - adaptive_training - INFO - _train_model:447 -   Year 2021 …
+2026-03-11 19:57:33 - adaptive_training - INFO - _train_model:472 -     Acc=0.5210 | P=0.3706 | R=0.3916 | F1=0.3808 | AUC=0.4907
+2026-03-11 19:57:33 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2021_model.pkl
+2026-03-11 19:57:33 - adaptive_training - INFO - _train_model:447 -   Year 2022 …
+2026-03-11 19:58:11 - adaptive_training - INFO - _train_model:472 -     Acc=0.6228 | P=0.4576 | R=0.2589 | F1=0.3307 | AUC=0.5907
+2026-03-11 19:58:11 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2022_model.pkl
+2026-03-11 19:58:11 - adaptive_training - INFO - _train_model:447 -   Year 2023 …
+2026-03-11 19:59:26 - adaptive_training - INFO - _train_model:472 -     Acc=0.6517 | P=0.6189 | R=0.0567 | F1=0.1038 | AUC=0.6171
+2026-03-11 19:59:26 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2023_model.pkl
+2026-03-11 19:59:26 - adaptive_training - INFO - _train_model:447 -   Year 2024 …
+2026-03-11 20:01:18 - adaptive_training - INFO - _train_model:472 -     Acc=0.6312 | P=0.6279 | R=0.0555 | F1=0.1020 | AUC=0.6283
+2026-03-11 20:01:18 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2024_model.pkl
+2026-03-11 20:01:18 - adaptive_training - INFO - _train_model:489 -   Generating charts for M6 …
+2026-03-11 20:01:18 - adaptive_training - INFO - confusion_matrix_chart:137 -     Saved confusion_matrix → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m6/confusion_matrix.png
+2026-03-11 20:01:18 - adaptive_training - INFO - roc_curve_chart:157 -     Saved roc_curve → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m6/roc_curve.png
+2026-03-11 20:01:18 - adaptive_training - INFO - prediction_distribution_chart:184 -     Saved prediction_distribution → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m6/prediction_distribution.png
+2026-03-11 20:01:18 - adaptive_training - INFO - actual_vs_predicted_chart:202 -     Saved actual_vs_predicted → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m6/actual_vs_predicted.png
+2026-03-11 20:01:18 - adaptive_training - INFO - accuracy_per_year_chart:235 -     Saved accuracy_per_year → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m6/accuracy_per_year.png
+2026-03-11 20:01:18 - adaptive_training - INFO - f1_trend_chart:261 -     Saved f1_trend → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m6/f1_trend.png
+2026-03-11 20:01:18 - adaptive_training - INFO - loss_curve_chart:283 -     Saved loss_curve → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m6/loss_curve.png
+2026-03-11 20:01:18 - adaptive_training - INFO - run:577 - 
+  ✅ M6 overall F1: 0.4837
+2026-03-11 20:01:18 - adaptive_training - INFO - run:580 - 
+  Generating combined charts …
+2026-03-11 20:01:19 - adaptive_training - INFO - adaptive_comparison_chart:317 -   Saved adaptive_comparison → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive_comparison.png
+2026-03-11 20:01:19 - adaptive_training - INFO - static_vs_adaptive_chart:377 -   Saved static_vs_adaptive → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/static_vs_adaptive.png
+2026-03-11 20:01:19 - adaptive_training - INFO - run:594 - 
+📄 Results saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/adaptive_results.json
+2026-03-11 20:01:19 - adaptive_training - INFO - _update_comparison:630 - ✅ model_comparison.json updated
+2026-03-11 20:01:19 - adaptive_training - INFO - _print_summary:633 - 
+========================================================================
+2026-03-11 20:01:19 - adaptive_training - INFO - _print_summary:634 -   ADAPTIVE TRAINING SUMMARY
+2026-03-11 20:01:19 - adaptive_training - INFO - _print_summary:635 - ========================================================================
+2026-03-11 20:01:19 - adaptive_training - INFO - _print_summary:636 -   Model                                     Acc   Prec    Rec     F1    AUC
+2026-03-11 20:01:19 - adaptive_training - INFO - _print_summary:638 -   ----------------------------------------------------------------------
+2026-03-11 20:01:19 - adaptive_training - INFO - _print_summary:641 -   Logistic Regression (Adaptive)         0.5949 0.5234 0.6441 0.5572 0.6571
+2026-03-11 20:01:19 - adaptive_training - INFO - _print_summary:641 -   Random Forest (Adaptive)               0.6258 0.5546 0.6626 0.6006 0.6831
+2026-03-11 20:01:19 - adaptive_training - INFO - _print_summary:641 -   Gradient Boosting (Adaptive)           0.6302 0.5783 0.5027 0.4837 0.6669
+2026-03-11 20:01:19 - adaptive_training - INFO - _print_summary:649 - ========================================================================
+2026-03-11 20:01:19 - adaptive_training - INFO - run:598 - 
+✅ DONE  (took 0:04:09.243351)
+2026-03-11 20:01:19 - adaptive_training - INFO - run:599 - 📁 Charts in: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive
+2026-03-22 16:04:24 - adaptive_training - INFO - run:538 - 🚀 ADAPTIVE TRAINING PIPELINE STARTED
+2026-03-22 16:04:24 - adaptive_training - INFO - _load_processed_data:403 - Loading processed data …
+2026-03-22 16:04:24 - adaptive_training - INFO - _load_processed_data:407 - Data: 157,362 rows | 32 features | 2007-01-02 → 2024-12-30
+2026-03-22 16:04:24 - adaptive_training - INFO - _build_windows:413 - Available years in data: [2007, 2008, 2009, 2010, 2011, 2012, 2014, 2015, 2021, 2022, 2023, 2024]
+2026-03-22 16:04:24 - adaptive_training - WARNING - _build_windows:421 - Skipping 2008: train=189, test=205
+2026-03-22 16:04:24 - adaptive_training - INFO - _build_windows:427 -   Window → test 2009: train 394 | test 209
+2026-03-22 16:04:24 - adaptive_training - INFO - _build_windows:427 -   Window → test 2010: train 603 | test 233
+2026-03-22 16:04:24 - adaptive_training - INFO - _build_windows:427 -   Window → test 2011: train 836 | test 234
+2026-03-22 16:04:24 - adaptive_training - INFO - _build_windows:427 -   Window → test 2012: train 1,070 | test 220
+2026-03-22 16:04:24 - adaptive_training - INFO - _build_windows:427 -   Window → test 2014: train 1,290 | test 197
+2026-03-22 16:04:24 - adaptive_training - INFO - _build_windows:427 -   Window → test 2015: train 1,487 | test 191
+2026-03-22 16:04:24 - adaptive_training - INFO - _build_windows:427 -   Window → test 2021: train 1,678 | test 39,548
+2026-03-22 16:04:25 - adaptive_training - INFO - _build_windows:427 -   Window → test 2022: train 41,226 | test 36,962
+2026-03-22 16:04:25 - adaptive_training - INFO - _build_windows:427 -   Window → test 2023: train 78,188 | test 38,717
+2026-03-22 16:04:25 - adaptive_training - INFO - _build_windows:427 -   Window → test 2024: train 116,905 | test 40,457
+2026-03-22 16:04:25 - adaptive_training - INFO - _train_model:432 - ============================================================
+2026-03-22 16:04:25 - adaptive_training - INFO - _train_model:433 - Training M4: Logistic Regression (Adaptive)
+2026-03-22 16:04:25 - adaptive_training - INFO - _train_model:434 - ============================================================
+2026-03-22 16:04:25 - adaptive_training - INFO - _train_model:447 -   Year 2009 …
+2026-03-22 16:04:26 - adaptive_training - INFO - _train_model:472 -     Acc=0.5311 | P=0.5103 | R=0.9706 | F1=0.6689 | AUC=0.7201
+2026-03-22 16:04:26 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2009_model.pkl
+2026-03-22 16:04:26 - adaptive_training - INFO - _train_model:447 -   Year 2010 …
+2026-03-22 16:04:27 - adaptive_training - INFO - _train_model:472 -     Acc=0.6052 | P=0.6471 | R=0.3084 | F1=0.4177 | AUC=0.6164
+2026-03-22 16:04:27 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2010_model.pkl
+2026-03-22 16:04:27 - adaptive_training - INFO - _train_model:447 -   Year 2011 …
+2026-03-22 16:04:27 - adaptive_training - INFO - _train_model:472 -     Acc=0.6068 | P=0.5429 | R=0.8879 | F1=0.6738 | AUC=0.7034
+2026-03-22 16:04:27 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2011_model.pkl
+2026-03-22 16:04:27 - adaptive_training - INFO - _train_model:447 -   Year 2012 …
+2026-03-22 16:04:27 - adaptive_training - INFO - _train_model:472 -     Acc=0.6318 | P=0.5724 | R=0.8137 | F1=0.6721 | AUC=0.7414
+2026-03-22 16:04:27 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2012_model.pkl
+2026-03-22 16:04:27 - adaptive_training - INFO - _train_model:447 -   Year 2014 …
+2026-03-22 16:04:27 - adaptive_training - INFO - _train_model:472 -     Acc=0.6802 | P=0.6408 | R=0.8835 | F1=0.7429 | AUC=0.7773
+2026-03-22 16:04:27 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2014_model.pkl
+2026-03-22 16:04:27 - adaptive_training - INFO - _train_model:447 -   Year 2015 …
+2026-03-22 16:04:27 - adaptive_training - INFO - _train_model:472 -     Acc=0.6649 | P=0.6355 | R=0.7312 | F1=0.6800 | AUC=0.7630
+2026-03-22 16:04:27 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2015_model.pkl
+2026-03-22 16:04:27 - adaptive_training - INFO - _train_model:447 -   Year 2021 …
+2026-03-22 16:04:27 - adaptive_training - INFO - _train_model:472 -     Acc=0.4538 | P=0.3643 | R=0.6067 | F1=0.4553 | AUC=0.4831
+2026-03-22 16:04:27 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2021_model.pkl
+2026-03-22 16:04:27 - adaptive_training - INFO - _train_model:447 -   Year 2022 …
+2026-03-22 16:04:29 - adaptive_training - INFO - _train_model:472 -     Acc=0.5628 | P=0.4157 | R=0.5295 | F1=0.4657 | AUC=0.5786
+2026-03-22 16:04:29 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2022_model.pkl
+2026-03-22 16:04:29 - adaptive_training - INFO - _train_model:447 -   Year 2023 …
+2026-03-22 16:04:29 - adaptive_training - INFO - _train_model:472 -     Acc=0.6157 | P=0.4494 | R=0.3514 | F1=0.3944 | AUC=0.5962
+2026-03-22 16:04:29 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2023_model.pkl
+2026-03-22 16:04:29 - adaptive_training - INFO - _train_model:447 -   Year 2024 …
+2026-03-22 16:04:30 - adaptive_training - INFO - _train_model:472 -     Acc=0.5964 | P=0.4557 | R=0.3584 | F1=0.4013 | AUC=0.5912
+2026-03-22 16:04:30 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2024_model.pkl
+2026-03-22 16:04:30 - adaptive_training - INFO - _train_model:489 -   Generating charts for M4 …
+2026-03-22 16:04:30 - adaptive_training - INFO - confusion_matrix_chart:137 -     Saved confusion_matrix → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m4/confusion_matrix.png
+2026-03-22 16:04:30 - adaptive_training - INFO - roc_curve_chart:157 -     Saved roc_curve → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m4/roc_curve.png
+2026-03-22 16:04:30 - adaptive_training - INFO - prediction_distribution_chart:184 -     Saved prediction_distribution → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m4/prediction_distribution.png
+2026-03-22 16:04:30 - adaptive_training - INFO - actual_vs_predicted_chart:202 -     Saved actual_vs_predicted → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m4/actual_vs_predicted.png
+2026-03-22 16:04:30 - adaptive_training - INFO - accuracy_per_year_chart:235 -     Saved accuracy_per_year → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m4/accuracy_per_year.png
+2026-03-22 16:04:30 - adaptive_training - INFO - f1_trend_chart:261 -     Saved f1_trend → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m4/f1_trend.png
+2026-03-22 16:04:30 - adaptive_training - INFO - loss_curve_chart:283 -     Saved loss_curve → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m4/loss_curve.png
+2026-03-22 16:04:30 - adaptive_training - INFO - run:577 - 
+  ✅ M4 overall F1: 0.5572
+2026-03-22 16:04:30 - adaptive_training - INFO - _train_model:432 - ============================================================
+2026-03-22 16:04:30 - adaptive_training - INFO - _train_model:433 - Training M5: Random Forest (Adaptive)
+2026-03-22 16:04:30 - adaptive_training - INFO - _train_model:434 - ============================================================
+2026-03-22 16:04:30 - adaptive_training - INFO - _train_model:447 -   Year 2009 …
+2026-03-22 16:04:31 - adaptive_training - INFO - _train_model:472 -     Acc=0.6986 | P=0.7010 | R=0.6667 | F1=0.6834 | AUC=0.7658
+2026-03-22 16:04:31 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2009_model.pkl
+2026-03-22 16:04:31 - adaptive_training - INFO - _train_model:447 -   Year 2010 …
+2026-03-22 16:04:31 - adaptive_training - INFO - _train_model:472 -     Acc=0.6524 | P=0.6083 | R=0.6822 | F1=0.6432 | AUC=0.6986
+2026-03-22 16:04:31 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2010_model.pkl
+2026-03-22 16:04:31 - adaptive_training - INFO - _train_model:447 -   Year 2011 …
+2026-03-22 16:04:31 - adaptive_training - INFO - _train_model:472 -     Acc=0.6496 | P=0.5828 | R=0.8224 | F1=0.6822 | AUC=0.7353
+2026-03-22 16:04:31 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2011_model.pkl
+2026-03-22 16:04:31 - adaptive_training - INFO - _train_model:447 -   Year 2012 …
+2026-03-22 16:04:31 - adaptive_training - INFO - _train_model:472 -     Acc=0.6545 | P=0.5929 | R=0.8137 | F1=0.6860 | AUC=0.7453
+2026-03-22 16:04:31 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2012_model.pkl
+2026-03-22 16:04:31 - adaptive_training - INFO - _train_model:447 -   Year 2014 …
+2026-03-22 16:04:31 - adaptive_training - INFO - _train_model:472 -     Acc=0.7056 | P=0.7143 | R=0.7282 | F1=0.7212 | AUC=0.7833
+2026-03-22 16:04:31 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2014_model.pkl
+2026-03-22 16:04:31 - adaptive_training - INFO - _train_model:447 -   Year 2015 …
+2026-03-22 16:04:31 - adaptive_training - INFO - _train_model:472 -     Acc=0.6806 | P=0.6633 | R=0.6989 | F1=0.6806 | AUC=0.7644
+2026-03-22 16:04:31 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2015_model.pkl
+2026-03-22 16:04:31 - adaptive_training - INFO - _train_model:447 -   Year 2021 …
+2026-03-22 16:04:31 - adaptive_training - INFO - _train_model:472 -     Acc=0.4812 | P=0.3593 | R=0.4841 | F1=0.4125 | AUC=0.4890
+2026-03-22 16:04:31 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2021_model.pkl
+2026-03-22 16:04:31 - adaptive_training - INFO - _train_model:447 -   Year 2022 …
+2026-03-22 16:04:33 - adaptive_training - INFO - _train_model:472 -     Acc=0.5456 | P=0.4123 | R=0.6172 | F1=0.4943 | AUC=0.5926
+2026-03-22 16:04:33 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2022_model.pkl
+2026-03-22 16:04:33 - adaptive_training - INFO - _train_model:447 -   Year 2023 …
+2026-03-22 16:04:35 - adaptive_training - INFO - _train_model:472 -     Acc=0.5929 | P=0.4404 | R=0.5287 | F1=0.4805 | AUC=0.6231
+2026-03-22 16:04:35 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2023_model.pkl
+2026-03-22 16:04:35 - adaptive_training - INFO - _train_model:447 -   Year 2024 …
+2026-03-22 16:04:40 - adaptive_training - INFO - _train_model:472 -     Acc=0.5940 | P=0.4693 | R=0.5810 | F1=0.5192 | AUC=0.6323
+2026-03-22 16:04:40 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2024_model.pkl
+2026-03-22 16:04:40 - adaptive_training - INFO - _train_model:489 -   Generating charts for M5 …
+2026-03-22 16:04:40 - adaptive_training - INFO - confusion_matrix_chart:137 -     Saved confusion_matrix → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m5/confusion_matrix.png
+2026-03-22 16:04:40 - adaptive_training - INFO - roc_curve_chart:157 -     Saved roc_curve → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m5/roc_curve.png
+2026-03-22 16:04:40 - adaptive_training - INFO - prediction_distribution_chart:184 -     Saved prediction_distribution → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m5/prediction_distribution.png
+2026-03-22 16:04:40 - adaptive_training - INFO - actual_vs_predicted_chart:202 -     Saved actual_vs_predicted → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m5/actual_vs_predicted.png
+2026-03-22 16:04:40 - adaptive_training - INFO - accuracy_per_year_chart:235 -     Saved accuracy_per_year → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m5/accuracy_per_year.png
+2026-03-22 16:04:40 - adaptive_training - INFO - f1_trend_chart:261 -     Saved f1_trend → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m5/f1_trend.png
+2026-03-22 16:04:41 - adaptive_training - INFO - loss_curve_chart:283 -     Saved loss_curve → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m5/loss_curve.png
+2026-03-22 16:04:41 - adaptive_training - INFO - run:577 - 
+  ✅ M5 overall F1: 0.6003
+2026-03-22 16:04:41 - adaptive_training - INFO - _train_model:432 - ============================================================
+2026-03-22 16:04:41 - adaptive_training - INFO - _train_model:433 - Training M6: Gradient Boosting (Adaptive)
+2026-03-22 16:04:41 - adaptive_training - INFO - _train_model:434 - ============================================================
+2026-03-22 16:04:41 - adaptive_training - INFO - _train_model:447 -   Year 2009 …
+2026-03-22 16:04:41 - adaptive_training - INFO - _train_model:472 -     Acc=0.6555 | P=0.6923 | R=0.5294 | F1=0.6000 | AUC=0.7536
+2026-03-22 16:04:41 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2009_model.pkl
+2026-03-22 16:04:41 - adaptive_training - INFO - _train_model:447 -   Year 2010 …
+2026-03-22 16:04:41 - adaptive_training - INFO - _train_model:472 -     Acc=0.5837 | P=0.5463 | R=0.5514 | F1=0.5488 | AUC=0.6543
+2026-03-22 16:04:41 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2010_model.pkl
+2026-03-22 16:04:41 - adaptive_training - INFO - _train_model:447 -   Year 2011 …
+2026-03-22 16:04:42 - adaptive_training - INFO - _train_model:472 -     Acc=0.6538 | P=0.5867 | R=0.8224 | F1=0.6848 | AUC=0.7152
+2026-03-22 16:04:42 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2011_model.pkl
+2026-03-22 16:04:42 - adaptive_training - INFO - _train_model:447 -   Year 2012 …
+2026-03-22 16:04:43 - adaptive_training - INFO - _train_model:472 -     Acc=0.5955 | P=0.5419 | R=0.8235 | F1=0.6537 | AUC=0.7058
+2026-03-22 16:04:43 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2012_model.pkl
+2026-03-22 16:04:43 - adaptive_training - INFO - _train_model:447 -   Year 2014 …
+2026-03-22 16:04:44 - adaptive_training - INFO - _train_model:472 -     Acc=0.6954 | P=0.6777 | R=0.7961 | F1=0.7321 | AUC=0.7517
+2026-03-22 16:04:44 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2014_model.pkl
+2026-03-22 16:04:44 - adaptive_training - INFO - _train_model:447 -   Year 2015 …
+2026-03-22 16:04:45 - adaptive_training - INFO - _train_model:472 -     Acc=0.6911 | P=0.6635 | R=0.7419 | F1=0.7005 | AUC=0.7612
+2026-03-22 16:04:45 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2015_model.pkl
+2026-03-22 16:04:45 - adaptive_training - INFO - _train_model:447 -   Year 2021 …
+2026-03-22 16:04:46 - adaptive_training - INFO - _train_model:472 -     Acc=0.5210 | P=0.3706 | R=0.3916 | F1=0.3808 | AUC=0.4907
+2026-03-22 16:04:46 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2021_model.pkl
+2026-03-22 16:04:46 - adaptive_training - INFO - _train_model:447 -   Year 2022 …
+2026-03-22 16:05:25 - adaptive_training - INFO - _train_model:472 -     Acc=0.6228 | P=0.4576 | R=0.2589 | F1=0.3307 | AUC=0.5907
+2026-03-22 16:05:25 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2022_model.pkl
+2026-03-22 16:05:25 - adaptive_training - INFO - _train_model:447 -   Year 2023 …
+2026-03-22 16:06:43 - adaptive_training - INFO - _train_model:472 -     Acc=0.6517 | P=0.6189 | R=0.0567 | F1=0.1038 | AUC=0.6171
+2026-03-22 16:06:43 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2023_model.pkl
+2026-03-22 16:06:43 - adaptive_training - INFO - _train_model:447 -   Year 2024 …
+2026-03-22 16:09:02 - adaptive_training - INFO - _train_model:472 -     Acc=0.6312 | P=0.6279 | R=0.0555 | F1=0.1020 | AUC=0.6283
+2026-03-22 16:09:02 - adaptive_training - INFO - _train_model:483 -     Saved model → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2024_model.pkl
+2026-03-22 16:09:02 - adaptive_training - INFO - _train_model:489 -   Generating charts for M6 …
+2026-03-22 16:09:02 - adaptive_training - INFO - confusion_matrix_chart:137 -     Saved confusion_matrix → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m6/confusion_matrix.png
+2026-03-22 16:09:02 - adaptive_training - INFO - roc_curve_chart:157 -     Saved roc_curve → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m6/roc_curve.png
+2026-03-22 16:09:03 - adaptive_training - INFO - prediction_distribution_chart:184 -     Saved prediction_distribution → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m6/prediction_distribution.png
+2026-03-22 16:09:03 - adaptive_training - INFO - actual_vs_predicted_chart:202 -     Saved actual_vs_predicted → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m6/actual_vs_predicted.png
+2026-03-22 16:09:03 - adaptive_training - INFO - accuracy_per_year_chart:235 -     Saved accuracy_per_year → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m6/accuracy_per_year.png
+2026-03-22 16:09:03 - adaptive_training - INFO - f1_trend_chart:261 -     Saved f1_trend → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m6/f1_trend.png
+2026-03-22 16:09:03 - adaptive_training - INFO - loss_curve_chart:283 -     Saved loss_curve → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive/m6/loss_curve.png
+2026-03-22 16:09:03 - adaptive_training - INFO - run:577 - 
+  ✅ M6 overall F1: 0.4837
+2026-03-22 16:09:03 - adaptive_training - INFO - run:580 - 
+  Generating combined charts …
+2026-03-22 16:09:04 - adaptive_training - INFO - adaptive_comparison_chart:317 -   Saved adaptive_comparison → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive_comparison.png
+2026-03-22 16:09:04 - adaptive_training - INFO - static_vs_adaptive_chart:377 -   Saved static_vs_adaptive → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/static_vs_adaptive.png
+2026-03-22 16:09:04 - adaptive_training - INFO - run:594 - 
+📄 Results saved → /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/adaptive_results.json
+2026-03-22 16:09:04 - adaptive_training - INFO - _update_comparison:630 - ✅ model_comparison.json updated
+2026-03-22 16:09:04 - adaptive_training - INFO - _print_summary:633 - 
+========================================================================
+2026-03-22 16:09:04 - adaptive_training - INFO - _print_summary:634 -   ADAPTIVE TRAINING SUMMARY
+2026-03-22 16:09:04 - adaptive_training - INFO - _print_summary:635 - ========================================================================
+2026-03-22 16:09:04 - adaptive_training - INFO - _print_summary:636 -   Model                                     Acc   Prec    Rec     F1    AUC
+2026-03-22 16:09:04 - adaptive_training - INFO - _print_summary:638 -   ----------------------------------------------------------------------
+2026-03-22 16:09:04 - adaptive_training - INFO - _print_summary:641 -   Logistic Regression (Adaptive)         0.5949 0.5234 0.6441 0.5572 0.6571
+2026-03-22 16:09:04 - adaptive_training - INFO - _print_summary:641 -   Random Forest (Adaptive)               0.6255 0.5544 0.6623 0.6003 0.6830
+2026-03-22 16:09:04 - adaptive_training - INFO - _print_summary:641 -   Gradient Boosting (Adaptive)           0.6302 0.5783 0.5027 0.4837 0.6669
+2026-03-22 16:09:04 - adaptive_training - INFO - _print_summary:649 - ========================================================================
+2026-03-22 16:09:04 - adaptive_training - INFO - run:598 - 
+✅ DONE  (took 0:04:39.713447)
+2026-03-22 16:09:04 - adaptive_training - INFO - run:599 - 📁 Charts in: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/adaptive

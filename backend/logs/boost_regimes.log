@@ -1,0 +1,158 @@
+2026-03-24 20:20:18 - boost_regimes - INFO - run:332 - Loading data...
+2026-03-24 20:20:18 - boost_regimes - INFO - run:346 - Using 9 features from boost_results.json
+2026-03-24 20:20:18 - boost_regimes - INFO - run:354 -   156,174 rows | 297 tickers
+2026-03-24 20:20:18 - boost_regimes - INFO - run:364 -   Train=93,699  Val=31,230  Test=31,235
+2026-03-24 20:20:18 - boost_regimes - INFO - run:371 - 
+============================================================
+2026-03-24 20:20:18 - boost_regimes - INFO - run:372 - REGIME: Recovery
+2026-03-24 20:20:18 - boost_regimes - INFO - run:373 - ============================================================
+2026-03-24 20:20:19 - boost_regimes - INFO - run:405 -   Features: 2 → 2 (regime-specific selection)
+2026-03-25 00:50:19 - boost_regimes - INFO - run:298 - Loading data...
+2026-03-25 00:50:19 - boost_regimes - INFO - run:308 -   Using 32 base features from feature_columns.json
+2026-03-25 00:50:19 - boost_regimes - INFO - run:309 -   156,174 rows | 297 tickers
+2026-03-25 00:50:19 - boost_regimes - INFO - run:319 -   Train=93,699  Val=31,230  Test=31,235
+2026-03-25 00:50:19 - boost_regimes - INFO - run:324 - 
+============================================================
+2026-03-25 00:50:19 - boost_regimes - INFO - run:325 - REGIME: Recovery
+2026-03-25 00:50:19 - boost_regimes - INFO - run:326 - ============================================================
+2026-03-25 00:50:19 - boost_regimes - INFO - run:332 -   Rows → train=29036  val=8907  test=7275
+2026-03-25 00:50:21 - boost_regimes - INFO - run:368 -   Feature selection: 32 → 15
+2026-03-25 00:50:21 - boost_regimes - INFO - build_ensemble:184 -   Train=29036  Val=8907  Test=7275  SPW=1.47
+2026-03-25 00:50:21 - boost_regimes - INFO - build_ensemble:193 -     Tuning XGBoost...
+2026-03-25 00:51:02 - boost_regimes - INFO - build_ensemble:203 -     XGB CV F1=0.5629
+2026-03-25 00:51:02 - boost_regimes - INFO - build_ensemble:217 -     Tuning LightGBM...
+2026-03-25 00:52:37 - boost_regimes - INFO - build_ensemble:227 -     LGB CV F1=0.5312
+2026-03-25 00:52:47 - boost_regimes - INFO - build_ensemble:258 -     Calibrated Recovery ensemble
+2026-03-25 00:52:47 - boost_regimes - INFO - show_metrics:116 -   🟡 Recovery ensemble (t=0.427)                    F1=0.6435  Acc=0.5693  P=0.5353  R=0.8063
+2026-03-25 00:52:47 - boost_regimes - INFO - build_ensemble:282 -     Saved: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/boosted/regime_Recovery_ensemble.pkl
+2026-03-25 00:52:47 - boost_regimes - INFO - run:324 - 
+============================================================
+2026-03-25 00:52:47 - boost_regimes - INFO - run:325 - REGIME: Crisis
+2026-03-25 00:52:47 - boost_regimes - INFO - run:326 - ============================================================
+2026-03-25 00:52:47 - boost_regimes - INFO - run:332 -   Rows → train=29917  val=3877  test=2913
+2026-03-25 00:52:49 - boost_regimes - INFO - run:368 -   Feature selection: 32 → 13
+2026-03-25 00:52:49 - boost_regimes - INFO - build_ensemble:184 -   Train=29917  Val=3877  Test=2913  SPW=1.46
+2026-03-25 00:52:49 - boost_regimes - INFO - build_ensemble:193 -     Tuning XGBoost...
+2026-03-25 00:53:27 - boost_regimes - INFO - build_ensemble:203 -     XGB CV F1=0.5724
+2026-03-25 00:53:27 - boost_regimes - INFO - build_ensemble:217 -     Tuning LightGBM...
+2026-03-25 00:55:02 - boost_regimes - INFO - build_ensemble:227 -     LGB CV F1=0.5392
+2026-03-25 00:55:11 - boost_regimes - INFO - build_ensemble:258 -     Calibrated Crisis ensemble
+2026-03-25 00:55:11 - boost_regimes - INFO - show_metrics:116 -   🟡 Crisis ensemble (t=0.426)                      F1=0.6395  Acc=0.6481  P=0.5768  R=0.7174
+2026-03-25 00:55:11 - boost_regimes - INFO - build_ensemble:282 -     Saved: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/boosted/regime_Crisis_ensemble.pkl
+2026-03-25 00:55:11 - boost_regimes - INFO - run:399 - 
+============================================================
+2026-03-25 00:55:11 - boost_regimes - INFO - run:400 - FINAL REGIME BOOST SUMMARY
+2026-03-25 00:55:11 - boost_regimes - INFO - run:401 - ============================================================
+2026-03-25 00:55:11 - boost_regimes - INFO - run:409 -   🟡  Recovery      F1=0.6435  Acc=0.5693  AUC=0.6150
+2026-03-25 00:55:11 - boost_regimes - INFO - run:409 -   🟡  Crisis        F1=0.6395  Acc=0.6481  AUC=0.7233
+2026-03-25 00:55:11 - boost_regimes - INFO - run:416 - 
+  Regimes pushed to near-70%.
+2026-03-25 00:55:11 - boost_regimes - INFO - run:430 - 
+  Updated: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/boost_results.json
+2026-03-25 00:55:11 - boost_regimes - INFO - run:432 - 
+✅  DONE
+
+2026-03-25 12:31:34 - boost_regimes - INFO - run:298 - Loading data...
+2026-03-25 12:31:34 - boost_regimes - INFO - run:308 -   Using 32 base features from feature_columns.json
+2026-03-25 12:31:34 - boost_regimes - INFO - run:309 -   156,174 rows | 297 tickers
+2026-03-25 12:31:34 - boost_regimes - INFO - run:319 -   Train=93,699  Val=31,230  Test=31,235
+2026-03-25 12:31:34 - boost_regimes - INFO - run:324 - 
+============================================================
+2026-03-25 12:31:34 - boost_regimes - INFO - run:325 - REGIME: Recovery
+2026-03-25 12:31:34 - boost_regimes - INFO - run:326 - ============================================================
+2026-03-25 12:31:34 - boost_regimes - INFO - run:332 -   Rows → train=29036  val=8907  test=7275
+2026-03-25 12:31:36 - boost_regimes - INFO - run:368 -   Feature selection: 32 → 15
+2026-03-25 12:31:36 - boost_regimes - INFO - build_ensemble:184 -   Train=29036  Val=8907  Test=7275  SPW=1.47
+2026-03-25 12:31:36 - boost_regimes - INFO - build_ensemble:193 -     Tuning XGBoost...
+2026-03-25 12:32:17 - boost_regimes - INFO - build_ensemble:203 -     XGB CV F1=0.5629
+2026-03-25 12:32:17 - boost_regimes - INFO - build_ensemble:217 -     Tuning LightGBM...
+2026-03-25 12:34:05 - boost_regimes - INFO - build_ensemble:227 -     LGB CV F1=0.5312
+2026-03-25 12:34:20 - boost_regimes - INFO - build_ensemble:258 -     Calibrated Recovery ensemble
+2026-03-25 12:34:20 - boost_regimes - INFO - show_metrics:116 -   🟡 Recovery ensemble (t=0.427)                    F1=0.6435  Acc=0.5693  P=0.5353  R=0.8063
+2026-03-25 12:34:20 - boost_regimes - INFO - build_ensemble:282 -     Saved: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/boosted/regime_Recovery_ensemble.pkl
+2026-03-25 12:34:20 - boost_regimes - INFO - run:324 - 
+============================================================
+2026-03-25 12:34:20 - boost_regimes - INFO - run:325 - REGIME: Crisis
+2026-03-25 12:34:20 - boost_regimes - INFO - run:326 - ============================================================
+2026-03-25 12:34:20 - boost_regimes - INFO - run:332 -   Rows → train=29917  val=3877  test=2913
+2026-03-25 12:34:22 - boost_regimes - INFO - run:368 -   Feature selection: 32 → 13
+2026-03-25 12:34:22 - boost_regimes - INFO - build_ensemble:184 -   Train=29917  Val=3877  Test=2913  SPW=1.46
+2026-03-25 12:34:22 - boost_regimes - INFO - build_ensemble:193 -     Tuning XGBoost...
+2026-03-25 12:35:11 - boost_regimes - INFO - build_ensemble:203 -     XGB CV F1=0.5724
+2026-03-25 12:35:11 - boost_regimes - INFO - build_ensemble:217 -     Tuning LightGBM...
+2026-03-25 12:36:58 - boost_regimes - INFO - build_ensemble:227 -     LGB CV F1=0.5392
+2026-03-25 12:37:09 - boost_regimes - INFO - build_ensemble:258 -     Calibrated Crisis ensemble
+2026-03-25 12:37:09 - boost_regimes - INFO - show_metrics:116 -   🟡 Crisis ensemble (t=0.426)                      F1=0.6395  Acc=0.6481  P=0.5768  R=0.7174
+2026-03-25 12:37:10 - boost_regimes - INFO - build_ensemble:282 -     Saved: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/boosted/regime_Crisis_ensemble.pkl
+2026-03-25 12:37:10 - boost_regimes - INFO - run:399 - 
+============================================================
+2026-03-25 12:37:10 - boost_regimes - INFO - run:400 - FINAL REGIME BOOST SUMMARY
+2026-03-25 12:37:10 - boost_regimes - INFO - run:401 - ============================================================
+2026-03-25 12:37:10 - boost_regimes - INFO - run:409 -   🟡  Recovery      F1=0.6435  Acc=0.5693  AUC=0.6150
+2026-03-25 12:37:10 - boost_regimes - INFO - run:409 -   🟡  Crisis        F1=0.6395  Acc=0.6481  AUC=0.7233
+2026-03-25 12:37:10 - boost_regimes - INFO - run:416 - 
+  Regimes pushed to near-70%.
+2026-03-25 12:37:10 - boost_regimes - INFO - run:430 - 
+  Updated: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/boost_results.json
+2026-03-25 12:37:10 - boost_regimes - INFO - run:432 - 
+✅  DONE
+
+2026-03-25 16:46:59 - boost_regimes - INFO - run:298 - Loading data...
+2026-03-25 16:46:59 - boost_regimes - INFO - run:308 -   Using 32 base features from feature_columns.json
+2026-03-25 16:46:59 - boost_regimes - INFO - run:309 -   156,174 rows | 297 tickers
+2026-03-25 16:46:59 - boost_regimes - INFO - run:319 -   Train=93,699  Val=31,230  Test=31,235
+2026-03-25 16:46:59 - boost_regimes - INFO - run:324 - 
+============================================================
+2026-03-25 16:46:59 - boost_regimes - INFO - run:325 - REGIME: Recovery
+2026-03-25 16:46:59 - boost_regimes - INFO - run:326 - ============================================================
+2026-03-25 16:46:59 - boost_regimes - INFO - run:332 -   Rows → train=29036  val=8907  test=7275
+2026-03-25 16:47:00 - boost_regimes - INFO - run:368 -   Feature selection: 32 → 15
+2026-03-25 16:47:00 - boost_regimes - INFO - build_ensemble:184 -   Train=29036  Val=8907  Test=7275  SPW=1.47
+2026-03-25 16:47:00 - boost_regimes - INFO - build_ensemble:193 -     Tuning XGBoost...
+2026-03-25 16:47:41 - boost_regimes - INFO - build_ensemble:203 -     XGB CV F1=0.5629
+2026-03-25 16:47:41 - boost_regimes - INFO - build_ensemble:217 -     Tuning LightGBM...
+2026-03-25 16:49:21 - boost_regimes - INFO - build_ensemble:227 -     LGB CV F1=0.5312
+2026-03-25 16:49:34 - boost_regimes - INFO - build_ensemble:258 -     Calibrated Recovery ensemble
+2026-03-25 16:49:35 - boost_regimes - INFO - show_metrics:116 -   🟡 Recovery ensemble (t=0.427)                    F1=0.6435  Acc=0.5693  P=0.5353  R=0.8063
+2026-03-25 16:49:35 - boost_regimes - INFO - build_ensemble:282 -     Saved: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/boosted/regime_Recovery_ensemble.pkl
+2026-03-25 16:49:35 - boost_regimes - INFO - run:324 - 
+============================================================
+2026-03-25 16:49:35 - boost_regimes - INFO - run:325 - REGIME: Crisis
+2026-03-25 16:49:35 - boost_regimes - INFO - run:326 - ============================================================
+2026-03-25 16:49:35 - boost_regimes - INFO - run:332 -   Rows → train=29917  val=3877  test=2913
+2026-03-25 16:49:37 - boost_regimes - INFO - run:368 -   Feature selection: 32 → 13
+2026-03-25 16:49:37 - boost_regimes - INFO - build_ensemble:184 -   Train=29917  Val=3877  Test=2913  SPW=1.46
+2026-03-25 16:49:37 - boost_regimes - INFO - build_ensemble:193 -     Tuning XGBoost...
+2026-03-25 16:50:25 - boost_regimes - INFO - build_ensemble:203 -     XGB CV F1=0.5724
+2026-03-25 16:50:25 - boost_regimes - INFO - build_ensemble:217 -     Tuning LightGBM...
+2026-03-25 16:52:10 - boost_regimes - INFO - build_ensemble:227 -     LGB CV F1=0.5392
+2026-03-25 16:52:21 - boost_regimes - INFO - build_ensemble:258 -     Calibrated Crisis ensemble
+2026-03-25 16:52:21 - boost_regimes - INFO - show_metrics:116 -   🟡 Crisis ensemble (t=0.426)                      F1=0.6395  Acc=0.6481  P=0.5768  R=0.7174
+2026-03-25 16:52:21 - boost_regimes - INFO - build_ensemble:282 -     Saved: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/boosted/regime_Crisis_ensemble.pkl
+2026-03-25 16:52:21 - boost_regimes - INFO - run:399 - 
+============================================================
+2026-03-25 16:52:21 - boost_regimes - INFO - run:400 - FINAL REGIME BOOST SUMMARY
+2026-03-25 16:52:21 - boost_regimes - INFO - run:401 - ============================================================
+2026-03-25 16:52:21 - boost_regimes - INFO - run:409 -   🟡  Recovery      F1=0.6435  Acc=0.5693  AUC=0.6150
+2026-03-25 16:52:21 - boost_regimes - INFO - run:409 -   🟡  Crisis        F1=0.6395  Acc=0.6481  AUC=0.7233
+2026-03-25 16:52:21 - boost_regimes - INFO - run:416 - 
+  Regimes pushed to near-70%.
+2026-03-25 16:52:21 - boost_regimes - INFO - run:430 - 
+  Updated: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/boost_results.json
+2026-03-25 16:52:21 - boost_regimes - INFO - run:432 - 
+✅  DONE
+
+2026-03-27 23:04:15 - boost_regimes - INFO - run:298 - Loading data...
+2026-03-27 23:04:15 - boost_regimes - INFO - run:308 -   Using 32 base features from feature_columns.json
+2026-03-27 23:04:15 - boost_regimes - INFO - run:309 -   156,174 rows | 297 tickers
+2026-03-27 23:04:15 - boost_regimes - INFO - run:319 -   Train=93,699  Val=31,230  Test=31,235
+2026-03-27 23:04:15 - boost_regimes - INFO - run:324 - 
+============================================================
+2026-03-27 23:04:15 - boost_regimes - INFO - run:325 - REGIME: Recovery
+2026-03-27 23:04:15 - boost_regimes - INFO - run:326 - ============================================================
+2026-03-27 23:04:15 - boost_regimes - INFO - run:332 -   Rows → train=29036  val=8907  test=7275
+2026-03-27 23:04:17 - boost_regimes - INFO - run:368 -   Feature selection: 32 → 15
+2026-03-27 23:04:17 - boost_regimes - INFO - build_ensemble:184 -   Train=29036  Val=8907  Test=7275  SPW=1.47
+2026-03-27 23:04:17 - boost_regimes - INFO - build_ensemble:193 -     Tuning XGBoost...
+2026-03-27 23:05:41 - boost_regimes - INFO - build_ensemble:203 -     XGB CV F1=0.5629
+2026-03-27 23:05:42 - boost_regimes - INFO - build_ensemble:217 -     Tuning LightGBM...

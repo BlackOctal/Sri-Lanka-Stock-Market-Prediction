@@ -1,0 +1,115 @@
+2026-03-24 12:57:43 - final_push - INFO - run:927 - ============================================================
+2026-03-24 12:57:43 - final_push - INFO - run:928 - FINAL PUSH — Targeting 70%+ Accuracy
+2026-03-24 12:57:43 - final_push - INFO - run:929 - Timestamp: 2026-03-24T12:57:43.846034
+2026-03-24 12:57:43 - final_push - INFO - run:930 - ============================================================
+2026-03-24 12:57:43 - final_push - INFO - load:487 - Loading data …
+2026-03-24 12:57:44 - final_push - INFO - load:495 -   156,174 rows | 297 tickers
+2026-03-24 12:57:44 - final_push - INFO - load:500 -   BUY rate in loaded data: 0.427
+2026-03-24 12:57:44 - final_push - INFO - prepare:513 - Applying liquidity filter …
+2026-03-24 12:57:44 - final_push - INFO - filter_liquid_stocks:281 - [Liquidity filter] 297 → 237 tickers (removed 60 illiquid, threshold=8438 avg vol)
+2026-03-24 12:57:44 - final_push - INFO - prepare:517 - Engineering features …
+2026-03-24 12:57:46 - final_push - INFO - engineer_features:251 - [Features] 34 features built
+2026-03-24 12:57:46 - final_push - INFO - prepare:521 - Computing regime labels …
+2026-03-24 12:57:46 - final_push - INFO - assign_regime:322 - [Regime] Distribution:
+regime
+Strong_Bull    52452
+Weak_Bull      36257
+Weak_Bear      32993
+Strong_Bear    18045
+2026-03-24 12:57:46 - final_push - INFO - prepare:539 -   Candidate features: 66
+2026-03-24 12:57:46 - final_push - INFO - split:551 -   Train=83,843  Val=27,944  Test=27,950
+2026-03-24 12:57:46 - final_push - INFO - train_static:566 - 
+============================================================
+2026-03-24 12:57:46 - final_push - INFO - train_static:567 - PART 1: STATIC MODELS
+2026-03-24 12:57:46 - final_push - INFO - train_static:568 - ============================================================
+2026-03-24 12:57:46 - final_push - INFO - train_static:575 -   Imbalance ratio: 1.47
+2026-03-24 12:57:53 - final_push - INFO - select_features:418 -   Feature selection: 66 → 28
+2026-03-24 12:57:53 - final_push - INFO - train_static:581 -   Top 5 features: ['macd_hist', 'vwap', 'daily_return', 'ma_5', 'log_return']
+2026-03-24 12:57:54 - final_push - INFO - train_static:594 - 
+  Training XGBoost …
+2026-03-24 12:57:56 - final_push - INFO - metrics:350 -   ❌ Static XGBoost (t=0.405)                     Acc=0.5537  F1=0.5933  AUC=0.5893104010133843
+2026-03-24 12:57:56 - final_push - INFO - train_static:594 - 
+  Training LightGBM …
+2026-03-24 12:57:58 - final_push - INFO - metrics:350 -   ❌ Static LightGBM (t=0.421)                    Acc=0.5403  F1=0.5974  AUC=0.5807716303848096
+2026-03-24 12:57:58 - final_push - INFO - train_static:594 - 
+  Training RF …
+2026-03-24 12:58:11 - final_push - INFO - metrics:350 -   ❌ Static RF (t=0.414)                          Acc=0.5566  F1=0.6154  AUC=0.5966989393544819
+2026-03-24 12:58:11 - final_push - INFO - train_static:618 - 
+  Training Ensemble …
+2026-03-24 12:58:28 - final_push - INFO - metrics:350 -   ❌ Static Ensemble (t=0.410)                    Acc=0.5491  F1=0.6055  AUC=0.5889114516922423
+2026-03-24 12:58:28 - final_push - INFO - train_static:655 -   Saved 4 static models
+2026-03-24 12:58:28 - final_push - INFO - train_adaptive:663 - 
+============================================================
+2026-03-24 12:58:28 - final_push - INFO - train_adaptive:664 - PART 2: ADAPTIVE MODELS
+2026-03-24 12:58:28 - final_push - INFO - train_adaptive:665 - ============================================================
+2026-03-24 12:58:28 - final_push - INFO - train_adaptive:682 -   10 windows: 2009 → 2024
+2026-03-24 12:58:29 - final_push - INFO - train_adaptive:737 -   Year 2009 | M4_XGB         Acc=0.6842  F1=0.7105
+2026-03-24 12:58:29 - final_push - INFO - train_adaptive:737 -   Year 2009 | M5_RF          Acc=0.6986  F1=0.6927
+2026-03-24 12:58:30 - final_push - INFO - train_adaptive:737 -   Year 2009 | M6_LGB         Acc=0.6411  F1=0.6988
+2026-03-24 12:58:30 - final_push - INFO - train_adaptive:737 -   Year 2010 | M4_XGB         Acc=0.6309  F1=0.5521
+2026-03-24 12:58:30 - final_push - INFO - train_adaptive:737 -   Year 2010 | M5_RF          Acc=0.6309  F1=0.6532
+2026-03-24 12:58:31 - final_push - INFO - train_adaptive:737 -   Year 2010 | M6_LGB         Acc=0.5880  F1=0.6391
+2026-03-24 12:58:32 - final_push - INFO - train_adaptive:737 -   Year 2011 | M4_XGB         Acc=0.7009  F1=0.6818
+2026-03-24 12:58:32 - final_push - INFO - train_adaptive:737 -   Year 2011 | M5_RF          Acc=0.6880  F1=0.7326
+2026-03-24 12:58:33 - final_push - INFO - train_adaptive:737 -   Year 2011 | M6_LGB         Acc=0.6752  F1=0.6200
+2026-03-24 12:58:34 - final_push - INFO - train_adaptive:737 -   Year 2012 | M4_XGB         Acc=0.6435  F1=0.6638
+2026-03-24 12:58:34 - final_push - INFO - train_adaptive:737 -   Year 2012 | M5_RF          Acc=0.6806  F1=0.7013
+2026-03-24 12:58:36 - final_push - INFO - train_adaptive:737 -   Year 2012 | M6_LGB         Acc=0.6389  F1=0.6777
+2026-03-24 12:58:36 - final_push - INFO - train_adaptive:737 -   Year 2014 | M4_XGB         Acc=0.7107  F1=0.7016
+2026-03-24 12:58:37 - final_push - INFO - train_adaptive:737 -   Year 2014 | M5_RF          Acc=0.7005  F1=0.6590
+2026-03-24 12:58:38 - final_push - INFO - train_adaptive:737 -   Year 2014 | M6_LGB         Acc=0.7208  F1=0.6893
+2026-03-24 12:58:38 - final_push - INFO - train_adaptive:737 -   Year 2015 | M4_XGB         Acc=0.7647  F1=0.7412
+2026-03-24 12:58:39 - final_push - INFO - train_adaptive:737 -   Year 2015 | M5_RF          Acc=0.7540  F1=0.7262
+2026-03-24 12:58:40 - final_push - INFO - train_adaptive:737 -   Year 2015 | M6_LGB         Acc=0.7433  F1=0.6418
+2026-03-24 12:58:41 - final_push - INFO - train_adaptive:737 -   Year 2021 | M4_XGB         Acc=0.4531  F1=0.5766
+2026-03-24 12:58:41 - final_push - INFO - train_adaptive:737 -   Year 2021 | M5_RF          Acc=0.4500  F1=0.5987
+2026-03-24 12:58:43 - final_push - INFO - train_adaptive:737 -   Year 2021 | M6_LGB         Acc=0.4837  F1=0.4525
+2026-03-24 12:58:51 - final_push - INFO - train_adaptive:737 -   Year 2022 | M4_XGB         Acc=0.4964  F1=0.5026
+2026-03-24 12:59:02 - final_push - INFO - train_adaptive:737 -   Year 2022 | M5_RF          Acc=0.5013  F1=0.4809
+2026-03-24 12:59:11 - final_push - INFO - train_adaptive:737 -   Year 2022 | M6_LGB         Acc=0.5169  F1=0.4743
+2026-03-24 12:59:33 - final_push - INFO - train_adaptive:737 -   Year 2023 | M4_XGB         Acc=0.5265  F1=0.5240
+2026-03-24 13:00:14 - final_push - INFO - train_adaptive:737 -   Year 2023 | M5_RF          Acc=0.5331  F1=0.5298
+2026-03-24 13:00:40 - final_push - INFO - train_adaptive:737 -   Year 2023 | M6_LGB         Acc=0.5232  F1=0.5253
+2026-03-24 13:01:35 - final_push - INFO - train_adaptive:737 -   Year 2024 | M4_XGB         Acc=0.5693  F1=0.5711
+2026-03-24 13:02:52 - final_push - INFO - train_adaptive:737 -   Year 2024 | M5_RF          Acc=0.5645  F1=0.6075
+2026-03-24 13:03:45 - final_push - INFO - train_adaptive:737 -   Year 2024 | M6_LGB         Acc=0.5652  F1=0.5580
+2026-03-24 13:03:45 - final_push - INFO - train_adaptive:762 -   🟡 ADAPTIVE AGG [M4_XGB]: Acc=0.6180  F1=0.6225
+2026-03-24 13:03:45 - final_push - INFO - train_adaptive:762 -   🟡 ADAPTIVE AGG [M5_RF]: Acc=0.6202  F1=0.6382
+2026-03-24 13:03:45 - final_push - INFO - train_adaptive:762 -   🟡 ADAPTIVE AGG [M6_LGB]: Acc=0.6096  F1=0.5977
+2026-03-24 13:03:45 - final_push - INFO - train_regime:782 - 
+============================================================
+2026-03-24 13:03:45 - final_push - INFO - train_regime:783 - PART 3: REGIME-SPECIFIC MODELS
+2026-03-24 13:03:45 - final_push - INFO - train_regime:784 - ============================================================
+2026-03-24 13:03:53 - final_push - INFO - metrics:350 -   ❌ Strong_Bull                                  Acc=0.5411  F1=0.4359  AUC=0.5578540884246846
+2026-03-24 13:03:59 - final_push - INFO - metrics:350 -   ❌ Weak_Bull                                    Acc=0.5572  F1=0.5131  AUC=0.5748789591429944
+2026-03-24 13:04:04 - final_push - INFO - metrics:350 -   ❌ Weak_Bear                                    Acc=0.5300  F1=0.5389  AUC=0.5544835634589588
+2026-03-24 13:04:07 - final_push - INFO - metrics:350 -   ❌ Strong_Bear                                  Acc=0.5478  F1=0.5723  AUC=0.5860108523350811
+2026-03-24 13:04:07 - final_push - INFO - run:942 - 
+============================================================
+2026-03-24 13:04:07 - final_push - INFO - run:943 - FINAL RESULTS SUMMARY
+2026-03-24 13:04:07 - final_push - INFO - run:944 - ============================================================
+2026-03-24 13:04:07 - final_push - INFO - run:957 -   ❌  static_XGBoost                  F1=0.5933  Acc=0.5537  AUC=0.5893
+2026-03-24 13:04:07 - final_push - INFO - run:957 -   ❌  static_LightGBM                 F1=0.5974  Acc=0.5403  AUC=0.5808
+2026-03-24 13:04:07 - final_push - INFO - run:957 -   ❌  static_RF                       F1=0.6154  Acc=0.5566  AUC=0.5967
+2026-03-24 13:04:07 - final_push - INFO - run:957 -   ❌  static_Ensemble                 F1=0.6055  Acc=0.5491  AUC=0.5889
+2026-03-24 13:04:07 - final_push - INFO - run:957 -   ❌  M4_XGB                          F1=0.6225  Acc=0.6180  AUC=0.6755
+2026-03-24 13:04:07 - final_push - INFO - run:957 -   🟡 63%+  M5_RF                           F1=0.6382  Acc=0.6202  AUC=0.6841
+2026-03-24 13:04:07 - final_push - INFO - run:957 -   ❌  M6_LGB                          F1=0.5977  Acc=0.6096  AUC=0.6728
+2026-03-24 13:04:07 - final_push - INFO - run:957 -   ❌  Strong_Bull                     F1=0.4359  Acc=0.5411  AUC=0.5579
+2026-03-24 13:04:07 - final_push - INFO - run:957 -   ❌  Weak_Bull                       F1=0.5131  Acc=0.5572  AUC=0.5749
+2026-03-24 13:04:07 - final_push - INFO - run:957 -   ❌  Weak_Bear                       F1=0.5389  Acc=0.5300  AUC=0.5545
+2026-03-24 13:04:07 - final_push - INFO - run:957 -   ❌  Strong_Bear                     F1=0.5723  Acc=0.5478  AUC=0.5860
+2026-03-24 13:04:07 - final_push - INFO - run:964 - 
+  ⚠️  70% not reached yet.
+  If BUY rate was ~50% in the data, the 5-day target change
+  was NOT applied. Please:
+    1. Edit preprocessing/target_creation.py → set HORIZON=5
+    2. Run: python scripts/train_all_models.py
+    3. Run: python scripts/final_push.py
+
+2026-03-24 13:04:07 - final_push - INFO - run:993 - 
+  Results: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/final_push_results.json
+2026-03-24 13:04:08 - final_push - INFO - plot:920 -   Plots saved: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/final
+2026-03-24 13:04:08 - final_push - INFO - run:996 - 
+✅  DONE  (took 0:06:24.541533)
+

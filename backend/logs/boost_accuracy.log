@@ -1,0 +1,317 @@
+2026-03-24 13:27:13 - boost_accuracy - INFO - run:1301 - =================================================================
+2026-03-24 13:27:13 - boost_accuracy - INFO - run:1302 - ACCURACY BOOSTER — Targeting 70%+ F1
+2026-03-24 13:27:13 - boost_accuracy - INFO - run:1303 - Timestamp: 2026-03-24T13:27:13.312167
+2026-03-24 13:27:13 - boost_accuracy - INFO - run:1304 - =================================================================
+2026-03-24 13:27:13 - boost_accuracy - INFO - load:748 - Loading data...
+2026-03-24 13:27:13 - boost_accuracy - INFO - load:756 -   156,174 rows | 297 tickers | BUY rate=0.427
+2026-03-24 13:27:13 - boost_accuracy - INFO - prepare:770 - Applying liquidity filter...
+2026-03-24 13:27:13 - boost_accuracy - INFO - filter_liquid:719 - [Liquidity] 297 → 237 tickers (removed 60 illiquid)
+2026-03-24 13:27:13 - boost_accuracy - INFO - prepare:773 - Building enhanced features...
+2026-03-24 13:27:16 - boost_accuracy - INFO - build_features:313 - [Features] Built 39 enhanced features
+2026-03-24 13:27:16 - boost_accuracy - INFO - prepare:776 - Adding multi-horizon lag features...
+2026-03-24 13:27:16 - boost_accuracy - INFO - add_multi_horizon_features:376 - [MultiHorizon] Added 3 lagged horizon agreement features (zero leakage)
+2026-03-24 13:27:16 - boost_accuracy - INFO - prepare:797 -   Total candidate features: 74
+2026-03-24 13:27:17 - boost_accuracy - INFO - split:809 -   Train=83,843  Val=27,944  Test=27,950
+2026-03-24 13:27:17 - boost_accuracy - INFO - train_static:822 - 
+=================================================================
+2026-03-24 13:27:17 - boost_accuracy - INFO - train_static:823 - PART 1: STATIC MODELS (Optuna-tuned + Stacked)
+2026-03-24 13:27:17 - boost_accuracy - INFO - train_static:824 - =================================================================
+2026-03-24 13:27:17 - boost_accuracy - INFO - train_static:831 -   Class imbalance ratio: 1.47
+2026-03-24 13:27:17 - boost_accuracy - INFO - train_static:834 - 
+  [Step A] Feature selection...
+2026-03-24 13:27:22 - boost_accuracy - INFO - select_features:476 -   Feature selection: 74 → 9 features
+2026-03-24 13:27:22 - boost_accuracy - INFO - select_features:477 -   Top 5: ['fwd_sign_10d_lag5', 'ret_5d', 'horizon_agree_lag5', 'fwd_sign_3d_lag5', 'ticker_ret_rank']
+2026-03-24 13:27:22 - boost_accuracy - INFO - train_static:840 -   [Step B] SMOTE...
+2026-03-24 13:27:22 - boost_accuracy - INFO - train_static:844 - 
+  [Step C] Hyperparameter optimisation...
+2026-03-24 13:27:22 - boost_accuracy - INFO - optuna_tune_xgb:497 -   Running Optuna XGB search (50 trials, 5-fold TSS)...
+2026-03-24 13:29:51 - boost_accuracy - INFO - optuna_tune_xgb:543 -   Best Optuna F1=0.7093 | params: {'n_estimators': 200, 'learning_rate': 0.05853129748803185, 'max_depth': 3, 'min_child_weight': 29, 'subsample': 0.8957657734689148, 'colsample_bytree': 0.874438208342672, 'reg_alpha': 0.010705359628967162, 'reg_lambda': 2.458632921106544, 'scale_pos_weight': 1.470184432266808}
+2026-03-24 13:29:51 - boost_accuracy - INFO - optuna_tune_lgb:559 -   Running Optuna LGB search (50 trials, 5-fold TSS)...
+2026-03-24 13:36:56 - boost_accuracy - INFO - optuna_tune_lgb:604 -   Best Optuna F1=0.7096 | params: {'n_estimators': 200, 'learning_rate': 0.015703008378806716, 'num_leaves': 17, 'min_child_samples': 23, 'subsample': 0.7554709158757928, 'colsample_bytree': 0.6356745158869479, 'reg_alpha': 0.4544383960336014, 'reg_lambda': 1.1369027867815908, 'scale_pos_weight': 1.470184432266808}
+2026-03-24 13:36:56 - boost_accuracy - INFO - train_static:876 - 
+  Training XGBoost...
+2026-03-24 13:37:46 - boost_accuracy - INFO - compute_metrics:404 -   ✅ Static XGBoost (t=0.535)                       F1=0.7323  Acc=0.7403  P=0.7046  R=0.7623  AUC=0.8305143118021329
+2026-03-24 13:37:46 - boost_accuracy - INFO - train_static:876 - 
+  Training LightGBM...
+2026-03-24 13:38:35 - boost_accuracy - INFO - compute_metrics:404 -   ✅ Static LightGBM (t=0.553)                      F1=0.7248  Acc=0.7392  P=0.7131  R=0.7370  AUC=0.8298818931509755
+2026-03-24 13:38:35 - boost_accuracy - INFO - train_static:876 - 
+  Training RF...
+2026-03-24 13:39:50 - boost_accuracy - INFO - compute_metrics:404 -   ✅ Static RF (t=0.480)                            F1=0.7323  Acc=0.7421  P=0.7091  R=0.7572  AUC=0.8307879847092147
+2026-03-24 13:39:50 - boost_accuracy - INFO - train_static:893 - 
+  [Step D] Stacked meta-learner...
+2026-03-24 13:39:50 - boost_accuracy - INFO - build_stacked_model:623 -   Building stacked meta-learner...
+2026-03-24 13:40:33 - boost_accuracy - INFO - build_stacked_model:667 -   Meta-learner trained successfully
+2026-03-24 13:41:44 - boost_accuracy - INFO - compute_metrics:404 -   ✅ Static Stacked (t=0.550)                       F1=0.7231  Acc=0.7385  P=0.7138  R=0.7326  AUC=0.8280244575404212
+2026-03-24 13:41:44 - boost_accuracy - INFO - train_static:961 -   Updated /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m1_model.pkl
+2026-03-24 13:41:44 - boost_accuracy - INFO - train_static:961 -   Updated /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m2_model.pkl
+2026-03-24 13:41:44 - boost_accuracy - INFO - train_static:961 -   Updated /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m3_model.pkl
+2026-03-24 13:41:44 - boost_accuracy - INFO - train_adaptive:968 - 
+=================================================================
+2026-03-24 13:41:44 - boost_accuracy - INFO - train_adaptive:969 - PART 2: ADAPTIVE MODELS (Optuna per window)
+2026-03-24 13:41:44 - boost_accuracy - INFO - train_adaptive:970 - =================================================================
+2026-03-24 13:41:45 - boost_accuracy - INFO - train_adaptive:986 -   10 adaptive windows: 2009 → 2024
+2026-03-24 13:41:45 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2009 | M4_XGB     ✅ F1=0.7905  Acc=0.7895
+2026-03-24 13:41:45 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2009 | M5_RF      ✅ F1=0.8311  Acc=0.8230
+2026-03-24 13:41:46 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2009 | M6_LGB     ✅ F1=0.8295  Acc=0.8230
+2026-03-24 13:41:46 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2010 | M4_XGB     ✅ F1=0.7024  Acc=0.7382
+2026-03-24 13:41:46 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2010 | M5_RF      ✅ F1=0.7115  Acc=0.7425
+2026-03-24 13:41:47 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2010 | M6_LGB     🟡 F1=0.6990  Acc=0.7339
+2026-03-24 13:41:47 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2011 | M4_XGB     ✅ F1=0.7823  Acc=0.7479
+2026-03-24 13:41:48 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2011 | M5_RF      ✅ F1=0.7668  Acc=0.7479
+2026-03-24 13:41:49 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2011 | M6_LGB     ✅ F1=0.7778  Acc=0.7778
+2026-03-24 13:41:49 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2012 | M4_XGB     ✅ F1=0.7273  Acc=0.7361
+2026-03-24 13:41:50 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2012 | M5_RF      ✅ F1=0.7079  Acc=0.7593
+2026-03-24 13:41:51 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2012 | M6_LGB     ✅ F1=0.7120  Acc=0.7454
+2026-03-24 13:41:51 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2014 | M4_XGB     ✅ F1=0.7802  Acc=0.7970
+2026-03-24 13:41:52 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2014 | M5_RF      ✅ F1=0.7471  Acc=0.7766
+2026-03-24 13:41:53 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2014 | M6_LGB     ✅ F1=0.8081  Acc=0.8071
+2026-03-24 13:41:54 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2015 | M4_XGB     ✅ F1=0.7543  Acc=0.7701
+2026-03-24 13:41:54 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2015 | M5_RF      ✅ F1=0.8249  Acc=0.8342
+2026-03-24 13:41:56 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2015 | M6_LGB     ✅ F1=0.7673  Acc=0.8021
+2026-03-24 13:41:56 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2021 | M4_XGB     ✅ F1=0.7026  Acc=0.7354
+2026-03-24 13:41:57 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2021 | M5_RF      ✅ F1=0.7006  Acc=0.7364
+2026-03-24 13:41:58 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2021 | M6_LGB     🟡 F1=0.6984  Acc=0.7374
+2026-03-24 13:41:58 - boost_accuracy - INFO - optuna_tune_xgb:497 -   Running Optuna XGB search (30 trials, 3-fold TSS)...
+2026-03-24 13:42:46 - boost_accuracy - INFO - optuna_tune_xgb:543 -   Best Optuna F1=0.7202 | params: {'n_estimators': 250, 'learning_rate': 0.03127353036780371, 'max_depth': 3, 'min_child_weight': 28, 'subsample': 0.7035119926400067, 'colsample_bytree': 0.831261142176991, 'reg_alpha': 0.0420167205437253, 'reg_lambda': 1.6559149440361902, 'scale_pos_weight': 1.2616097133558644}
+2026-03-24 13:42:52 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2022 | M4_XGB     🟡 F1=0.6823  Acc=0.7362
+2026-03-24 13:43:01 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2022 | M5_RF      🟡 F1=0.6751  Acc=0.7495
+2026-03-24 13:43:01 - boost_accuracy - INFO - optuna_tune_lgb:559 -   Running Optuna LGB search (30 trials, 3-fold TSS)...
+2026-03-24 13:45:15 - boost_accuracy - INFO - optuna_tune_lgb:604 -   Best Optuna F1=0.7211 | params: {'n_estimators': 250, 'learning_rate': 0.012471051051297928, 'num_leaves': 18, 'min_child_samples': 37, 'subsample': 0.8660698517703787, 'colsample_bytree': 0.8238527920609898, 'reg_alpha': 0.052363659755866716, 'reg_lambda': 2.1092496987907685, 'scale_pos_weight': 1.2616097133558644}
+2026-03-24 13:45:19 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2022 | M6_LGB     🟡 F1=0.6800  Acc=0.7442
+2026-03-24 13:45:20 - boost_accuracy - INFO - optuna_tune_xgb:497 -   Running Optuna XGB search (30 trials, 3-fold TSS)...
+2026-03-24 13:46:11 - boost_accuracy - INFO - optuna_tune_xgb:543 -   Best Optuna F1=0.7048 | params: {'n_estimators': 200, 'learning_rate': 0.012623784345309832, 'max_depth': 5, 'min_child_weight': 15, 'subsample': 0.7422993282294453, 'colsample_bytree': 0.6969512804076956, 'reg_alpha': 0.7214345438233329, 'reg_lambda': 1.416518789184068, 'scale_pos_weight': 1.4564691656590085}
+2026-03-24 13:46:26 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2023 | M4_XGB     🟡 F1=0.6982  Acc=0.7621
+2026-03-24 13:46:47 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2023 | M5_RF      🟡 F1=0.6929  Acc=0.7629
+2026-03-24 13:46:47 - boost_accuracy - INFO - optuna_tune_lgb:559 -   Running Optuna LGB search (30 trials, 3-fold TSS)...
+2026-03-24 13:49:12 - boost_accuracy - INFO - optuna_tune_lgb:604 -   Best Optuna F1=0.7054 | params: {'n_estimators': 200, 'learning_rate': 0.018471509204022667, 'num_leaves': 15, 'min_child_samples': 24, 'subsample': 0.7061185906770829, 'colsample_bytree': 0.6907828875822715, 'reg_alpha': 0.07520735845066469, 'reg_lambda': 2.105334209577615, 'scale_pos_weight': 1.4564691656590085}
+2026-03-24 13:49:26 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2023 | M6_LGB     🟡 F1=0.6959  Acc=0.7624
+2026-03-24 13:49:26 - boost_accuracy - INFO - optuna_tune_xgb:497 -   Running Optuna XGB search (30 trials, 3-fold TSS)...
+2026-03-24 13:50:21 - boost_accuracy - INFO - optuna_tune_xgb:543 -   Best Optuna F1=0.7123 | params: {'n_estimators': 300, 'learning_rate': 0.010126449429760409, 'max_depth': 4, 'min_child_weight': 7, 'subsample': 0.8052750798452709, 'colsample_bytree': 0.6045761095317055, 'reg_alpha': 0.22351684369935623, 'reg_lambda': 0.6309920895963583, 'scale_pos_weight': 1.4562419108130369}
+2026-03-24 13:50:49 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2024 | M4_XGB     ✅ F1=0.7291  Acc=0.7393
+2026-03-24 13:51:26 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2024 | M5_RF      ✅ F1=0.7235  Acc=0.7477
+2026-03-24 13:51:26 - boost_accuracy - INFO - optuna_tune_lgb:559 -   Running Optuna LGB search (30 trials, 3-fold TSS)...
+2026-03-24 13:54:20 - boost_accuracy - INFO - optuna_tune_lgb:604 -   Best Optuna F1=0.7122 | params: {'n_estimators': 200, 'learning_rate': 0.015703008378806716, 'num_leaves': 17, 'min_child_samples': 23, 'subsample': 0.7554709158757928, 'colsample_bytree': 0.6356745158869479, 'reg_alpha': 0.4544383960336014, 'reg_lambda': 1.1369027867815908, 'scale_pos_weight': 1.4562419108130369}
+2026-03-24 13:54:42 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2024 | M6_LGB     ✅ F1=0.7296  Acc=0.7402
+2026-03-24 13:54:42 - boost_accuracy - INFO - train_adaptive:1096 -   ✅ ADAPTIVE AGG [M4_XGB]: F1=0.7349  Acc=0.7552
+2026-03-24 13:54:42 - boost_accuracy - INFO - train_adaptive:1096 -   ✅ ADAPTIVE AGG [M5_RF]: F1=0.7381  Acc=0.7680
+2026-03-24 13:54:42 - boost_accuracy - INFO - train_adaptive:1096 -   ✅ ADAPTIVE AGG [M6_LGB]: F1=0.7398  Acc=0.7673
+2026-03-24 13:54:42 - boost_accuracy - INFO - train_adaptive:1116 -   Updated adaptive compat: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2024_model.pkl
+2026-03-24 13:54:42 - boost_accuracy - INFO - train_adaptive:1116 -   Updated adaptive compat: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2024_model.pkl
+2026-03-24 13:54:42 - boost_accuracy - INFO - train_adaptive:1116 -   Updated adaptive compat: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2024_model.pkl
+2026-03-24 13:54:42 - boost_accuracy - INFO - train_regime:1123 - 
+=================================================================
+2026-03-24 13:54:42 - boost_accuracy - INFO - train_regime:1124 - PART 3: REGIME-SPECIFIC MODELS (with calibration)
+2026-03-24 13:54:42 - boost_accuracy - INFO - train_regime:1125 - =================================================================
+2026-03-24 13:54:42 - boost_accuracy - INFO - train_regime:1131 - 
+  Regime: Stable
+2026-03-24 13:54:44 - boost_accuracy - INFO - optuna_tune_xgb:497 -   Running Optuna XGB search (30 trials, 3-fold TSS)...
+2026-03-24 13:55:17 - boost_accuracy - INFO - optuna_tune_xgb:543 -   Best Optuna F1=0.7318 | params: {'n_estimators': 350, 'learning_rate': 0.017069006906602357, 'max_depth': 3, 'min_child_weight': 15, 'subsample': 0.7884566157820295, 'colsample_bytree': 0.7203373386524412, 'reg_alpha': 0.42031180123474743, 'reg_lambda': 3.3984905884296075, 'scale_pos_weight': 1.35655560363479}
+2026-03-24 13:55:17 - boost_accuracy - INFO - train_regime:1209 -   Calibrated Stable model
+2026-03-24 13:55:17 - boost_accuracy - INFO - compute_metrics:404 -   ✅ Stable (t=0.505)                               F1=0.7318  Acc=0.7535  P=0.7565  R=0.7087  AUC=0.8391919821707763
+2026-03-24 13:55:17 - boost_accuracy - INFO - train_regime:1131 - 
+  Regime: Recovery
+2026-03-24 13:55:18 - boost_accuracy - INFO - optuna_tune_xgb:497 -   Running Optuna XGB search (30 trials, 3-fold TSS)...
+2026-03-24 13:55:51 - boost_accuracy - INFO - optuna_tune_xgb:543 -   Best Optuna F1=0.6962 | params: {'n_estimators': 350, 'learning_rate': 0.01094335702058875, 'max_depth': 3, 'min_child_weight': 6, 'subsample': 0.9316754076154603, 'colsample_bytree': 0.9340115203730995, 'reg_alpha': 0.6422637576165698, 'reg_lambda': 4.933794288105936, 'scale_pos_weight': 1.5028874372810754}
+2026-03-24 13:55:51 - boost_accuracy - INFO - train_regime:1209 -   Calibrated Recovery model
+2026-03-24 13:55:51 - boost_accuracy - INFO - compute_metrics:404 -   🟡 Recovery (t=0.418)                             F1=0.6996  Acc=0.6974  P=0.6493  R=0.7583  AUC=0.7981620570114802
+2026-03-24 13:55:51 - boost_accuracy - INFO - train_regime:1131 - 
+  Regime: Crisis
+2026-03-24 13:55:53 - boost_accuracy - INFO - optuna_tune_xgb:497 -   Running Optuna XGB search (30 trials, 3-fold TSS)...
+2026-03-24 13:56:31 - boost_accuracy - INFO - optuna_tune_xgb:543 -   Best Optuna F1=0.6806 | params: {'n_estimators': 250, 'learning_rate': 0.022161630268817983, 'max_depth': 4, 'min_child_weight': 23, 'subsample': 0.8069679761844057, 'colsample_bytree': 0.9904652084965959, 'reg_alpha': 0.0781950216744628, 'reg_lambda': 0.8940976502741861, 'scale_pos_weight': 1.501659184071833}
+2026-03-24 13:56:31 - boost_accuracy - INFO - train_regime:1209 -   Calibrated Crisis model
+2026-03-24 13:56:31 - boost_accuracy - INFO - compute_metrics:404 -   🟡 Crisis (t=0.464)                               F1=0.6805  Acc=0.7645  P=0.7451  R=0.6263  AUC=0.8455484394732095
+2026-03-24 13:56:31 - boost_accuracy - INFO - run:1316 - 
+=================================================================
+2026-03-24 13:56:31 - boost_accuracy - INFO - run:1317 - FINAL RESULTS SUMMARY
+2026-03-24 13:56:31 - boost_accuracy - INFO - run:1318 - =================================================================
+2026-03-24 13:56:31 - boost_accuracy - INFO - run:1334 -   ✅ 70%+  M6_LGB                            F1=0.7398  Acc=0.7673  AUC=0.8608
+2026-03-24 13:56:31 - boost_accuracy - INFO - run:1334 -   ✅ 70%+  M5_RF                             F1=0.7381  Acc=0.7680  AUC=0.8655
+2026-03-24 13:56:31 - boost_accuracy - INFO - run:1334 -   ✅ 70%+  M4_XGB                            F1=0.7349  Acc=0.7552  AUC=0.8635
+2026-03-24 13:56:31 - boost_accuracy - INFO - run:1334 -   ✅ 70%+  static_RF                         F1=0.7323  Acc=0.7421  AUC=0.8308
+2026-03-24 13:56:31 - boost_accuracy - INFO - run:1334 -   ✅ 70%+  static_XGBoost                    F1=0.7323  Acc=0.7403  AUC=0.8305
+2026-03-24 13:56:31 - boost_accuracy - INFO - run:1334 -   ✅ 70%+  Stable                            F1=0.7318  Acc=0.7535  AUC=0.8392
+2026-03-24 13:56:31 - boost_accuracy - INFO - run:1334 -   ✅ 70%+  static_LightGBM                   F1=0.7248  Acc=0.7392  AUC=0.8299
+2026-03-24 13:56:31 - boost_accuracy - INFO - run:1334 -   ✅ 70%+  static_Stacked                    F1=0.7231  Acc=0.7385  AUC=0.8280
+2026-03-24 13:56:31 - boost_accuracy - INFO - run:1334 -   🟡 63%+  Recovery                          F1=0.6996  Acc=0.6974  AUC=0.7982
+2026-03-24 13:56:31 - boost_accuracy - INFO - run:1334 -   🟡 63%+  Crisis                            F1=0.6805  Acc=0.7645  AUC=0.8455
+2026-03-24 13:56:31 - boost_accuracy - INFO - run:1339 - 
+  🎯 70% F1 TARGET HIT BY: ['M6_LGB', 'M5_RF', 'M4_XGB', 'static_RF', 'static_XGBoost', 'Stable', 'static_LightGBM', 'static_Stacked']
+2026-03-24 13:56:31 - boost_accuracy - INFO - run:1375 - 
+  Results: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/boost_results.json
+2026-03-24 13:56:32 - boost_accuracy - INFO - plot:1296 -   Plots saved: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/boosted
+2026-03-24 13:56:32 - boost_accuracy - INFO - run:1378 - 
+✅  DONE  (took 0:29:18.980173)
+
+2026-03-27 23:02:14 - boost_accuracy - INFO - run:1301 - =================================================================
+2026-03-27 23:02:14 - boost_accuracy - INFO - run:1302 - ACCURACY BOOSTER — Targeting 70%+ F1
+2026-03-27 23:02:14 - boost_accuracy - INFO - run:1303 - Timestamp: 2026-03-27T23:02:14.450236
+2026-03-27 23:02:14 - boost_accuracy - INFO - run:1304 - =================================================================
+2026-03-27 23:02:14 - boost_accuracy - INFO - load:748 - Loading data...
+2026-03-27 23:02:14 - boost_accuracy - INFO - load:756 -   156,174 rows | 297 tickers | BUY rate=0.427
+2026-03-27 23:02:14 - boost_accuracy - INFO - prepare:770 - Applying liquidity filter...
+2026-03-27 23:02:14 - boost_accuracy - INFO - filter_liquid:719 - [Liquidity] 297 → 237 tickers (removed 60 illiquid)
+2026-03-27 23:02:14 - boost_accuracy - INFO - prepare:773 - Building enhanced features...
+2026-03-27 23:02:17 - boost_accuracy - INFO - build_features:313 - [Features] Built 39 enhanced features
+2026-03-27 23:02:17 - boost_accuracy - INFO - prepare:776 - Adding multi-horizon lag features...
+2026-03-27 23:02:18 - boost_accuracy - INFO - add_multi_horizon_features:376 - [MultiHorizon] Added 3 lagged horizon agreement features (zero leakage)
+2026-03-27 23:02:18 - boost_accuracy - INFO - prepare:797 -   Total candidate features: 74
+2026-03-27 23:02:18 - boost_accuracy - INFO - split:809 -   Train=83,843  Val=27,944  Test=27,950
+2026-03-27 23:02:18 - boost_accuracy - INFO - train_static:822 - 
+=================================================================
+2026-03-27 23:02:18 - boost_accuracy - INFO - train_static:823 - PART 1: STATIC MODELS (Optuna-tuned + Stacked)
+2026-03-27 23:02:18 - boost_accuracy - INFO - train_static:824 - =================================================================
+2026-03-27 23:02:18 - boost_accuracy - INFO - train_static:831 -   Class imbalance ratio: 1.47
+2026-03-27 23:02:18 - boost_accuracy - INFO - train_static:834 - 
+  [Step A] Feature selection...
+2026-03-27 23:02:23 - boost_accuracy - INFO - select_features:476 -   Feature selection: 74 → 9 features
+2026-03-27 23:02:23 - boost_accuracy - INFO - select_features:477 -   Top 5: ['fwd_sign_10d_lag5', 'ret_5d', 'horizon_agree_lag5', 'fwd_sign_3d_lag5', 'ticker_ret_rank']
+2026-03-27 23:02:23 - boost_accuracy - INFO - train_static:840 -   [Step B] SMOTE...
+2026-03-27 23:02:23 - boost_accuracy - INFO - train_static:844 - 
+  [Step C] Hyperparameter optimisation...
+2026-03-27 23:02:23 - boost_accuracy - INFO - optuna_tune_xgb:497 -   Running Optuna XGB search (50 trials, 5-fold TSS)...
+2026-03-27 23:04:33 - boost_accuracy - INFO - optuna_tune_xgb:543 -   Best Optuna F1=0.7093 | params: {'n_estimators': 200, 'learning_rate': 0.05853129748803185, 'max_depth': 3, 'min_child_weight': 29, 'subsample': 0.8957657734689148, 'colsample_bytree': 0.874438208342672, 'reg_alpha': 0.010705359628967162, 'reg_lambda': 2.458632921106544, 'scale_pos_weight': 1.470184432266808}
+2026-03-27 23:04:33 - boost_accuracy - INFO - optuna_tune_lgb:559 -   Running Optuna LGB search (50 trials, 5-fold TSS)...
+2026-03-27 23:08:31 - boost_accuracy - INFO - run:1301 - =================================================================
+2026-03-27 23:08:31 - boost_accuracy - INFO - run:1302 - ACCURACY BOOSTER — Targeting 70%+ F1
+2026-03-27 23:08:31 - boost_accuracy - INFO - run:1303 - Timestamp: 2026-03-27T23:08:31.939977
+2026-03-27 23:08:31 - boost_accuracy - INFO - run:1304 - =================================================================
+2026-03-27 23:08:31 - boost_accuracy - INFO - load:748 - Loading data...
+2026-03-27 23:08:32 - boost_accuracy - INFO - load:756 -   156,174 rows | 297 tickers | BUY rate=0.427
+2026-03-27 23:08:32 - boost_accuracy - INFO - prepare:770 - Applying liquidity filter...
+2026-03-27 23:08:32 - boost_accuracy - INFO - filter_liquid:719 - [Liquidity] 297 → 237 tickers (removed 60 illiquid)
+2026-03-27 23:08:32 - boost_accuracy - INFO - prepare:773 - Building enhanced features...
+2026-03-27 23:08:35 - boost_accuracy - INFO - build_features:313 - [Features] Built 39 enhanced features
+2026-03-27 23:08:35 - boost_accuracy - INFO - prepare:776 - Adding multi-horizon lag features...
+2026-03-27 23:08:35 - boost_accuracy - INFO - add_multi_horizon_features:376 - [MultiHorizon] Added 3 lagged horizon agreement features (zero leakage)
+2026-03-27 23:08:35 - boost_accuracy - INFO - prepare:797 -   Total candidate features: 74
+2026-03-27 23:08:35 - boost_accuracy - INFO - split:809 -   Train=83,843  Val=27,944  Test=27,950
+2026-03-27 23:08:35 - boost_accuracy - INFO - train_static:822 - 
+=================================================================
+2026-03-27 23:08:35 - boost_accuracy - INFO - train_static:823 - PART 1: STATIC MODELS (Optuna-tuned + Stacked)
+2026-03-27 23:08:35 - boost_accuracy - INFO - train_static:824 - =================================================================
+2026-03-27 23:08:35 - boost_accuracy - INFO - train_static:831 -   Class imbalance ratio: 1.47
+2026-03-27 23:08:35 - boost_accuracy - INFO - train_static:834 - 
+  [Step A] Feature selection...
+2026-03-27 23:08:45 - boost_accuracy - INFO - select_features:476 -   Feature selection: 74 → 9 features
+2026-03-27 23:08:45 - boost_accuracy - INFO - select_features:477 -   Top 5: ['fwd_sign_10d_lag5', 'ret_5d', 'horizon_agree_lag5', 'fwd_sign_3d_lag5', 'ticker_ret_rank']
+2026-03-27 23:08:45 - boost_accuracy - INFO - train_static:840 -   [Step B] SMOTE...
+2026-03-27 23:08:45 - boost_accuracy - INFO - train_static:844 - 
+  [Step C] Hyperparameter optimisation...
+2026-03-27 23:08:45 - boost_accuracy - INFO - optuna_tune_xgb:497 -   Running Optuna XGB search (50 trials, 5-fold TSS)...
+2026-03-27 23:11:20 - boost_accuracy - INFO - optuna_tune_xgb:543 -   Best Optuna F1=0.7093 | params: {'n_estimators': 200, 'learning_rate': 0.05853129748803185, 'max_depth': 3, 'min_child_weight': 29, 'subsample': 0.8957657734689148, 'colsample_bytree': 0.874438208342672, 'reg_alpha': 0.010705359628967162, 'reg_lambda': 2.458632921106544, 'scale_pos_weight': 1.470184432266808}
+2026-03-27 23:11:20 - boost_accuracy - INFO - optuna_tune_lgb:559 -   Running Optuna LGB search (50 trials, 5-fold TSS)...
+2026-03-27 23:17:46 - boost_accuracy - INFO - optuna_tune_lgb:604 -   Best Optuna F1=0.7096 | params: {'n_estimators': 200, 'learning_rate': 0.015703008378806716, 'num_leaves': 17, 'min_child_samples': 23, 'subsample': 0.7554709158757928, 'colsample_bytree': 0.6356745158869479, 'reg_alpha': 0.4544383960336014, 'reg_lambda': 1.1369027867815908, 'scale_pos_weight': 1.470184432266808}
+2026-03-27 23:17:46 - boost_accuracy - INFO - train_static:876 - 
+  Training XGBoost...
+2026-03-27 23:18:34 - boost_accuracy - INFO - compute_metrics:404 -   ✅ Static XGBoost (t=0.535)                       F1=0.7323  Acc=0.7403  P=0.7046  R=0.7623  AUC=0.8305143118021329
+2026-03-27 23:18:34 - boost_accuracy - INFO - train_static:876 - 
+  Training LightGBM...
+2026-03-27 23:19:19 - boost_accuracy - INFO - compute_metrics:404 -   ✅ Static LightGBM (t=0.553)                      F1=0.7248  Acc=0.7392  P=0.7131  R=0.7370  AUC=0.8298818931509755
+2026-03-27 23:19:19 - boost_accuracy - INFO - train_static:876 - 
+  Training RF...
+2026-03-27 23:20:27 - boost_accuracy - INFO - compute_metrics:404 -   ✅ Static RF (t=0.480)                            F1=0.7323  Acc=0.7421  P=0.7091  R=0.7572  AUC=0.8307879847092147
+2026-03-27 23:20:27 - boost_accuracy - INFO - train_static:893 - 
+  [Step D] Stacked meta-learner...
+2026-03-27 23:20:27 - boost_accuracy - INFO - build_stacked_model:623 -   Building stacked meta-learner...
+2026-03-27 23:21:04 - boost_accuracy - INFO - build_stacked_model:667 -   Meta-learner trained successfully
+2026-03-27 23:22:07 - boost_accuracy - INFO - compute_metrics:404 -   ✅ Static Stacked (t=0.550)                       F1=0.7231  Acc=0.7385  P=0.7138  R=0.7326  AUC=0.8280244575404212
+2026-03-27 23:22:07 - boost_accuracy - INFO - train_static:961 -   Updated /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m1_model.pkl
+2026-03-27 23:22:07 - boost_accuracy - INFO - train_static:961 -   Updated /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m2_model.pkl
+2026-03-27 23:22:07 - boost_accuracy - INFO - train_static:961 -   Updated /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m3_model.pkl
+2026-03-27 23:22:07 - boost_accuracy - INFO - train_adaptive:968 - 
+=================================================================
+2026-03-27 23:22:07 - boost_accuracy - INFO - train_adaptive:969 - PART 2: ADAPTIVE MODELS (Optuna per window)
+2026-03-27 23:22:07 - boost_accuracy - INFO - train_adaptive:970 - =================================================================
+2026-03-27 23:22:07 - boost_accuracy - INFO - train_adaptive:986 -   10 adaptive windows: 2009 → 2024
+2026-03-27 23:22:07 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2009 | M4_XGB     ✅ F1=0.7905  Acc=0.7895
+2026-03-27 23:22:08 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2009 | M5_RF      ✅ F1=0.8311  Acc=0.8230
+2026-03-27 23:22:08 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2009 | M6_LGB     ✅ F1=0.8295  Acc=0.8230
+2026-03-27 23:22:08 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2010 | M4_XGB     ✅ F1=0.7024  Acc=0.7382
+2026-03-27 23:22:08 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2010 | M5_RF      ✅ F1=0.7115  Acc=0.7425
+2026-03-27 23:22:09 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2010 | M6_LGB     🟡 F1=0.6990  Acc=0.7339
+2026-03-27 23:22:09 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2011 | M4_XGB     ✅ F1=0.7823  Acc=0.7479
+2026-03-27 23:22:10 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2011 | M5_RF      ✅ F1=0.7668  Acc=0.7479
+2026-03-27 23:22:11 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2011 | M6_LGB     ✅ F1=0.7778  Acc=0.7778
+2026-03-27 23:22:11 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2012 | M4_XGB     ✅ F1=0.7273  Acc=0.7361
+2026-03-27 23:22:11 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2012 | M5_RF      ✅ F1=0.7079  Acc=0.7593
+2026-03-27 23:22:12 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2012 | M6_LGB     ✅ F1=0.7120  Acc=0.7454
+2026-03-27 23:22:13 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2014 | M4_XGB     ✅ F1=0.7802  Acc=0.7970
+2026-03-27 23:22:13 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2014 | M5_RF      ✅ F1=0.7471  Acc=0.7766
+2026-03-27 23:22:15 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2014 | M6_LGB     ✅ F1=0.8081  Acc=0.8071
+2026-03-27 23:22:15 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2015 | M4_XGB     ✅ F1=0.7543  Acc=0.7701
+2026-03-27 23:22:16 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2015 | M5_RF      ✅ F1=0.8249  Acc=0.8342
+2026-03-27 23:22:17 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2015 | M6_LGB     ✅ F1=0.7673  Acc=0.8021
+2026-03-27 23:22:17 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2021 | M4_XGB     ✅ F1=0.7026  Acc=0.7354
+2026-03-27 23:22:18 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2021 | M5_RF      ✅ F1=0.7006  Acc=0.7364
+2026-03-27 23:22:19 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2021 | M6_LGB     🟡 F1=0.6984  Acc=0.7374
+2026-03-27 23:22:19 - boost_accuracy - INFO - optuna_tune_xgb:497 -   Running Optuna XGB search (30 trials, 3-fold TSS)...
+2026-03-27 23:23:01 - boost_accuracy - INFO - optuna_tune_xgb:543 -   Best Optuna F1=0.7202 | params: {'n_estimators': 250, 'learning_rate': 0.03127353036780371, 'max_depth': 3, 'min_child_weight': 28, 'subsample': 0.7035119926400067, 'colsample_bytree': 0.831261142176991, 'reg_alpha': 0.0420167205437253, 'reg_lambda': 1.6559149440361902, 'scale_pos_weight': 1.2616097133558644}
+2026-03-27 23:23:05 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2022 | M4_XGB     🟡 F1=0.6823  Acc=0.7362
+2026-03-27 23:23:13 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2022 | M5_RF      🟡 F1=0.6751  Acc=0.7495
+2026-03-27 23:23:13 - boost_accuracy - INFO - optuna_tune_lgb:559 -   Running Optuna LGB search (30 trials, 3-fold TSS)...
+2026-03-27 23:25:18 - boost_accuracy - INFO - optuna_tune_lgb:604 -   Best Optuna F1=0.7211 | params: {'n_estimators': 250, 'learning_rate': 0.012471051051297928, 'num_leaves': 18, 'min_child_samples': 37, 'subsample': 0.8660698517703787, 'colsample_bytree': 0.8238527920609898, 'reg_alpha': 0.052363659755866716, 'reg_lambda': 2.1092496987907685, 'scale_pos_weight': 1.2616097133558644}
+2026-03-27 23:25:23 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2022 | M6_LGB     🟡 F1=0.6800  Acc=0.7442
+2026-03-27 23:25:23 - boost_accuracy - INFO - optuna_tune_xgb:497 -   Running Optuna XGB search (30 trials, 3-fold TSS)...
+2026-03-27 23:26:16 - boost_accuracy - INFO - optuna_tune_xgb:543 -   Best Optuna F1=0.7048 | params: {'n_estimators': 200, 'learning_rate': 0.012623784345309832, 'max_depth': 5, 'min_child_weight': 15, 'subsample': 0.7422993282294453, 'colsample_bytree': 0.6969512804076956, 'reg_alpha': 0.7214345438233329, 'reg_lambda': 1.416518789184068, 'scale_pos_weight': 1.4564691656590085}
+2026-03-27 23:26:33 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2023 | M4_XGB     🟡 F1=0.6982  Acc=0.7621
+2026-03-27 23:26:55 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2023 | M5_RF      🟡 F1=0.6929  Acc=0.7629
+2026-03-27 23:26:55 - boost_accuracy - INFO - optuna_tune_lgb:559 -   Running Optuna LGB search (30 trials, 3-fold TSS)...
+2026-03-27 23:29:20 - boost_accuracy - INFO - optuna_tune_lgb:604 -   Best Optuna F1=0.7054 | params: {'n_estimators': 200, 'learning_rate': 0.018471509204022667, 'num_leaves': 15, 'min_child_samples': 24, 'subsample': 0.7061185906770829, 'colsample_bytree': 0.6907828875822715, 'reg_alpha': 0.07520735845066469, 'reg_lambda': 2.105334209577615, 'scale_pos_weight': 1.4564691656590085}
+2026-03-27 23:29:34 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2023 | M6_LGB     🟡 F1=0.6959  Acc=0.7624
+2026-03-27 23:29:34 - boost_accuracy - INFO - optuna_tune_xgb:497 -   Running Optuna XGB search (30 trials, 3-fold TSS)...
+2026-03-27 23:30:33 - boost_accuracy - INFO - optuna_tune_xgb:543 -   Best Optuna F1=0.7123 | params: {'n_estimators': 300, 'learning_rate': 0.010126449429760409, 'max_depth': 4, 'min_child_weight': 7, 'subsample': 0.8052750798452709, 'colsample_bytree': 0.6045761095317055, 'reg_alpha': 0.22351684369935623, 'reg_lambda': 0.6309920895963583, 'scale_pos_weight': 1.4562419108130369}
+2026-03-27 23:31:02 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2024 | M4_XGB     ✅ F1=0.7291  Acc=0.7393
+2026-03-27 23:31:42 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2024 | M5_RF      ✅ F1=0.7235  Acc=0.7477
+2026-03-27 23:31:42 - boost_accuracy - INFO - optuna_tune_lgb:559 -   Running Optuna LGB search (30 trials, 3-fold TSS)...
+2026-03-27 23:34:58 - boost_accuracy - INFO - optuna_tune_lgb:604 -   Best Optuna F1=0.7122 | params: {'n_estimators': 200, 'learning_rate': 0.015703008378806716, 'num_leaves': 17, 'min_child_samples': 23, 'subsample': 0.7554709158757928, 'colsample_bytree': 0.6356745158869479, 'reg_alpha': 0.4544383960336014, 'reg_lambda': 1.1369027867815908, 'scale_pos_weight': 1.4562419108130369}
+2026-03-27 23:35:24 - boost_accuracy - INFO - train_adaptive:1068 -   Year 2024 | M6_LGB     ✅ F1=0.7296  Acc=0.7402
+2026-03-27 23:35:24 - boost_accuracy - INFO - train_adaptive:1096 -   ✅ ADAPTIVE AGG [M4_XGB]: F1=0.7349  Acc=0.7552
+2026-03-27 23:35:24 - boost_accuracy - INFO - train_adaptive:1096 -   ✅ ADAPTIVE AGG [M5_RF]: F1=0.7381  Acc=0.7680
+2026-03-27 23:35:24 - boost_accuracy - INFO - train_adaptive:1096 -   ✅ ADAPTIVE AGG [M6_LGB]: F1=0.7398  Acc=0.7673
+2026-03-27 23:35:24 - boost_accuracy - INFO - train_adaptive:1116 -   Updated adaptive compat: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m4_2024_model.pkl
+2026-03-27 23:35:24 - boost_accuracy - INFO - train_adaptive:1116 -   Updated adaptive compat: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m5_2024_model.pkl
+2026-03-27 23:35:24 - boost_accuracy - INFO - train_adaptive:1116 -   Updated adaptive compat: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/adaptive/m6_2024_model.pkl
+2026-03-27 23:35:24 - boost_accuracy - INFO - train_regime:1123 - 
+=================================================================
+2026-03-27 23:35:24 - boost_accuracy - INFO - train_regime:1124 - PART 3: REGIME-SPECIFIC MODELS (with calibration)
+2026-03-27 23:35:24 - boost_accuracy - INFO - train_regime:1125 - =================================================================
+2026-03-27 23:35:24 - boost_accuracy - INFO - train_regime:1131 - 
+  Regime: Stable
+2026-03-27 23:35:26 - boost_accuracy - INFO - optuna_tune_xgb:497 -   Running Optuna XGB search (30 trials, 3-fold TSS)...
+2026-03-27 23:36:04 - boost_accuracy - INFO - optuna_tune_xgb:543 -   Best Optuna F1=0.7318 | params: {'n_estimators': 350, 'learning_rate': 0.017069006906602357, 'max_depth': 3, 'min_child_weight': 15, 'subsample': 0.7884566157820295, 'colsample_bytree': 0.7203373386524412, 'reg_alpha': 0.42031180123474743, 'reg_lambda': 3.3984905884296075, 'scale_pos_weight': 1.35655560363479}
+2026-03-27 23:36:04 - boost_accuracy - INFO - train_regime:1209 -   Calibrated Stable model
+2026-03-27 23:36:05 - boost_accuracy - INFO - compute_metrics:404 -   ✅ Stable (t=0.505)                               F1=0.7318  Acc=0.7535  P=0.7565  R=0.7087  AUC=0.8391919821707763
+2026-03-27 23:36:05 - boost_accuracy - INFO - train_regime:1131 - 
+  Regime: Recovery
+2026-03-27 23:36:06 - boost_accuracy - INFO - optuna_tune_xgb:497 -   Running Optuna XGB search (30 trials, 3-fold TSS)...
+2026-03-27 23:36:45 - boost_accuracy - INFO - optuna_tune_xgb:543 -   Best Optuna F1=0.6962 | params: {'n_estimators': 350, 'learning_rate': 0.01094335702058875, 'max_depth': 3, 'min_child_weight': 6, 'subsample': 0.9316754076154603, 'colsample_bytree': 0.9340115203730995, 'reg_alpha': 0.6422637576165698, 'reg_lambda': 4.933794288105936, 'scale_pos_weight': 1.5028874372810754}
+2026-03-27 23:36:45 - boost_accuracy - INFO - train_regime:1209 -   Calibrated Recovery model
+2026-03-27 23:36:45 - boost_accuracy - INFO - compute_metrics:404 -   🟡 Recovery (t=0.418)                             F1=0.6996  Acc=0.6974  P=0.6493  R=0.7583  AUC=0.7981620570114802
+2026-03-27 23:36:45 - boost_accuracy - INFO - train_regime:1131 - 
+  Regime: Crisis
+2026-03-27 23:36:47 - boost_accuracy - INFO - optuna_tune_xgb:497 -   Running Optuna XGB search (30 trials, 3-fold TSS)...
+2026-03-27 23:37:34 - boost_accuracy - INFO - optuna_tune_xgb:543 -   Best Optuna F1=0.6806 | params: {'n_estimators': 250, 'learning_rate': 0.022161630268817983, 'max_depth': 4, 'min_child_weight': 23, 'subsample': 0.8069679761844057, 'colsample_bytree': 0.9904652084965959, 'reg_alpha': 0.0781950216744628, 'reg_lambda': 0.8940976502741861, 'scale_pos_weight': 1.501659184071833}
+2026-03-27 23:37:34 - boost_accuracy - INFO - train_regime:1209 -   Calibrated Crisis model
+2026-03-27 23:37:34 - boost_accuracy - INFO - compute_metrics:404 -   🟡 Crisis (t=0.464)                               F1=0.6805  Acc=0.7645  P=0.7451  R=0.6263  AUC=0.8455484394732095
+2026-03-27 23:37:34 - boost_accuracy - INFO - run:1316 - 
+=================================================================
+2026-03-27 23:37:34 - boost_accuracy - INFO - run:1317 - FINAL RESULTS SUMMARY
+2026-03-27 23:37:34 - boost_accuracy - INFO - run:1318 - =================================================================
+2026-03-27 23:37:34 - boost_accuracy - INFO - run:1334 -   ✅ 70%+  M6_LGB                            F1=0.7398  Acc=0.7673  AUC=0.8608
+2026-03-27 23:37:34 - boost_accuracy - INFO - run:1334 -   ✅ 70%+  M5_RF                             F1=0.7381  Acc=0.7680  AUC=0.8655
+2026-03-27 23:37:34 - boost_accuracy - INFO - run:1334 -   ✅ 70%+  M4_XGB                            F1=0.7349  Acc=0.7552  AUC=0.8635
+2026-03-27 23:37:34 - boost_accuracy - INFO - run:1334 -   ✅ 70%+  static_RF                         F1=0.7323  Acc=0.7421  AUC=0.8308
+2026-03-27 23:37:34 - boost_accuracy - INFO - run:1334 -   ✅ 70%+  static_XGBoost                    F1=0.7323  Acc=0.7403  AUC=0.8305
+2026-03-27 23:37:34 - boost_accuracy - INFO - run:1334 -   ✅ 70%+  Stable                            F1=0.7318  Acc=0.7535  AUC=0.8392
+2026-03-27 23:37:34 - boost_accuracy - INFO - run:1334 -   ✅ 70%+  static_LightGBM                   F1=0.7248  Acc=0.7392  AUC=0.8299
+2026-03-27 23:37:34 - boost_accuracy - INFO - run:1334 -   ✅ 70%+  static_Stacked                    F1=0.7231  Acc=0.7385  AUC=0.8280
+2026-03-27 23:37:34 - boost_accuracy - INFO - run:1334 -   🟡 63%+  Recovery                          F1=0.6996  Acc=0.6974  AUC=0.7982
+2026-03-27 23:37:34 - boost_accuracy - INFO - run:1334 -   🟡 63%+  Crisis                            F1=0.6805  Acc=0.7645  AUC=0.8455
+2026-03-27 23:37:34 - boost_accuracy - INFO - run:1339 - 
+  🎯 70% F1 TARGET HIT BY: ['M6_LGB', 'M5_RF', 'M4_XGB', 'static_RF', 'static_XGBoost', 'Stable', 'static_LightGBM', 'static_Stacked']
+2026-03-27 23:37:34 - boost_accuracy - INFO - run:1375 - 
+  Results: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/boost_results.json
+2026-03-27 23:37:35 - boost_accuracy - INFO - plot:1296 -   Plots saved: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/boosted
+2026-03-27 23:37:35 - boost_accuracy - INFO - run:1378 - 
+✅  DONE  (took 0:29:03.141224)
+

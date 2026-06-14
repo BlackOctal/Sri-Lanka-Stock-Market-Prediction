@@ -1,0 +1,132 @@
+{
+  "timestamp": "2026-03-22T16:46:44.849432",
+  "aggregated_metrics": {
+    "initial_capital": 100000.0,
+    "final_value": 755128.3200000001,
+    "total_return": 6.5512832,
+    "total_return_pct": 655.12832,
+    "win_rate": 0.6517088601381015,
+    "win_rate_pct": 65.17088601381015,
+    "max_drawdown": -0.07480153099745736,
+    "max_drawdown_pct": -7.480153099745736,
+    "sharpe_ratio": 5.750418460351782,
+    "num_stocks": 5
+  },
+  "detailed_results": [
+    {
+      "ticker": "BERUWALA RESORTS",
+      "metrics": {
+        "initial_capital": 100000.0,
+        "final_value": 24253165.999999985,
+        "total_return": 10,
+        "total_return_pct": 1000,
+        "annualized_return": 6.986285191643912,
+        "annualized_return_pct": 698.6285191643912,
+        "num_trades": 53,
+        "winning_trades": 37,
+        "win_rate": 0.6981132075471698,
+        "win_rate_pct": 69.81132075471697,
+        "max_drawdown": 0.0,
+        "max_drawdown_pct": 0.0,
+        "volatility": 6.434943082063293,
+        "sharpe_ratio": 1.0856794073466518,
+        "buy_hold_return": 1.7099995499977503,
+        "buy_hold_return_pct": 170.999954999775,
+        "outperformance": 239.8216604500021,
+        "outperformance_pct": 23982.16604500021
+      }
+    },
+    {
+      "ticker": "VALLIBEL",
+      "metrics": {
+        "initial_capital": 100000.0,
+        "final_value": 194435.50000000006,
+        "total_return": 0.9443550000000006,
+        "total_return_pct": 94.43550000000006,
+        "annualized_return": 0.2851069833635591,
+        "annualized_return_pct": 28.51069833635591,
+        "num_trades": 83,
+        "winning_trades": 43,
+        "win_rate": 0.5180722891566265,
+        "win_rate_pct": 51.80722891566265,
+        "max_drawdown": -0.1361202379469885,
+        "max_drawdown_pct": -13.61202379469885,
+        "volatility": 0.14860795865219142,
+        "sharpe_ratio": 1.9185175945444213,
+        "buy_hold_return": 0.27298783042803015,
+        "buy_hold_return_pct": 27.298783042803016,
+        "outperformance": 0.6713671695719705,
+        "outperformance_pct": 67.13671695719705
+      }
+    },
+    {
+      "ticker": "INDUSTRIAL ASPH.",
+      "metrics": {
+        "initial_capital": 100000.0,
+        "final_value": 1222950062.2000003,
+        "total_return": 10,
+        "total_return_pct": 1000,
+        "annualized_return": 27.36536863686431,
+        "annualized_return_pct": 2736.536863686431,
+        "num_trades": 43,
+        "winning_trades": 31,
+        "win_rate": 0.7209302325581395,
+        "win_rate_pct": 72.09302325581395,
+        "max_drawdown": 0.0,
+        "max_drawdown_pct": 0.0,
+        "volatility": 1.197053753795884,
+        "sharpe_ratio": 22.86060133063208,
+        "buy_hold_return": -0.5277776388881944,
+        "buy_hold_return_pct": -52.77776388881944,
+        "outperformance": 12229.028399638892,
+        "outperformance_pct": 1222902.8399638892
+      }
+    },
+    {
+      "ticker": "MARAWILA RESORTS",
+      "metrics": {
+        "initial_capital": 100000.0,
+        "final_value": 3826556.5,
+        "total_return": 10,
+        "total_return_pct": 1000,
+        "annualized_return": 2.97100444848234,
+        "annualized_return_pct": 297.100444848234,
+        "num_trades": 56,
+        "winning_trades": 34,
+        "win_rate": 0.6071428571428571,
+        "win_rate_pct": 60.71428571428571,
+        "max_drawdown": -0.1965837383301094,
+        "max_drawdown_pct": -19.658373833010938,
+        "volatility": 6.139416018484969,
+        "sharpe_ratio": 0.48392297240275606,
+        "buy_hold_return": 0.755126694814403,
+        "buy_hold_return_pct": 75.5126694814403,
+        "outperformance": 36.5104383051856,
+        "outperformance_pct": 3651.0438305185603
+      }
+    },
+    {
+      "ticker": "AMANA BANK",
+      "metrics": {
+        "initial_capital": 100000.0,
+        "final_value": 281206.1000000001,
+        "total_return": 1.812061000000001,
+        "total_return_pct": 181.2061000000001,
+        "annualized_return": 0.4813921395151568,
+        "annualized_return_pct": 48.13921395151568,
+        "num_trades": 28,
+        "winning_trades": 20,
+        "win_rate": 0.7142857142857143,
+        "win_rate_pct": 71.42857142857143,
+        "max_drawdown": -0.04130367871018888,
+        "max_drawdown_pct": -4.130367871018889,
+        "volatility": 0.20029872214880756,
+        "sharpe_ratio": 2.4033709968330053,
+        "buy_hold_return": 4.462790462790463,
+        "buy_hold_return_pct": 446.27904627904627,
+        "outperformance": -2.650729462790462,
+        "outperformance_pct": -265.0729462790462
+      }
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "timestamp": "2026-03-24T12:57:22.351617",
+  "static_models": [
+    {
+      "model": "XGBoost",
+      "model_id": "M1",
+      "type": "static",
+      "accuracy": 0.7403,
+      "precision": 0.7046,
+      "recall": 0.7623,
+      "f1_score": 0.7323,
+      "auc_roc": 0.8305,
+      "plots": {
+        "model_metrics": "plots/m1/model_metrics.png"
+      }
+    },
+    {
+      "model": "LightGBM",
+      "model_id": "M2",
+      "type": "static",
+      "accuracy": 0.7392,
+      "precision": 0.7131,
+      "recall": 0.737,
+      "f1_score": 0.7248,
+      "auc_roc": 0.8299,
+      "plots": {
+        "model_metrics": "plots/m2/model_metrics.png"
+      }
+    },
+    {
+      "model": "RF",
+      "model_id": "M3",
+      "type": "static",
+      "accuracy": 0.7421,
+      "precision": 0.7091,
+      "recall": 0.7572,
+      "f1_score": 0.7323,
+      "auc_roc": 0.8308,
+      "plots": {
+        "model_metrics": "plots/m3/model_metrics.png"
+      }
+    }
+  ],
+  "adaptive_models": [
+    {
+      "model": "M4 XGB",
+      "model_id": "M4",
+      "type": "adaptive",
+      "accuracy": 0.7552,
+      "f1_score": 0.7349,
+      "auc_roc": 0.8635,
+      "plots": {
+        "accuracy_per_year": "plots/adaptive/m4/accuracy_per_year.png",
+        "f1_trend": "plots/adaptive/m4/f1_trend.png"
+      }
+    },
+    {
+      "model": "M5 RF",
+      "model_id": "M5",
+      "type": "adaptive",
+      "accuracy": 0.768,
+      "f1_score": 0.7381,
+      "auc_roc": 0.8655,
+      "plots": {
+        "accuracy_per_year": "plots/adaptive/m5/accuracy_per_year.png",
+        "f1_trend": "plots/adaptive/m5/f1_trend.png"
+      }
+    },
+    {
+      "model": "M6 LGB",
+      "model_id": "M6",
+      "type": "adaptive",
+      "accuracy": 0.7673,
+      "f1_score": 0.7398,
+      "auc_roc": 0.8608,
+      "plots": {
+        "accuracy_per_year": "plots/adaptive/m6/accuracy_per_year.png",
+        "f1_trend": "plots/adaptive/m6/f1_trend.png"
+      }
+    }
+  ],
+  "summary": {
+    "static_avg_f1": 0.7298,
+    "adaptive_avg_f1": 0.7376,
+    "best_static": {
+      "model": "XGBoost",
+      "accuracy": 0.7403,
+      "precision": 0.7046,
+      "recall": 0.7623,
+      "f1_score": 0.7323,
+      "auc_roc": 0.8305
+    },
+    "best_adaptive": {
+      "model": "M6 LGB",
+      "accuracy": 0.7673,
+      "f1_score": 0.7398,
+      "auc_roc": 0.8608
+    }
+  },
+  "boosted_generated": "2026-03-26T15:40:33.551546"
+}

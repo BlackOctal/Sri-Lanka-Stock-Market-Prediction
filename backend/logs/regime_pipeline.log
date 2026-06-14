@@ -1,0 +1,172 @@
+2026-03-22 16:15:55 - regime_pipeline - INFO - run:336 - ============================================================
+2026-03-22 16:15:55 - regime_pipeline - INFO - run:337 - REGIME-BASED ML PIPELINE — START
+2026-03-22 16:15:55 - regime_pipeline - INFO - run:338 - Timestamp: 2026-03-22T16:15:55.100897
+2026-03-22 16:15:55 - regime_pipeline - INFO - run:339 - ============================================================
+2026-03-22 16:15:55 - regime_pipeline - INFO - load_and_label:92 - ============================================================
+2026-03-22 16:15:55 - regime_pipeline - INFO - load_and_label:93 - STEP 1: Loading processed data
+2026-03-22 16:15:55 - regime_pipeline - INFO - load_and_label:94 - ============================================================
+2026-03-22 16:15:55 - regime_pipeline - INFO - load_and_label:120 -   Market_Regime column already present in processed CSV — re-using stored thresholds.
+2026-03-22 16:15:55 - regime_pipeline - INFO - load_and_label:169 - 
+  Train: 94,417 rows (2007-01-02 – 2023-06-08)
+2026-03-22 16:15:55 - regime_pipeline - INFO - load_and_label:173 -   Test:  62,945 rows (2023-06-08 – 2024-12-30)
+2026-03-22 16:15:55 - regime_pipeline - INFO - load_and_label:181 - 
+  Train regime distribution:
+Market_Regime
+Recovery    32117
+Crisis      31612
+Stable      30688
+2026-03-22 16:15:55 - regime_pipeline - INFO - load_and_label:181 - 
+  Test regime distribution:
+Market_Regime
+Stable      39304
+Recovery    16674
+Crisis       6967
+2026-03-22 16:15:55 - regime_pipeline - INFO - run_all_modes:200 - 
+────────────────────────────────────────────────────────────
+2026-03-22 16:15:55 - regime_pipeline - INFO - run_all_modes:201 - MODE 1: Baseline — existing features, no regime
+2026-03-22 16:15:55 - regime_pipeline - INFO - run_all_modes:202 - ────────────────────────────────────────────────────────────
+2026-03-22 16:17:34 - regime_pipeline - INFO - run_all_modes:207 - 
+────────────────────────────────────────────────────────────
+2026-03-22 16:17:34 - regime_pipeline - INFO - run_all_modes:208 - MODE 2: Global model + regime one-hot features
+2026-03-22 16:17:34 - regime_pipeline - INFO - run_all_modes:209 - ────────────────────────────────────────────────────────────
+2026-03-22 16:19:10 - regime_pipeline - INFO - run_all_modes:214 - 
+────────────────────────────────────────────────────────────
+2026-03-22 16:19:10 - regime_pipeline - INFO - run_all_modes:215 - MODE 3: Per-regime static models
+2026-03-22 16:19:10 - regime_pipeline - INFO - run_all_modes:216 - ────────────────────────────────────────────────────────────
+2026-03-22 16:21:07 - regime_pipeline - INFO - run_all_modes:221 - 
+────────────────────────────────────────────────────────────
+2026-03-22 16:21:07 - regime_pipeline - INFO - run_all_modes:222 - MODE 4: Per-regime adaptive models
+2026-03-22 16:21:07 - regime_pipeline - INFO - run_all_modes:223 - ────────────────────────────────────────────────────────────
+2026-03-22 16:26:03 - regime_pipeline - INFO - evaluate_and_save:236 - 
+============================================================
+2026-03-22 16:26:03 - regime_pipeline - INFO - evaluate_and_save:237 - STEP 5: Evaluation & comparison
+2026-03-22 16:26:03 - regime_pipeline - INFO - evaluate_and_save:238 - ============================================================
+2026-03-22 16:26:03 - regime_pipeline - INFO - evaluate_and_save:242 - 
+Computing per-regime feature importance...
+2026-03-22 16:26:08 - regime_pipeline - INFO - run_experiment3:265 - 
+============================================================
+2026-03-22 16:26:08 - regime_pipeline - INFO - run_experiment3:266 - STEP 6: Experiment 3 — per-regime model evaluation
+2026-03-22 16:26:08 - regime_pipeline - INFO - run_experiment3:267 - ============================================================
+2026-03-22 16:26:08 - regime_pipeline - INFO - run_experiment3:279 -   Loaded model: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m2_model.pkl
+2026-03-22 16:33:33 - regime_pipeline - INFO - run:366 - ============================================================
+2026-03-22 16:33:33 - regime_pipeline - INFO - run:367 - REGIME-BASED ML PIPELINE — START
+2026-03-22 16:33:33 - regime_pipeline - INFO - run:368 - Timestamp: 2026-03-22T16:33:33.286049
+2026-03-22 16:33:33 - regime_pipeline - INFO - run:369 - ============================================================
+2026-03-22 16:33:33 - regime_pipeline - INFO - load_and_label:93 - ============================================================
+2026-03-22 16:33:33 - regime_pipeline - INFO - load_and_label:94 - STEP 1: Loading processed data
+2026-03-22 16:33:33 - regime_pipeline - INFO - load_and_label:95 - ============================================================
+2026-03-22 16:33:33 - regime_pipeline - INFO - load_and_label:121 -   Market_Regime column already present in processed CSV — re-using stored thresholds.
+2026-03-22 16:33:33 - regime_pipeline - INFO - load_and_label:170 - 
+  Train: 94,417 rows (2007-01-02 to 2023-06-08)
+2026-03-22 16:33:33 - regime_pipeline - INFO - load_and_label:174 -   Test:  62,945 rows (2023-06-08 to 2024-12-30)
+2026-03-22 16:33:33 - regime_pipeline - INFO - load_and_label:181 - 
+  Train regime distribution:
+Market_Regime
+Recovery    32117
+Crisis      31612
+Stable      30688
+2026-03-22 16:33:33 - regime_pipeline - INFO - load_and_label:181 - 
+  Test regime distribution:
+Market_Regime
+Stable      39304
+Recovery    16674
+Crisis       6967
+2026-03-22 16:33:33 - regime_pipeline - INFO - run_all_modes:200 - 
+------------------------------------------------------------
+2026-03-22 16:33:33 - regime_pipeline - INFO - run_all_modes:201 - MODE 1: Baseline — existing features, no regime
+2026-03-22 16:33:33 - regime_pipeline - INFO - run_all_modes:202 - ------------------------------------------------------------
+2026-03-22 16:35:12 - regime_pipeline - INFO - run_all_modes:207 - 
+------------------------------------------------------------
+2026-03-22 16:35:12 - regime_pipeline - INFO - run_all_modes:208 - MODE 2: Global model + regime one-hot features
+2026-03-22 16:35:12 - regime_pipeline - INFO - run_all_modes:209 - ------------------------------------------------------------
+2026-03-22 16:37:11 - regime_pipeline - INFO - run_all_modes:214 - 
+------------------------------------------------------------
+2026-03-22 16:37:11 - regime_pipeline - INFO - run_all_modes:215 - MODE 3: Per-regime static models
+2026-03-22 16:37:11 - regime_pipeline - INFO - run_all_modes:216 - ------------------------------------------------------------
+2026-03-22 16:39:03 - regime_pipeline - INFO - run_all_modes:221 - 
+------------------------------------------------------------
+2026-03-22 16:39:03 - regime_pipeline - INFO - run_all_modes:222 - MODE 4: Per-regime adaptive models
+2026-03-22 16:39:03 - regime_pipeline - INFO - run_all_modes:223 - ------------------------------------------------------------
+2026-03-22 16:43:26 - regime_pipeline - INFO - evaluate_and_save:236 - 
+============================================================
+2026-03-22 16:43:26 - regime_pipeline - INFO - evaluate_and_save:237 - STEP 5: Evaluation & comparison
+2026-03-22 16:43:26 - regime_pipeline - INFO - evaluate_and_save:238 - ============================================================
+2026-03-22 16:43:26 - regime_pipeline - INFO - evaluate_and_save:242 - 
+Computing per-regime feature importance...
+2026-03-22 16:43:33 - regime_pipeline - INFO - run_experiment3:278 - 
+============================================================
+2026-03-22 16:43:33 - regime_pipeline - INFO - run_experiment3:279 - STEP 6: Experiment 3 — per-regime model evaluation
+2026-03-22 16:43:33 - regime_pipeline - INFO - run_experiment3:280 - ============================================================
+2026-03-22 16:43:33 - regime_pipeline - INFO - run_experiment3:306 -   Loaded 'Random Forest (Static)' from: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m2_model.pkl
+2026-03-22 16:43:33 - regime_pipeline - INFO - run_experiment3:341 -   Experiment 3 results saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/regime_experiment/exp3_regime_analysis.json
+2026-03-22 16:43:33 - regime_pipeline - INFO - run_experiment3:346 - 
+  Regime performance summary (Experiment 3):
+2026-03-22 16:43:33 - regime_pipeline - INFO - run_experiment3:349 -     Stable        Acc=0.5764  F1=0.4903  AUC=0.6042707181625243  n=39035
+2026-03-22 16:43:33 - regime_pipeline - INFO - run_experiment3:349 -     Recovery      Acc=0.6098  F1=0.4941  AUC=0.634662401415085  n=17440
+2026-03-22 16:43:33 - regime_pipeline - INFO - run_experiment3:349 -     Crisis        Acc=0.6816  F1=0.5760  AUC=0.7452713030974856  n=6470
+2026-03-22 16:43:33 - regime_pipeline - INFO - run_experiment3:357 - 
+  Conclusion: Model performs best during the 'Crisis' regime (F1: 0.576) and worst during 'Stable' (F1: 0.490). The model maintains broadly consistent performance across Stable, Recovery, and Crisis regimes, indicating reasonable robustness to changing volatility conditions.
+2026-03-22 16:43:33 - regime_pipeline - INFO - run:379 - 
+✅  REGIME PIPELINE COMPLETE  (took 0:10:00.670712)
+2026-03-22 16:43:33 - regime_pipeline - INFO - run:380 -     Results saved to: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/regime_experiment
+2026-03-22 16:46:44 - regime_pipeline - INFO - run:366 - ============================================================
+2026-03-22 16:46:44 - regime_pipeline - INFO - run:367 - REGIME-BASED ML PIPELINE — START
+2026-03-22 16:46:44 - regime_pipeline - INFO - run:368 - Timestamp: 2026-03-22T16:46:44.858345
+2026-03-22 16:46:44 - regime_pipeline - INFO - run:369 - ============================================================
+2026-03-22 16:46:44 - regime_pipeline - INFO - load_and_label:93 - ============================================================
+2026-03-22 16:46:44 - regime_pipeline - INFO - load_and_label:94 - STEP 1: Loading processed data
+2026-03-22 16:46:44 - regime_pipeline - INFO - load_and_label:95 - ============================================================
+2026-03-22 16:46:45 - regime_pipeline - INFO - load_and_label:121 -   Market_Regime column already present in processed CSV — re-using stored thresholds.
+2026-03-22 16:46:45 - regime_pipeline - INFO - load_and_label:170 - 
+  Train: 94,417 rows (2007-01-02 to 2023-06-08)
+2026-03-22 16:46:45 - regime_pipeline - INFO - load_and_label:174 -   Test:  62,945 rows (2023-06-08 to 2024-12-30)
+2026-03-22 16:46:45 - regime_pipeline - INFO - load_and_label:181 - 
+  Train regime distribution:
+Market_Regime
+Recovery    32117
+Crisis      31612
+Stable      30688
+2026-03-22 16:46:45 - regime_pipeline - INFO - load_and_label:181 - 
+  Test regime distribution:
+Market_Regime
+Stable      39304
+Recovery    16674
+Crisis       6967
+2026-03-22 16:46:45 - regime_pipeline - INFO - run_all_modes:200 - 
+------------------------------------------------------------
+2026-03-22 16:46:45 - regime_pipeline - INFO - run_all_modes:201 - MODE 1: Baseline — existing features, no regime
+2026-03-22 16:46:45 - regime_pipeline - INFO - run_all_modes:202 - ------------------------------------------------------------
+2026-03-22 16:48:52 - regime_pipeline - INFO - run_all_modes:207 - 
+------------------------------------------------------------
+2026-03-22 16:48:52 - regime_pipeline - INFO - run_all_modes:208 - MODE 2: Global model + regime one-hot features
+2026-03-22 16:48:52 - regime_pipeline - INFO - run_all_modes:209 - ------------------------------------------------------------
+2026-03-22 16:50:56 - regime_pipeline - INFO - run_all_modes:214 - 
+------------------------------------------------------------
+2026-03-22 16:50:56 - regime_pipeline - INFO - run_all_modes:215 - MODE 3: Per-regime static models
+2026-03-22 16:50:56 - regime_pipeline - INFO - run_all_modes:216 - ------------------------------------------------------------
+2026-03-22 16:52:57 - regime_pipeline - INFO - run_all_modes:221 - 
+------------------------------------------------------------
+2026-03-22 16:52:57 - regime_pipeline - INFO - run_all_modes:222 - MODE 4: Per-regime adaptive models
+2026-03-22 16:52:57 - regime_pipeline - INFO - run_all_modes:223 - ------------------------------------------------------------
+2026-03-22 16:57:41 - regime_pipeline - INFO - evaluate_and_save:236 - 
+============================================================
+2026-03-22 16:57:41 - regime_pipeline - INFO - evaluate_and_save:237 - STEP 5: Evaluation & comparison
+2026-03-22 16:57:41 - regime_pipeline - INFO - evaluate_and_save:238 - ============================================================
+2026-03-22 16:57:41 - regime_pipeline - INFO - evaluate_and_save:242 - 
+Computing per-regime feature importance...
+2026-03-22 16:57:45 - regime_pipeline - INFO - run_experiment3:278 - 
+============================================================
+2026-03-22 16:57:45 - regime_pipeline - INFO - run_experiment3:279 - STEP 6: Experiment 3 — per-regime model evaluation
+2026-03-22 16:57:45 - regime_pipeline - INFO - run_experiment3:280 - ============================================================
+2026-03-22 16:57:45 - regime_pipeline - INFO - run_experiment3:306 -   Loaded 'Random Forest (Static)' from: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/static/m2_model.pkl
+2026-03-22 16:57:46 - regime_pipeline - INFO - run_experiment3:341 -   Experiment 3 results saved to /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/regime_experiment/exp3_regime_analysis.json
+2026-03-22 16:57:46 - regime_pipeline - INFO - run_experiment3:346 - 
+  Regime performance summary (Experiment 3):
+2026-03-22 16:57:46 - regime_pipeline - INFO - run_experiment3:349 -     Stable        Acc=0.5764  F1=0.4903  AUC=0.6042707181625243  n=39035
+2026-03-22 16:57:46 - regime_pipeline - INFO - run_experiment3:349 -     Recovery      Acc=0.6098  F1=0.4941  AUC=0.634662401415085  n=17440
+2026-03-22 16:57:46 - regime_pipeline - INFO - run_experiment3:349 -     Crisis        Acc=0.6816  F1=0.5760  AUC=0.7452713030974856  n=6470
+2026-03-22 16:57:46 - regime_pipeline - INFO - run_experiment3:357 - 
+  Conclusion: Model performs best during the 'Crisis' regime (F1: 0.576) and worst during 'Stable' (F1: 0.490). The model maintains broadly consistent performance across Stable, Recovery, and Crisis regimes, indicating reasonable robustness to changing volatility conditions.
+2026-03-22 16:57:46 - regime_pipeline - INFO - run:379 - 
+✅  REGIME PIPELINE COMPLETE  (took 0:11:01.675672)
+2026-03-22 16:57:46 - regime_pipeline - INFO - run:380 -     Results saved to: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/regime_experiment

@@ -1,0 +1,174 @@
+2026-03-24 11:48:07 - upgrade_all - INFO - run:1022 - =================================================================
+2026-03-24 11:48:07 - upgrade_all - INFO - run:1023 - FULL SYSTEM UPGRADE — Static + Adaptive + Regime
+2026-03-24 11:48:07 - upgrade_all - INFO - run:1024 - Timestamp: 2026-03-24T11:48:07.696893
+2026-03-24 11:48:07 - upgrade_all - INFO - run:1025 - =================================================================
+2026-03-24 11:48:07 - upgrade_all - INFO - load:533 - Loading data …
+2026-03-24 11:48:08 - upgrade_all - INFO - load:541 -   157,362 rows | 297 tickers
+2026-03-24 11:48:08 - upgrade_all - INFO - prepare:546 - Adding enhanced features …
+2026-03-24 11:48:10 - upgrade_all - INFO - build_all_features:258 - [Features] Added 33 enhanced features
+2026-03-24 11:48:10 - upgrade_all - INFO - prepare:549 - Computing enhanced regime labels …
+2026-03-24 11:48:11 - upgrade_all - INFO - assign_enhanced_regime:355 - [Regime v2] Distribution:
+Market_Regime_v2
+Strong_Bull    47048
+Weak_Bear      43276
+Weak_Bull      34159
+Strong_Bear    32879
+2026-03-24 11:48:11 - upgrade_all - INFO - prepare:567 -   Total candidate features: 66
+2026-03-24 11:48:11 - upgrade_all - INFO - split:579 -   Train=94,412  Val=31,467  Test=31,473
+2026-03-24 11:48:11 - upgrade_all - INFO - upgrade_static:596 - 
+=================================================================
+2026-03-24 11:48:11 - upgrade_all - INFO - upgrade_static:597 - PART 1: UPGRADING STATIC MODELS (M1, M2, M3)
+2026-03-24 11:48:11 - upgrade_all - INFO - upgrade_static:598 - =================================================================
+2026-03-24 11:48:11 - upgrade_all - INFO - upgrade_static:605 -   Class imbalance ratio (neg/pos): 1.73
+2026-03-24 11:48:11 - upgrade_all - INFO - upgrade_static:608 - 
+  [Step A] Feature selection …
+2026-03-24 11:48:15 - upgrade_all - INFO - feature_select:443 -   Feature selection: 66 → 20 features
+2026-03-24 11:48:15 - upgrade_all - INFO - upgrade_static:614 -   [Step B] SMOTE …
+2026-03-24 11:48:15 - upgrade_all - INFO - apply_smote:456 -   SMOTE: {0: 59790, 1: 34622} → {0: 59790, 1: 44842}
+2026-03-24 11:48:15 - upgrade_all - INFO - upgrade_static:622 - 
+  [Model] XGBoost (upgraded M3) …
+2026-03-24 11:50:24 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.493 (harmonic=0.5526)
+2026-03-24 11:50:24 - upgrade_all - INFO - compute_metrics:385 -   XGBoost_static (t=0.493)                     Acc=0.5675  F1=0.5558  P=0.4551  R=0.7137  AUC=0.6337251459898925
+2026-03-24 11:50:24 - upgrade_all - INFO - upgrade_static:635 - 
+  [Model] LightGBM (new) …
+2026-03-24 11:52:35 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.512 (harmonic=0.5528)
+2026-03-24 11:52:36 - upgrade_all - INFO - compute_metrics:385 -   LightGBM_static (t=0.512)                    Acc=0.5818  F1=0.5420  P=0.4633  R=0.6530  AUC=0.6344260891976808
+2026-03-24 11:52:36 - upgrade_all - INFO - upgrade_static:647 - 
+  [Model] Random Forest v2 (upgraded M2) …
+2026-03-24 11:54:57 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.451 (harmonic=0.5487)
+2026-03-24 11:54:57 - upgrade_all - INFO - compute_metrics:385 -   RF_v2_static (t=0.451)                       Acc=0.5705  F1=0.5559  P=0.4571  R=0.7091  AUC=0.6346587847486912
+2026-03-24 11:54:57 - upgrade_all - INFO - upgrade_static:658 - 
+  [Model] Ensemble (XGB+LGB+RF) …
+2026-03-24 11:57:34 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.495 (harmonic=0.5533)
+2026-03-24 11:57:34 - upgrade_all - INFO - compute_metrics:385 -   Ensemble_static (t=0.495)                    Acc=0.5763  F1=0.5531  P=0.4608  R=0.6918  AUC=0.6362871153210456
+2026-03-24 11:57:34 - upgrade_all - INFO - upgrade_static:684 -   Saved: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/upgraded/xgb_static.pkl
+2026-03-24 11:57:34 - upgrade_all - INFO - upgrade_static:684 -   Saved: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/upgraded/lgb_static.pkl
+2026-03-24 11:57:34 - upgrade_all - INFO - upgrade_static:684 -   Saved: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/upgraded/rf_v2_static.pkl
+2026-03-24 11:57:34 - upgrade_all - INFO - upgrade_static:684 -   Saved: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/upgraded/ensemble_static.pkl
+2026-03-24 11:57:35 - upgrade_all - INFO - upgrade_static:698 -   Best static model 'RF_v2_static' also saved as m1/m2/m3
+2026-03-24 11:57:35 - upgrade_all - INFO - upgrade_adaptive:712 - 
+=================================================================
+2026-03-24 11:57:35 - upgrade_all - INFO - upgrade_adaptive:713 - PART 2: UPGRADING ADAPTIVE MODELS (M4, M5, M6)
+2026-03-24 11:57:35 - upgrade_all - INFO - upgrade_adaptive:714 - =================================================================
+2026-03-24 11:57:35 - upgrade_all - INFO - upgrade_adaptive:734 -   Adaptive windows: 10 (years 2009 → 2024)
+2026-03-24 11:57:35 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.606 (harmonic=0.8736)
+2026-03-24 11:57:35 - upgrade_all - INFO - upgrade_adaptive:804 -   Year 2009 | M5_RF_adaptive         Acc=0.6699  F1=0.6057
+2026-03-24 11:57:35 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.605 (harmonic=0.9593)
+2026-03-24 11:57:35 - upgrade_all - INFO - upgrade_adaptive:804 -   Year 2009 | M4_XGB_adaptive        Acc=0.6411  F1=0.6073
+2026-03-24 11:57:36 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.500 (harmonic=0.0000)
+2026-03-24 11:57:36 - upgrade_all - INFO - upgrade_adaptive:804 -   Year 2009 | M6_LGB_adaptive        Acc=0.6411  F1=0.6269
+2026-03-24 11:57:36 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.499 (harmonic=0.8564)
+2026-03-24 11:57:36 - upgrade_all - INFO - upgrade_adaptive:804 -   Year 2010 | M5_RF_adaptive         Acc=0.6223  F1=0.6239
+2026-03-24 11:57:37 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.516 (harmonic=0.9510)
+2026-03-24 11:57:37 - upgrade_all - INFO - upgrade_adaptive:804 -   Year 2010 | M4_XGB_adaptive        Acc=0.6180  F1=0.5782
+2026-03-24 11:57:38 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.500 (harmonic=0.0000)
+2026-03-24 11:57:38 - upgrade_all - INFO - upgrade_adaptive:804 -   Year 2010 | M6_LGB_adaptive        Acc=0.6052  F1=0.5856
+2026-03-24 11:57:39 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.496 (harmonic=0.8829)
+2026-03-24 11:57:39 - upgrade_all - INFO - upgrade_adaptive:804 -   Year 2011 | M5_RF_adaptive         Acc=0.6453  F1=0.6868
+2026-03-24 11:57:39 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.576 (harmonic=0.9748)
+2026-03-24 11:57:39 - upgrade_all - INFO - upgrade_adaptive:804 -   Year 2011 | M4_XGB_adaptive        Acc=0.6410  F1=0.6316
+2026-03-24 11:57:40 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.500 (harmonic=0.0000)
+2026-03-24 11:57:40 - upgrade_all - INFO - upgrade_adaptive:804 -   Year 2011 | M6_LGB_adaptive        Acc=0.6410  F1=0.6348
+2026-03-24 11:57:41 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.538 (harmonic=0.8887)
+2026-03-24 11:57:41 - upgrade_all - INFO - upgrade_adaptive:804 -   Year 2012 | M5_RF_adaptive         Acc=0.6591  F1=0.6781
+2026-03-24 11:57:42 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.495 (harmonic=0.9655)
+2026-03-24 11:57:42 - upgrade_all - INFO - upgrade_adaptive:804 -   Year 2012 | M4_XGB_adaptive        Acc=0.6227  F1=0.6612
+2026-03-24 11:57:43 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.500 (harmonic=0.0000)
+2026-03-24 11:57:43 - upgrade_all - INFO - upgrade_adaptive:804 -   Year 2012 | M6_LGB_adaptive        Acc=0.6182  F1=0.6557
+2026-03-24 11:57:43 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.551 (harmonic=0.8558)
+2026-03-24 11:57:44 - upgrade_all - INFO - upgrade_adaptive:804 -   Year 2014 | M5_RF_adaptive         Acc=0.7005  F1=0.6911
+2026-03-24 11:57:44 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.558 (harmonic=0.9720)
+2026-03-24 11:57:44 - upgrade_all - INFO - upgrade_adaptive:804 -   Year 2014 | M4_XGB_adaptive        Acc=0.7005  F1=0.7065
+2026-03-24 11:57:45 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.500 (harmonic=0.0000)
+2026-03-24 11:57:46 - upgrade_all - INFO - upgrade_adaptive:804 -   Year 2014 | M6_LGB_adaptive        Acc=0.7157  F1=0.7333
+2026-03-24 11:57:46 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.525 (harmonic=0.8609)
+2026-03-24 11:57:46 - upgrade_all - INFO - upgrade_adaptive:804 -   Year 2015 | M5_RF_adaptive         Acc=0.6545  F1=0.6489
+2026-03-24 11:57:47 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.466 (harmonic=0.9542)
+2026-03-24 11:57:47 - upgrade_all - INFO - upgrade_adaptive:804 -   Year 2015 | M4_XGB_adaptive        Acc=0.6702  F1=0.6897
+2026-03-24 11:57:49 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.500 (harmonic=0.0000)
+2026-03-24 11:57:49 - upgrade_all - INFO - upgrade_adaptive:804 -   Year 2015 | M6_LGB_adaptive        Acc=0.6911  F1=0.6911
+2026-03-24 11:57:50 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.449 (harmonic=0.8717)
+2026-03-24 11:57:50 - upgrade_all - INFO - upgrade_adaptive:804 -   Year 2021 | M5_RF_adaptive         Acc=0.4618  F1=0.4349
+2026-03-24 11:57:50 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.551 (harmonic=0.9613)
+2026-03-24 11:57:51 - upgrade_all - INFO - upgrade_adaptive:804 -   Year 2021 | M4_XGB_adaptive        Acc=0.5845  F1=0.3224
+2026-03-24 11:57:52 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.500 (harmonic=0.0000)
+2026-03-24 11:57:52 - upgrade_all - INFO - upgrade_adaptive:804 -   Year 2021 | M6_LGB_adaptive        Acc=0.5500  F1=0.3622
+2026-03-24 11:57:53 - upgrade_all - INFO - apply_smote:456 -   SMOTE: {0: 25543, 1: 15683} → {0: 25543, 1: 19157}
+2026-03-24 11:58:12 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.504 (harmonic=0.6770)
+2026-03-24 11:58:12 - upgrade_all - INFO - upgrade_adaptive:804 -   Year 2022 | M5_RF_adaptive         Acc=0.5615  F1=0.4863
+2026-03-24 11:58:23 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.547 (harmonic=0.6764)
+2026-03-24 11:58:23 - upgrade_all - INFO - upgrade_adaptive:804 -   Year 2022 | M4_XGB_adaptive        Acc=0.5560  F1=0.4864
+2026-03-24 11:58:35 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.542 (harmonic=0.6785)
+2026-03-24 11:58:35 - upgrade_all - INFO - upgrade_adaptive:804 -   Year 2022 | M6_LGB_adaptive        Acc=0.5533  F1=0.4935
+2026-03-24 11:58:36 - upgrade_all - INFO - apply_smote:456 -   SMOTE: {0: 49203, 1: 28985} → {0: 49203, 1: 36902}
+2026-03-24 11:59:23 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.508 (harmonic=0.6091)
+2026-03-24 11:59:23 - upgrade_all - INFO - upgrade_adaptive:804 -   Year 2023 | M5_RF_adaptive         Acc=0.6003  F1=0.4747
+2026-03-24 11:59:57 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.550 (harmonic=0.6130)
+2026-03-24 11:59:57 - upgrade_all - INFO - upgrade_adaptive:804 -   Year 2023 | M4_XGB_adaptive        Acc=0.5877  F1=0.4966
+2026-03-24 12:00:32 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.544 (harmonic=0.6031)
+2026-03-24 12:00:32 - upgrade_all - INFO - upgrade_adaptive:804 -   Year 2023 | M6_LGB_adaptive        Acc=0.5871  F1=0.4968
+2026-03-24 12:00:33 - upgrade_all - INFO - apply_smote:456 -   SMOTE: {0: 74134, 1: 42771} → {0: 74134, 1: 55600}
+2026-03-24 12:01:59 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.485 (harmonic=0.6132)
+2026-03-24 12:02:00 - upgrade_all - INFO - upgrade_adaptive:804 -   Year 2024 | M5_RF_adaptive         Acc=0.5891  F1=0.5313
+2026-03-24 12:03:10 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.540 (harmonic=0.6106)
+2026-03-24 12:03:10 - upgrade_all - INFO - upgrade_adaptive:804 -   Year 2024 | M4_XGB_adaptive        Acc=0.5894  F1=0.5237
+2026-03-24 12:04:23 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.546 (harmonic=0.6022)
+2026-03-24 12:04:23 - upgrade_all - INFO - upgrade_adaptive:804 -   Year 2024 | M6_LGB_adaptive        Acc=0.5980  F1=0.5201
+2026-03-24 12:04:23 - upgrade_all - INFO - upgrade_adaptive:828 -   ADAPTIVE AGG [M5_RF_adaptive]: Acc=0.6164  F1=0.5862  AUC=0.6834103723425903
+2026-03-24 12:04:23 - upgrade_all - INFO - upgrade_adaptive:828 -   ADAPTIVE AGG [M4_XGB_adaptive]: Acc=0.6211  F1=0.5704  AUC=0.6622119526722287
+2026-03-24 12:04:23 - upgrade_all - INFO - upgrade_adaptive:828 -   ADAPTIVE AGG [M6_LGB_adaptive]: Acc=0.6201  F1=0.5800  AUC=0.6617928060476326
+2026-03-24 12:04:23 - upgrade_all - INFO - upgrade_adaptive:841 -   Saved: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/upgraded/adaptive/M5_RF_adaptive.pkl
+2026-03-24 12:04:23 - upgrade_all - INFO - upgrade_adaptive:841 -   Saved: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/upgraded/adaptive/M4_XGB_adaptive.pkl
+2026-03-24 12:04:23 - upgrade_all - INFO - upgrade_adaptive:841 -   Saved: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/upgraded/adaptive/M6_LGB_adaptive.pkl
+2026-03-24 12:04:23 - upgrade_all - INFO - upgrade_regime_models:855 - 
+=================================================================
+2026-03-24 12:04:23 - upgrade_all - INFO - upgrade_regime_models:856 - PART 3: UPGRADING REGIME-SPECIFIC MODELS
+2026-03-24 12:04:23 - upgrade_all - INFO - upgrade_regime_models:857 - =================================================================
+2026-03-24 12:04:23 - upgrade_all - INFO - upgrade_regime_models:867 - 
+  Regime: Strong_Bull
+2026-03-24 12:04:24 - upgrade_all - INFO - apply_smote:456 -   SMOTE: {0: 15622, 1: 8184} → {0: 15622, 1: 11716}
+2026-03-24 12:04:28 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.599 (harmonic=0.7070)
+2026-03-24 12:04:28 - upgrade_all - INFO - compute_metrics:385 -   Strong_Bull XGBoost                          Acc=0.6009  F1=0.4558  P=0.4820  R=0.4323  AUC=0.6119733789411065
+2026-03-24 12:04:28 - upgrade_all - INFO - upgrade_regime_models:867 - 
+  Regime: Weak_Bull
+2026-03-24 12:04:29 - upgrade_all - INFO - apply_smote:456 -   SMOTE: {0: 13289, 1: 6888} → {0: 13289, 1: 9966}
+2026-03-24 12:04:32 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.608 (harmonic=0.7121)
+2026-03-24 12:04:32 - upgrade_all - INFO - compute_metrics:385 -   Weak_Bull XGBoost                            Acc=0.6401  F1=0.4318  P=0.4725  R=0.3975  AUC=0.650054496284965
+2026-03-24 12:04:32 - upgrade_all - INFO - upgrade_regime_models:867 - 
+  Regime: Weak_Bear
+2026-03-24 12:04:33 - upgrade_all - INFO - apply_smote:456 -   SMOTE: {0: 14715, 1: 8956} → {0: 14715, 1: 11036}
+2026-03-24 12:04:37 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.538 (harmonic=0.7426)
+2026-03-24 12:04:37 - upgrade_all - INFO - compute_metrics:385 -   Weak_Bear XGBoost                            Acc=0.5955  F1=0.4524  P=0.4687  R=0.4371  AUC=0.6056639850370128
+2026-03-24 12:04:37 - upgrade_all - INFO - upgrade_regime_models:867 - 
+  Regime: Strong_Bear
+2026-03-24 12:04:38 - upgrade_all - INFO - apply_smote:456 -   SMOTE: {0: 16164, 1: 10594} → {0: 16164, 1: 12123}
+2026-03-24 12:04:44 - upgrade_all - INFO - balanced_threshold:415 -     Threshold: 0.503 (harmonic=0.7361)
+2026-03-24 12:04:44 - upgrade_all - INFO - compute_metrics:385 -   Strong_Bear XGBoost                          Acc=0.5959  F1=0.5386  P=0.5310  R=0.5465  AUC=0.6294869881076778
+2026-03-24 12:04:44 - upgrade_all - INFO - upgrade_regime_models:951 -   Saved: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/upgraded/regime/Strong_Bull.pkl
+2026-03-24 12:04:44 - upgrade_all - INFO - upgrade_regime_models:951 -   Saved: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/upgraded/regime/Weak_Bull.pkl
+2026-03-24 12:04:44 - upgrade_all - INFO - upgrade_regime_models:951 -   Saved: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/upgraded/regime/Weak_Bear.pkl
+2026-03-24 12:04:44 - upgrade_all - INFO - upgrade_regime_models:951 -   Saved: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/upgraded/regime/Strong_Bear.pkl
+2026-03-24 12:04:44 - upgrade_all - INFO - run:1045 - 
+=================================================================
+2026-03-24 12:04:44 - upgrade_all - INFO - run:1046 - UPGRADE SUMMARY — ALL PARTS
+2026-03-24 12:04:44 - upgrade_all - INFO - run:1047 - =================================================================
+2026-03-24 12:04:44 - upgrade_all - INFO - run:1049 - 
+Model                                               Acc     F1    AUC
+2026-03-24 12:04:44 - upgrade_all - INFO - run:1050 - ──────────────────────────────────────────────────────────────────
+2026-03-24 12:04:44 - upgrade_all - INFO - print_section:1053 - 
+  [STATIC MODELS]
+2026-03-24 12:04:44 - upgrade_all - INFO - print_section:1056 -   XGBoost_static                                 0.5675 0.5558 0.6337
+2026-03-24 12:04:44 - upgrade_all - INFO - print_section:1056 -   LightGBM_static                                0.5818 0.5420 0.6344
+2026-03-24 12:04:44 - upgrade_all - INFO - print_section:1056 -   RF_v2_static                                   0.5705 0.5559 0.6347
+2026-03-24 12:04:44 - upgrade_all - INFO - print_section:1056 -   Ensemble_static                                0.5763 0.5531 0.6363
+2026-03-24 12:04:44 - upgrade_all - INFO - print_section:1053 - 
+  [ADAPTIVE MODELS (avg across years)]
+2026-03-24 12:04:44 - upgrade_all - INFO - print_section:1056 -   M5_RF_adaptive                                 0.6164 0.5862 0.6834
+2026-03-24 12:04:44 - upgrade_all - INFO - print_section:1056 -   M4_XGB_adaptive                                0.6211 0.5704 0.6622
+2026-03-24 12:04:44 - upgrade_all - INFO - print_section:1056 -   M6_LGB_adaptive                                0.6201 0.5800 0.6618
+2026-03-24 12:04:44 - upgrade_all - INFO - print_section:1053 - 
+  [REGIME-SPECIFIC MODELS]
+2026-03-24 12:04:44 - upgrade_all - INFO - print_section:1056 -   Strong_Bull_XGBoost                            0.6009 0.4558 0.6120
+2026-03-24 12:04:44 - upgrade_all - INFO - print_section:1056 -   Weak_Bull_XGBoost                              0.6401 0.4318 0.6501
+2026-03-24 12:04:44 - upgrade_all - INFO - print_section:1056 -   Weak_Bear_XGBoost                              0.5955 0.4524 0.6057
+2026-03-24 12:04:44 - upgrade_all - INFO - print_section:1056 -   Strong_Bear_XGBoost                            0.5959 0.5386 0.6295

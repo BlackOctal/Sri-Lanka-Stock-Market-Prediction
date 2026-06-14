@@ -1,0 +1,33 @@
+/* app/globals.css */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --font-sans: 'DM Sans', 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'DM Mono', 'Courier New', monospace;
+  --bg:        #264a89;
+  --surface:   #4848b7;
+  --border:    #4d4da0;
+  --text:      #e2e8f0;
+  --muted:     #64748b;
+  --accent:    #6366f1;
+  --buy:       #22c55e;
+  --sell:      #ef4444;
+  --warn:      #f59e0b;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; }
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #4086f6; }
+::-webkit-scrollbar-thumb { background: #5daac8; border-radius: 3px; }
+
+input, select, button { font-family: var(--font-sans); }
+
+input[type="date"]::-webkit-calendar-picker-indicator { filter: invert(0.5); }

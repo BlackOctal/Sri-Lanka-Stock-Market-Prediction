@@ -1,0 +1,91 @@
+2026-03-23 23:10:37 - improve_accuracy - INFO - run:539 - ======================================================================
+2026-03-23 23:10:37 - improve_accuracy - INFO - run:540 - ACCURACY IMPROVEMENT PIPELINE
+2026-03-23 23:10:37 - improve_accuracy - INFO - run:541 - Timestamp: 2026-03-23T23:10:37.266826
+2026-03-23 23:10:37 - improve_accuracy - INFO - run:542 - ======================================================================
+2026-03-23 23:10:37 - improve_accuracy - INFO - load_data:351 - Loading processed data …
+2026-03-23 23:10:37 - improve_accuracy - INFO - load_data:356 - Loaded 157,362 rows | 297 tickers
+2026-03-23 23:10:37 - improve_accuracy - INFO - load_data:359 - Adding enhanced features …
+2026-03-23 23:10:39 - improve_accuracy - INFO - add_enhanced_features:177 - Added 18 enhanced features: ['roc_3', 'roc_5', 'roc_10', 'roc_20', 'williams_r', 'stoch_k', 'atr_ratio', 'price_position_20', 'obv_trend_10', 'volume_surge', 'mfi', 'ma_5_20_cross', 'ma_20_50_cross', 'golden_cross', 'vol_ratio_5_20', 'bb_width', 'bb_position', 'up_streak']
+2026-03-23 23:10:39 - improve_accuracy - INFO - load_data:374 - Total features: 50 (base=32 + extra=18)
+2026-03-23 23:10:39 - improve_accuracy - INFO - split:393 - Train: 94,417  Val: 31,472  Test: 31,473
+2026-03-23 23:10:39 - improve_accuracy - INFO - run:554 - 
+Class balance — Train: 0.366 BUY  Val: 0.365  Test: 0.379
+2026-03-23 23:10:39 - improve_accuracy - INFO - run:560 - 
+────────────────────────────────────────────────────────────
+2026-03-23 23:10:39 - improve_accuracy - INFO - run:561 - STEP A: Cross-validation check (anti-overfitting)
+2026-03-23 23:10:39 - improve_accuracy - INFO - run:562 - ────────────────────────────────────────────────────────────
+2026-03-23 23:10:39 - improve_accuracy - INFO - cross_validate_rf:419 - 
+  TimeSeriesSplit CV (5 folds) on training data …
+2026-03-23 23:10:42 - improve_accuracy - INFO - cross_validate_rf:435 -     Fold 1: F1=0.3780
+2026-03-23 23:10:46 - improve_accuracy - INFO - cross_validate_rf:435 -     Fold 2: F1=0.4628
+2026-03-23 23:10:54 - improve_accuracy - INFO - cross_validate_rf:435 -     Fold 3: F1=0.4414
+2026-03-23 23:11:04 - improve_accuracy - INFO - cross_validate_rf:435 -     Fold 4: F1=0.4417
+2026-03-23 23:11:17 - improve_accuracy - INFO - cross_validate_rf:435 -     Fold 5: F1=0.4381
+2026-03-23 23:11:17 - improve_accuracy - INFO - cross_validate_rf:438 -   CV Summary: mean=0.4324  std=0.0286  min=0.3780  max=0.4628
+2026-03-23 23:11:17 - improve_accuracy - INFO - run:566 - 
+────────────────────────────────────────────────────────────
+2026-03-23 23:11:17 - improve_accuracy - INFO - run:567 - STEP B: Class imbalance handling (SMOTE on train only)
+2026-03-23 23:11:17 - improve_accuracy - INFO - run:568 - ────────────────────────────────────────────────────────────
+2026-03-23 23:11:17 - improve_accuracy - INFO - apply_smote:466 -   Before SMOTE: {0: 58919, 1: 34063}
+2026-03-23 23:11:18 - improve_accuracy - INFO - apply_smote:480 -   After SMOTE: {0: 58919, 1: 47135} (13,072 synthetic samples added)
+2026-03-23 23:11:18 - improve_accuracy - INFO - run:577 - 
+────────────────────────────────────────────────────────────
+2026-03-23 23:11:18 - improve_accuracy - INFO - run:578 - MODEL 1: Improved Random Forest
+2026-03-23 23:11:18 - improve_accuracy - INFO - run:579 - ────────────────────────────────────────────────────────────
+2026-03-23 23:13:36 - improve_accuracy - INFO - find_best_threshold:209 - Best threshold on val set: 0.361 (F1=0.5590)
+2026-03-23 23:13:36 - improve_accuracy - INFO - run:586 -   Optimal threshold (from val): 0.361
+2026-03-23 23:13:37 - improve_accuracy - INFO - compute_metrics:318 -   RF (default threshold 0.5)               Acc=0.6179  F1=0.4481  P=0.4951  R=0.4092  AUC=0.6324298190848556
+2026-03-23 23:13:37 - improve_accuracy - INFO - compute_metrics:318 -   RF (tuned threshold 0.361)               Acc=0.5068  F1=0.5747  P=0.4269  R=0.8789  AUC=0.6324298190848556
+2026-03-23 23:13:37 - improve_accuracy - INFO - run:613 -   Saved: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/improved/improved_rf.pkl
+2026-03-23 23:13:37 - improve_accuracy - INFO - run:618 - 
+────────────────────────────────────────────────────────────
+2026-03-23 23:13:37 - improve_accuracy - INFO - run:619 - MODEL 2: HistGradientBoosting (fixes GBM collapse)
+2026-03-23 23:13:37 - improve_accuracy - INFO - run:620 - ────────────────────────────────────────────────────────────
+2026-03-23 23:15:40 - improve_accuracy - INFO - find_best_threshold:209 - Best threshold on val set: 0.387 (F1=0.5606)
+2026-03-23 23:15:40 - improve_accuracy - INFO - run:627 -   Optimal threshold (from val): 0.387
+2026-03-23 23:15:40 - improve_accuracy - INFO - compute_metrics:318 -   GBM (default threshold)                  Acc=0.5968  F1=0.5144  P=0.4733  R=0.5634  AUC=0.633050421256679
+2026-03-23 23:15:40 - improve_accuracy - INFO - compute_metrics:318 -   GBM (tuned threshold 0.387)              Acc=0.4875  F1=0.5740  P=0.4191  R=0.9109  AUC=0.633050421256679
+2026-03-23 23:15:40 - improve_accuracy - INFO - run:646 -   Saved: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/improved/improved_gb.pkl
+2026-03-23 23:15:40 - improve_accuracy - INFO - run:651 - 
+────────────────────────────────────────────────────────────
+2026-03-23 23:15:40 - improve_accuracy - INFO - run:652 - MODEL 3: Logistic Regression (improved)
+2026-03-23 23:15:40 - improve_accuracy - INFO - run:653 - ────────────────────────────────────────────────────────────
+2026-03-23 23:17:40 - improve_accuracy - INFO - find_best_threshold:209 - Best threshold on val set: 0.371 (F1=0.5385)
+2026-03-23 23:17:40 - improve_accuracy - INFO - run:659 -   Optimal threshold (from val): 0.371
+2026-03-23 23:17:40 - improve_accuracy - INFO - compute_metrics:318 -   LR (default threshold)                   Acc=0.5877  F1=0.4105  P=0.4482  R=0.3787  AUC=0.5743203894801047
+2026-03-23 23:17:40 - improve_accuracy - INFO - compute_metrics:318 -   LR (tuned threshold 0.371)               Acc=0.4043  F1=0.5507  P=0.3856  R=0.9632  AUC=0.5743203894801047
+2026-03-23 23:17:40 - improve_accuracy - INFO - run:674 - 
+────────────────────────────────────────────────────────────
+2026-03-23 23:17:40 - improve_accuracy - INFO - run:675 - MODEL 4: Soft-Voting Ensemble (RF + GBM + LR)
+2026-03-23 23:17:40 - improve_accuracy - INFO - run:676 - ────────────────────────────────────────────────────────────
+2026-03-23 23:20:17 - improve_accuracy - INFO - find_best_threshold:209 - Best threshold on val set: 0.353 (F1=0.5596)
+2026-03-23 23:20:18 - improve_accuracy - INFO - compute_metrics:318 -   Ensemble (tuned threshold 0.353)         Acc=0.4903  F1=0.5737  P=0.4200  R=0.9048  AUC=0.6342885495824355
+2026-03-23 23:20:18 - improve_accuracy - INFO - run:697 -   Saved: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/models/trained/improved/improved_ensemble.pkl
+2026-03-23 23:20:18 - improve_accuracy - INFO - run:704 - 
+======================================================================
+2026-03-23 23:20:18 - improve_accuracy - INFO - run:705 - IMPROVEMENT SUMMARY
+2026-03-23 23:20:18 - improve_accuracy - INFO - run:706 - ======================================================================
+2026-03-23 23:20:18 - improve_accuracy - INFO - run:707 - 
+Model                                       Acc     F1    AUC
+2026-03-23 23:20:18 - improve_accuracy - INFO - run:708 - ──────────────────────────────────────────────────────────────
+2026-03-23 23:20:18 - improve_accuracy - INFO - run:717 -   M1 LR  (original)                      0.5957 0.3603 0.5803
+2026-03-23 23:20:18 - improve_accuracy - INFO - run:717 -   M2 RF  (original)                      0.6019 0.5059 0.6328
+2026-03-23 23:20:18 - improve_accuracy - INFO - run:717 -   M3 GBM (original)                      0.6292 0.0892 0.6279
+2026-03-23 23:20:18 - improve_accuracy - INFO - run:719 - ──────────────────────────────────────────────────────────────
+2026-03-23 23:20:18 - improve_accuracy - INFO - run:722 -   RF_default                             0.6179 0.4481 0.6324
+2026-03-23 23:20:18 - improve_accuracy - INFO - run:722 -   RF_tuned                               0.5068 0.5747 0.6324
+2026-03-23 23:20:18 - improve_accuracy - INFO - run:722 -   GBM_default                            0.5968 0.5144 0.6331
+2026-03-23 23:20:18 - improve_accuracy - INFO - run:722 -   GBM_tuned                              0.4875 0.5740 0.6331
+2026-03-23 23:20:18 - improve_accuracy - INFO - run:722 -   LR_default                             0.5877 0.4105 0.5743
+2026-03-23 23:20:18 - improve_accuracy - INFO - run:722 -   LR_tuned                               0.4043 0.5507 0.5743
+2026-03-23 23:20:18 - improve_accuracy - INFO - run:722 -   Ensemble_tuned                         0.4903 0.5737 0.6343
+2026-03-23 23:20:18 - improve_accuracy - INFO - run:729 - 
+  ✅ Best model: RF_tuned  F1=0.5747  Acc=0.5068
+2026-03-23 23:20:18 - improve_accuracy - INFO - run:736 -   ⚠️ Current best F1=0.5747. See advice below.
+2026-03-23 23:20:18 - improve_accuracy - INFO - run:761 - 
+  Results saved to: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/improved_results.json
+2026-03-23 23:20:18 - improve_accuracy - INFO - plot_results:532 -   Top 5 features: ['daily_return', 'log_return', 'ma_5_ratio', 'up_streak', 'volume_surge']
+2026-03-23 23:20:18 - improve_accuracy - INFO - plot_results:534 -   Charts saved to: /Users/janiduhimansa/Desktop/sri-lanka-stock-prediction/backend/results/plots/improved
+2026-03-23 23:20:18 - improve_accuracy - INFO - run:767 - 
+✅  DONE  (took 0:09:41.351568)
+

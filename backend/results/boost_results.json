@@ -1,0 +1,100 @@
+{
+  "timestamp": "2026-03-27T23:37:34.485420",
+  "static": {
+    "static_XGBoost": {
+      "accuracy": 0.7403220035778175,
+      "precision": 0.7046341636505571,
+      "recall": 0.7623032629558542,
+      "f1_score": 0.732335152677386,
+      "auc_roc": 0.8305143118021329
+    },
+    "static_LightGBM": {
+      "accuracy": 0.7392486583184258,
+      "precision": 0.713097095312384,
+      "recall": 0.7369673704414588,
+      "f1_score": 0.7248357622895114,
+      "auc_roc": 0.8298818931509755
+    },
+    "static_RF": {
+      "accuracy": 0.7420751341681574,
+      "precision": 0.7090882945067587,
+      "recall": 0.7571593090211133,
+      "f1_score": 0.732335796235102,
+      "auc_roc": 0.8307879847092147
+    },
+    "static_Stacked": {
+      "accuracy": 0.7385330948121646,
+      "precision": 0.7138475349741902,
+      "recall": 0.7325911708253359,
+      "f1_score": 0.7230979084571083,
+      "auc_roc": 0.8280244575404212
+    }
+  },
+  "adaptive": {
+    "M4_XGB": {
+      "accuracy": 0.755177354687811,
+      "precision": 0.7136286522466926,
+      "recall": 0.7674125509985774,
+      "f1_score": 0.7349197887529596,
+      "auc_roc": 0.863500911412074
+    },
+    "M5_RF": {
+      "accuracy": 0.7679965767148678,
+      "precision": 0.7397327430621183,
+      "recall": 0.7438050851731679,
+      "f1_score": 0.7381438697112268,
+      "auc_roc": 0.8654881263113892
+    },
+    "M6_LGB": {
+      "accuracy": 0.767347393449834,
+      "precision": 0.7333891729928764,
+      "recall": 0.749499240213266,
+      "f1_score": 0.7397575985376763,
+      "auc_roc": 0.8607923963648956
+    }
+  },
+  "regime": {
+    "Stable": {
+      "accuracy": 0.7534690101757632,
+      "precision": 0.7565006356177049,
+      "recall": 0.7087483759203118,
+      "f1_score": 0.7318463860472916,
+      "auc_roc": 0.8391919821707763
+    },
+    "Recovery": {
+      "accuracy": 0.6973881217767426,
+      "precision": 0.6492949110974862,
+      "recall": 0.7583243823845328,
+      "f1_score": 0.6995871180842278,
+      "auc_roc": 0.7981620570114802
+    },
+    "Crisis": {
+      "accuracy": 0.7645107794361525,
+      "precision": 0.7450738916256158,
+      "recall": 0.6262939958592133,
+      "f1_score": 0.6805399325084365,
+      "auc_roc": 0.8455484394732095
+    }
+  },
+  "targets_hit_70pct": [
+    "M6_LGB",
+    "M5_RF",
+    "M4_XGB",
+    "static_RF",
+    "static_XGBoost",
+    "Stable",
+    "static_LightGBM",
+    "static_Stacked"
+  ],
+  "selected_features": [
+    "ma_5_ratio",
+    "ma_10_ratio",
+    "ret_5d",
+    "ret_5d_z",
+    "mom_accel",
+    "ticker_ret_rank",
+    "fwd_sign_3d_lag5",
+    "fwd_sign_10d_lag5",
+    "horizon_agree_lag5"
+  ]
+}

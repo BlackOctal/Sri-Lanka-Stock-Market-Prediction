@@ -1,0 +1,284 @@
+{
+  "timestamp": "2026-03-22T16:09:04.216306",
+  "models": {
+    "M4": {
+      "model_id": "M4",
+      "model_name": "Logistic Regression (Adaptive)",
+      "type": "adaptive",
+      "yearly_metrics": {
+        "2009": {
+          "accuracy": 0.5311004784688995,
+          "precision": 0.5103092783505154,
+          "recall": 0.9705882352941176,
+          "f1_score": 0.6689189189189189,
+          "auc_roc": 0.7200842954004031
+        },
+        "2010": {
+          "accuracy": 0.6051502145922747,
+          "precision": 0.6470588235294118,
+          "recall": 0.308411214953271,
+          "f1_score": 0.4177215189873417,
+          "auc_roc": 0.6163773920783266
+        },
+        "2011": {
+          "accuracy": 0.6068376068376068,
+          "precision": 0.5428571428571428,
+          "recall": 0.8878504672897196,
+          "f1_score": 0.6737588652482269,
+          "auc_roc": 0.7033630142026639
+        },
+        "2012": {
+          "accuracy": 0.6318181818181818,
+          "precision": 0.5724137931034483,
+          "recall": 0.8137254901960784,
+          "f1_score": 0.6720647773279352,
+          "auc_roc": 0.7414423396477235
+        },
+        "2014": {
+          "accuracy": 0.6802030456852792,
+          "precision": 0.6408450704225352,
+          "recall": 0.883495145631068,
+          "f1_score": 0.742857142857143,
+          "auc_roc": 0.7773187357983887
+        },
+        "2015": {
+          "accuracy": 0.6649214659685864,
+          "precision": 0.6355140186915887,
+          "recall": 0.7311827956989247,
+          "f1_score": 0.68,
+          "auc_roc": 0.7630019749835419
+        },
+        "2021": {
+          "accuracy": 0.4537524021442298,
+          "precision": 0.3643004156745631,
+          "recall": 0.606734776179594,
+          "f1_score": 0.45525380134654664,
+          "auc_roc": 0.4831320384308795
+        },
+        "2022": {
+          "accuracy": 0.5628483307180348,
+          "precision": 0.4157124306457325,
+          "recall": 0.5294692527439483,
+          "f1_score": 0.4657452717894458,
+          "auc_roc": 0.5786342547844577
+        },
+        "2023": {
+          "accuracy": 0.615724358808792,
+          "precision": 0.4493600445186422,
+          "recall": 0.3514434933991005,
+          "f1_score": 0.3944154998371866,
+          "auc_roc": 0.596219082730137
+        },
+        "2024": {
+          "accuracy": 0.596386286674741,
+          "precision": 0.45573415507620557,
+          "recall": 0.3584436001572121,
+          "f1_score": 0.4012759872401276,
+          "auc_roc": 0.5911567291034711
+        }
+      },
+      "aggregated": {
+        "accuracy": 0.5948742371716625,
+        "precision": 0.5234105172869785,
+        "recall": 0.6441344471543035,
+        "f1_score": 0.5572011783552873,
+        "auc_roc": 0.6570729857159993
+      },
+      "plots": {
+        "confusion_matrix": "plots/adaptive/m4/confusion_matrix.png",
+        "roc_curve": "plots/adaptive/m4/roc_curve.png",
+        "prediction_distribution": "plots/adaptive/m4/prediction_distribution.png",
+        "actual_vs_predicted": "plots/adaptive/m4/actual_vs_predicted.png",
+        "accuracy_per_year": "plots/adaptive/m4/accuracy_per_year.png",
+        "f1_trend": "plots/adaptive/m4/f1_trend.png",
+        "loss_curve": "plots/adaptive/m4/loss_curve.png"
+      }
+    },
+    "M5": {
+      "model_id": "M5",
+      "model_name": "Random Forest (Adaptive)",
+      "type": "adaptive",
+      "yearly_metrics": {
+        "2009": {
+          "accuracy": 0.6985645933014354,
+          "precision": 0.7010309278350515,
+          "recall": 0.6666666666666666,
+          "f1_score": 0.6834170854271356,
+          "auc_roc": 0.7658053875755909
+        },
+        "2010": {
+          "accuracy": 0.6523605150214592,
+          "precision": 0.6083333333333333,
+          "recall": 0.6822429906542056,
+          "f1_score": 0.6431718061674009,
+          "auc_roc": 0.6986352173268061
+        },
+        "2011": {
+          "accuracy": 0.6495726495726496,
+          "precision": 0.5827814569536424,
+          "recall": 0.822429906542056,
+          "f1_score": 0.6821705426356589,
+          "auc_roc": 0.7353006107881374
+        },
+        "2012": {
+          "accuracy": 0.6545454545454545,
+          "precision": 0.5928571428571429,
+          "recall": 0.8137254901960784,
+          "f1_score": 0.6859504132231405,
+          "auc_roc": 0.7453472914589564
+        },
+        "2014": {
+          "accuracy": 0.7055837563451777,
+          "precision": 0.7142857142857143,
+          "recall": 0.7281553398058253,
+          "f1_score": 0.7211538461538461,
+          "auc_roc": 0.7833092336294155
+        },
+        "2015": {
+          "accuracy": 0.680628272251309,
+          "precision": 0.6632653061224489,
+          "recall": 0.6989247311827957,
+          "f1_score": 0.680628272251309,
+          "auc_roc": 0.7644283519859556
+        },
+        "2021": {
+          "accuracy": 0.4811621320926469,
+          "precision": 0.3592915939136942,
+          "recall": 0.48407043957521173,
+          "f1_score": 0.4124502476877703,
+          "auc_roc": 0.4889672498052393
+        },
+        "2022": {
+          "accuracy": 0.5455873599913424,
+          "precision": 0.41227277292357134,
+          "recall": 0.6172004209893249,
+          "f1_score": 0.4943400770712909,
+          "auc_roc": 0.5926485037810113
+        },
+        "2023": {
+          "accuracy": 0.5929436681561071,
+          "precision": 0.44036253776435047,
+          "recall": 0.5286522559117945,
+          "f1_score": 0.4804852320675105,
+          "auc_roc": 0.6230587863094044
+        },
+        "2024": {
+          "accuracy": 0.593963961737153,
+          "precision": 0.46928408910524366,
+          "recall": 0.5809642342460369,
+          "f1_score": 0.519186301770818,
+          "auc_roc": 0.6322552868884032
+        }
+      },
+      "aggregated": {
+        "accuracy": 0.6254912363014735,
+        "precision": 0.5543764875094194,
+        "recall": 0.6623032475769995,
+        "f1_score": 0.6002953824455881,
+        "auc_roc": 0.682975591954892
+      },
+      "plots": {
+        "confusion_matrix": "plots/adaptive/m5/confusion_matrix.png",
+        "roc_curve": "plots/adaptive/m5/roc_curve.png",
+        "prediction_distribution": "plots/adaptive/m5/prediction_distribution.png",
+        "actual_vs_predicted": "plots/adaptive/m5/actual_vs_predicted.png",
+        "accuracy_per_year": "plots/adaptive/m5/accuracy_per_year.png",
+        "f1_trend": "plots/adaptive/m5/f1_trend.png",
+        "loss_curve": "plots/adaptive/m5/loss_curve.png"
+      }
+    },
+    "M6": {
+      "model_id": "M6",
+      "model_name": "Gradient Boosting (Adaptive)",
+      "type": "adaptive",
+      "yearly_metrics": {
+        "2009": {
+          "accuracy": 0.6555023923444976,
+          "precision": 0.6923076923076923,
+          "recall": 0.5294117647058824,
+          "f1_score": 0.5999999999999999,
+          "auc_roc": 0.7536192046912223
+        },
+        "2010": {
+          "accuracy": 0.5836909871244635,
+          "precision": 0.5462962962962963,
+          "recall": 0.5514018691588785,
+          "f1_score": 0.5488372093023256,
+          "auc_roc": 0.6542797804480047
+        },
+        "2011": {
+          "accuracy": 0.6538461538461539,
+          "precision": 0.5866666666666667,
+          "recall": 0.822429906542056,
+          "f1_score": 0.6848249027237354,
+          "auc_roc": 0.7152108322908234
+        },
+        "2012": {
+          "accuracy": 0.5954545454545455,
+          "precision": 0.5419354838709678,
+          "recall": 0.8235294117647058,
+          "f1_score": 0.6536964980544747,
+          "auc_roc": 0.7057992688600864
+        },
+        "2014": {
+          "accuracy": 0.6954314720812182,
+          "precision": 0.6776859504132231,
+          "recall": 0.7961165048543689,
+          "f1_score": 0.7321428571428571,
+          "auc_roc": 0.7517041933484818
+        },
+        "2015": {
+          "accuracy": 0.6910994764397905,
+          "precision": 0.6634615384615384,
+          "recall": 0.7419354838709677,
+          "f1_score": 0.7005076142131978,
+          "auc_roc": 0.7612464340574938
+        },
+        "2021": {
+          "accuracy": 0.5209618691210681,
+          "precision": 0.3706342642661747,
+          "recall": 0.39158489044226374,
+          "f1_score": 0.38082164918129224,
+          "auc_roc": 0.49065796624054264
+        },
+        "2022": {
+          "accuracy": 0.6228288512526379,
+          "precision": 0.4575528098844161,
+          "recall": 0.2589084348218313,
+          "f1_score": 0.33069278409909264,
+          "auc_roc": 0.59068098492997
+        },
+        "2023": {
+          "accuracy": 0.651677557662009,
+          "precision": 0.6188589540412044,
+          "recall": 0.05665167561294066,
+          "f1_score": 0.10380116959064327,
+          "auc_roc": 0.6171079677370735
+        },
+        "2024": {
+          "accuracy": 0.6311886694515164,
+          "precision": 0.6278724981467754,
+          "recall": 0.05548277217345736,
+          "f1_score": 0.10195606379777311,
+          "auc_roc": 0.6282590787595921
+        }
+      },
+      "aggregated": {
+        "accuracy": 0.6301681974777901,
+        "precision": 0.5783272154354956,
+        "recall": 0.5027452713947351,
+        "f1_score": 0.48372807481053914,
+        "auc_roc": 0.6668565711363291
+      },
+      "plots": {
+        "confusion_matrix": "plots/adaptive/m6/confusion_matrix.png",
+        "roc_curve": "plots/adaptive/m6/roc_curve.png",
+        "prediction_distribution": "plots/adaptive/m6/prediction_distribution.png",
+        "actual_vs_predicted": "plots/adaptive/m6/actual_vs_predicted.png",
+        "accuracy_per_year": "plots/adaptive/m6/accuracy_per_year.png",
+        "f1_trend": "plots/adaptive/m6/f1_trend.png",
+        "loss_curve": "plots/adaptive/m6/loss_curve.png"
+      }
+    }
+  }
+}
